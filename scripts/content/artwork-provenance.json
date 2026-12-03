@@ -1,0 +1,2242 @@
+[
+  {
+    "group": "family",
+    "name": "家人与朋友",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-family-v15.png",
+    "sha256": "01fb39400faf79020b8a8b47adb29c5429edc4f80e2599284bb435e16167040d",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "mother",
+          "meaning": "妈妈",
+          "scene": "my mother"
+        },
+        {
+          "word": "father",
+          "meaning": "爸爸",
+          "scene": "my father"
+        },
+        {
+          "word": "sister",
+          "meaning": "姐妹",
+          "scene": "my sister"
+        },
+        {
+          "word": "brother",
+          "meaning": "兄弟",
+          "scene": "my brother"
+        },
+        {
+          "word": "baby",
+          "meaning": "婴儿",
+          "scene": "a little baby"
+        },
+        {
+          "word": "grandmother",
+          "meaning": "奶奶；外婆",
+          "scene": "my grandmother"
+        },
+        {
+          "word": "grandfather",
+          "meaning": "爷爷；外公",
+          "scene": "my grandfather"
+        },
+        {
+          "word": "aunt",
+          "meaning": "姑妈；阿姨",
+          "scene": "my aunt"
+        },
+        {
+          "word": "uncle",
+          "meaning": "叔叔；舅舅",
+          "scene": "my uncle"
+        },
+        {
+          "word": "cousin",
+          "meaning": "堂兄弟姐妹；表兄弟姐妹",
+          "scene": "my cousin"
+        },
+        {
+          "word": "family",
+          "meaning": "家人",
+          "scene": "my family"
+        },
+        {
+          "word": "friend",
+          "meaning": "朋友",
+          "scene": "a good friend"
+        },
+        {
+          "word": "child",
+          "meaning": "孩子",
+          "scene": "a happy child"
+        },
+        {
+          "word": "boy",
+          "meaning": "男孩",
+          "scene": "a little boy"
+        },
+        {
+          "word": "girl",
+          "meaning": "女孩",
+          "scene": "a little girl"
+        },
+        {
+          "word": "woman",
+          "meaning": "成年女子",
+          "scene": "a kind woman"
+        },
+        {
+          "word": "man",
+          "meaning": "成年男子",
+          "scene": "a tall man"
+        },
+        {
+          "word": "parents",
+          "meaning": "父母",
+          "scene": "my parents"
+        },
+        {
+          "word": "twins",
+          "meaning": "双胞胎",
+          "scene": "the twins"
+        },
+        {
+          "word": "neighbor",
+          "meaning": "邻居",
+          "scene": "a friendly neighbor"
+        }
+      ]
+    }
+  },
+  {
+    "group": "body",
+    "name": "认识身体",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-body-v15.png",
+    "sha256": "e6999af01a7468f0a0d05032e32b82a5ff25730457a0f873f25c8e7fb6d16da7",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "head",
+          "meaning": "头",
+          "scene": "my head"
+        },
+        {
+          "word": "face",
+          "meaning": "脸",
+          "scene": "a happy face"
+        },
+        {
+          "word": "hair",
+          "meaning": "头发",
+          "scene": "long hair"
+        },
+        {
+          "word": "eye",
+          "meaning": "眼睛",
+          "scene": "an eye"
+        },
+        {
+          "word": "ear",
+          "meaning": "耳朵",
+          "scene": "an ear"
+        },
+        {
+          "word": "nose",
+          "meaning": "鼻子",
+          "scene": "a little nose"
+        },
+        {
+          "word": "mouth",
+          "meaning": "嘴",
+          "scene": "a small mouth"
+        },
+        {
+          "word": "tooth",
+          "meaning": "牙齿",
+          "scene": "a white tooth"
+        },
+        {
+          "word": "tongue",
+          "meaning": "舌头",
+          "scene": "a pink tongue"
+        },
+        {
+          "word": "neck",
+          "meaning": "脖子",
+          "scene": "a long neck"
+        },
+        {
+          "word": "shoulder",
+          "meaning": "肩膀",
+          "scene": "my shoulder"
+        },
+        {
+          "word": "arm",
+          "meaning": "手臂",
+          "scene": "my arm"
+        },
+        {
+          "word": "hand",
+          "meaning": "手",
+          "scene": "a little hand"
+        },
+        {
+          "word": "finger",
+          "meaning": "手指",
+          "scene": "one finger"
+        },
+        {
+          "word": "thumb",
+          "meaning": "拇指",
+          "scene": "my thumb"
+        },
+        {
+          "word": "leg",
+          "meaning": "腿",
+          "scene": "a long leg"
+        },
+        {
+          "word": "knee",
+          "meaning": "膝盖",
+          "scene": "my knee"
+        },
+        {
+          "word": "foot",
+          "meaning": "脚",
+          "scene": "one foot"
+        },
+        {
+          "word": "toe",
+          "meaning": "脚趾",
+          "scene": "a little toe"
+        },
+        {
+          "word": "back",
+          "meaning": "背部",
+          "scene": "my back"
+        }
+      ]
+    }
+  },
+  {
+    "group": "clothes2",
+    "name": "穿衣小能手",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-clothes2-v15.png",
+    "sha256": "81d1ae637941eccf2472e0392973ff0393483e1b035b1df7a9f60405b59e111b",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "trousers",
+          "meaning": "长裤",
+          "scene": "blue trousers"
+        },
+        {
+          "word": "shorts",
+          "meaning": "短裤",
+          "scene": "green shorts"
+        },
+        {
+          "word": "skirt",
+          "meaning": "裙子",
+          "scene": "a pink skirt"
+        },
+        {
+          "word": "sweater",
+          "meaning": "毛衣",
+          "scene": "a warm sweater"
+        },
+        {
+          "word": "jacket",
+          "meaning": "夹克",
+          "scene": "a blue jacket"
+        },
+        {
+          "word": "T-shirt",
+          "meaning": "T恤衫",
+          "scene": "a yellow T-shirt"
+        },
+        {
+          "word": "jeans",
+          "meaning": "牛仔裤",
+          "scene": "blue jeans"
+        },
+        {
+          "word": "boots",
+          "meaning": "靴子",
+          "scene": "rain boots"
+        },
+        {
+          "word": "gloves",
+          "meaning": "手套",
+          "scene": "warm gloves"
+        },
+        {
+          "word": "scarf",
+          "meaning": "围巾",
+          "scene": "a long scarf"
+        },
+        {
+          "word": "cap",
+          "meaning": "鸭舌帽",
+          "scene": "a red cap"
+        },
+        {
+          "word": "belt",
+          "meaning": "腰带",
+          "scene": "a brown belt"
+        },
+        {
+          "word": "pocket",
+          "meaning": "口袋",
+          "scene": "a big pocket"
+        },
+        {
+          "word": "button",
+          "meaning": "纽扣",
+          "scene": "a round button"
+        },
+        {
+          "word": "zipper",
+          "meaning": "拉链",
+          "scene": "a long zipper"
+        },
+        {
+          "word": "uniform",
+          "meaning": "制服",
+          "scene": "a school uniform"
+        },
+        {
+          "word": "pajamas",
+          "meaning": "睡衣",
+          "scene": "soft pajamas"
+        },
+        {
+          "word": "slippers",
+          "meaning": "拖鞋",
+          "scene": "soft slippers"
+        },
+        {
+          "word": "raincoat",
+          "meaning": "雨衣",
+          "scene": "a yellow raincoat"
+        },
+        {
+          "word": "sunglasses",
+          "meaning": "太阳镜",
+          "scene": "cool sunglasses"
+        }
+      ]
+    }
+  },
+  {
+    "group": "classroom",
+    "name": "快乐课堂",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-classroom-v15.png",
+    "sha256": "1d38d89eb699162a65366295547c2112f66e5c6d899c821d767d798c14838b0f",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "classroom",
+          "meaning": "教室",
+          "scene": "our classroom"
+        },
+        {
+          "word": "teacher",
+          "meaning": "老师",
+          "scene": "a kind teacher"
+        },
+        {
+          "word": "student",
+          "meaning": "学生",
+          "scene": "a happy student"
+        },
+        {
+          "word": "desk",
+          "meaning": "书桌",
+          "scene": "a small desk"
+        },
+        {
+          "word": "notebook",
+          "meaning": "笔记本",
+          "scene": "a new notebook"
+        },
+        {
+          "word": "paper",
+          "meaning": "纸",
+          "scene": "white paper"
+        },
+        {
+          "word": "pen",
+          "meaning": "钢笔；笔",
+          "scene": "a blue pen"
+        },
+        {
+          "word": "marker",
+          "meaning": "马克笔",
+          "scene": "a red marker"
+        },
+        {
+          "word": "sharpener",
+          "meaning": "卷笔刀",
+          "scene": "a pencil sharpener"
+        },
+        {
+          "word": "glue",
+          "meaning": "胶水",
+          "scene": "a bottle of glue"
+        },
+        {
+          "word": "tape",
+          "meaning": "胶带",
+          "scene": "a roll of tape"
+        },
+        {
+          "word": "paint",
+          "meaning": "颜料",
+          "scene": "colourful paint"
+        },
+        {
+          "word": "chalk",
+          "meaning": "粉笔",
+          "scene": "white chalk"
+        },
+        {
+          "word": "blackboard",
+          "meaning": "黑板",
+          "scene": "a big blackboard"
+        },
+        {
+          "word": "whiteboard",
+          "meaning": "白板",
+          "scene": "a clean whiteboard"
+        },
+        {
+          "word": "bookshelf",
+          "meaning": "书架",
+          "scene": "a tall bookshelf"
+        },
+        {
+          "word": "dictionary",
+          "meaning": "词典",
+          "scene": "a picture dictionary"
+        },
+        {
+          "word": "map",
+          "meaning": "地图",
+          "scene": "a world map"
+        },
+        {
+          "word": "lesson",
+          "meaning": "课",
+          "scene": "an English lesson"
+        },
+        {
+          "word": "homework",
+          "meaning": "家庭作业",
+          "scene": "my homework"
+        }
+      ]
+    }
+  },
+  {
+    "group": "rooms",
+    "name": "家里的发现",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-rooms-v15.png",
+    "sha256": "d42af2f75ffced0c9a770f3a567a03a8f1b1613737b8c92d3a9e7c6b5d17cbbc",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "bedroom",
+          "meaning": "卧室",
+          "scene": "my bedroom"
+        },
+        {
+          "word": "bathroom",
+          "meaning": "浴室",
+          "scene": "a clean bathroom"
+        },
+        {
+          "word": "kitchen",
+          "meaning": "厨房",
+          "scene": "a bright kitchen"
+        },
+        {
+          "word": "living room",
+          "meaning": "客厅",
+          "scene": "our living room"
+        },
+        {
+          "word": "garden",
+          "meaning": "花园",
+          "scene": "a flower garden"
+        },
+        {
+          "word": "floor",
+          "meaning": "地板",
+          "scene": "a wooden floor"
+        },
+        {
+          "word": "wall",
+          "meaning": "墙",
+          "scene": "a white wall"
+        },
+        {
+          "word": "roof",
+          "meaning": "屋顶",
+          "scene": "a red roof"
+        },
+        {
+          "word": "stairs",
+          "meaning": "楼梯",
+          "scene": "the stairs"
+        },
+        {
+          "word": "balcony",
+          "meaning": "阳台",
+          "scene": "a sunny balcony"
+        },
+        {
+          "word": "ceiling",
+          "meaning": "天花板",
+          "scene": "a high ceiling"
+        },
+        {
+          "word": "carpet",
+          "meaning": "地毯",
+          "scene": "a soft carpet"
+        },
+        {
+          "word": "curtain",
+          "meaning": "窗帘",
+          "scene": "a blue curtain"
+        },
+        {
+          "word": "drawer",
+          "meaning": "抽屉",
+          "scene": "an open drawer"
+        },
+        {
+          "word": "cupboard",
+          "meaning": "橱柜",
+          "scene": "a kitchen cupboard"
+        },
+        {
+          "word": "sink",
+          "meaning": "水槽",
+          "scene": "a clean sink"
+        },
+        {
+          "word": "tap",
+          "meaning": "水龙头",
+          "scene": "a water tap"
+        },
+        {
+          "word": "shower",
+          "meaning": "淋浴",
+          "scene": "a warm shower"
+        },
+        {
+          "word": "toilet",
+          "meaning": "马桶",
+          "scene": "a clean toilet"
+        },
+        {
+          "word": "washing machine",
+          "meaning": "洗衣机",
+          "scene": "a washing machine"
+        }
+      ]
+    }
+  },
+  {
+    "group": "meals",
+    "name": "厨房与美食",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-meals-v15.png",
+    "sha256": "4d2b376498336d783826cf8c28cc21c470ae0e948d0b01dd9c90fca640e860e9",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "beef",
+          "meaning": "牛肉",
+          "scene": "some beef"
+        },
+        {
+          "word": "pork",
+          "meaning": "猪肉",
+          "scene": "some pork"
+        },
+        {
+          "word": "meat",
+          "meaning": "肉",
+          "scene": "some meat"
+        },
+        {
+          "word": "sausage",
+          "meaning": "香肠",
+          "scene": "a sausage"
+        },
+        {
+          "word": "ham",
+          "meaning": "火腿",
+          "scene": "some ham"
+        },
+        {
+          "word": "turkey",
+          "meaning": "火鸡",
+          "scene": "a turkey"
+        },
+        {
+          "word": "shrimp",
+          "meaning": "虾",
+          "scene": "a shrimp"
+        },
+        {
+          "word": "salmon",
+          "meaning": "三文鱼",
+          "scene": "some salmon"
+        },
+        {
+          "word": "tuna",
+          "meaning": "金枪鱼",
+          "scene": "some tuna"
+        },
+        {
+          "word": "flour",
+          "meaning": "面粉",
+          "scene": "a bag of flour"
+        },
+        {
+          "word": "sugar",
+          "meaning": "糖",
+          "scene": "a spoonful of sugar"
+        },
+        {
+          "word": "salt",
+          "meaning": "盐",
+          "scene": "a little salt"
+        },
+        {
+          "word": "pepper",
+          "meaning": "胡椒粉",
+          "scene": "a little pepper"
+        },
+        {
+          "word": "butter",
+          "meaning": "黄油",
+          "scene": "some butter"
+        },
+        {
+          "word": "jam",
+          "meaning": "果酱",
+          "scene": "strawberry jam"
+        },
+        {
+          "word": "toast",
+          "meaning": "烤面包片",
+          "scene": "some toast"
+        },
+        {
+          "word": "pancake",
+          "meaning": "薄煎饼",
+          "scene": "a pancake"
+        },
+        {
+          "word": "dumpling",
+          "meaning": "饺子",
+          "scene": "a dumpling"
+        },
+        {
+          "word": "salad",
+          "meaning": "沙拉",
+          "scene": "a fruit salad"
+        },
+        {
+          "word": "cereal",
+          "meaning": "麦片",
+          "scene": "a bowl of cereal"
+        }
+      ]
+    }
+  },
+  {
+    "group": "tinyfriends",
+    "name": "更多动物朋友",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-tinyfriends-v15.png",
+    "sha256": "d6b3773125b4f3b17cb1aed979ea1ae58c29ab2ad20c5a57d7d5c5ac058772f2",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "ant",
+          "meaning": "蚂蚁",
+          "scene": "a tiny ant"
+        },
+        {
+          "word": "spider",
+          "meaning": "蜘蛛",
+          "scene": "a little spider"
+        },
+        {
+          "word": "ladybug",
+          "meaning": "瓢虫",
+          "scene": "a red ladybug"
+        },
+        {
+          "word": "dragonfly",
+          "meaning": "蜻蜓",
+          "scene": "a blue dragonfly"
+        },
+        {
+          "word": "mosquito",
+          "meaning": "蚊子",
+          "scene": "a mosquito"
+        },
+        {
+          "word": "snail",
+          "meaning": "蜗牛",
+          "scene": "a slow snail"
+        },
+        {
+          "word": "worm",
+          "meaning": "蠕虫",
+          "scene": "a little worm"
+        },
+        {
+          "word": "beetle",
+          "meaning": "甲虫",
+          "scene": "a shiny beetle"
+        },
+        {
+          "word": "grasshopper",
+          "meaning": "蚱蜢",
+          "scene": "a green grasshopper"
+        },
+        {
+          "word": "crocodile",
+          "meaning": "鳄鱼",
+          "scene": "a crocodile"
+        },
+        {
+          "word": "hippo",
+          "meaning": "河马",
+          "scene": "a big hippo"
+        },
+        {
+          "word": "rhino",
+          "meaning": "犀牛",
+          "scene": "a strong rhino"
+        },
+        {
+          "word": "camel",
+          "meaning": "骆驼",
+          "scene": "a camel"
+        },
+        {
+          "word": "ostrich",
+          "meaning": "鸵鸟",
+          "scene": "a tall ostrich"
+        },
+        {
+          "word": "peacock",
+          "meaning": "孔雀",
+          "scene": "a colourful peacock"
+        },
+        {
+          "word": "flamingo",
+          "meaning": "火烈鸟",
+          "scene": "a pink flamingo"
+        },
+        {
+          "word": "bat",
+          "meaning": "蝙蝠",
+          "scene": "a little bat"
+        },
+        {
+          "word": "hamster",
+          "meaning": "仓鼠",
+          "scene": "a fluffy hamster"
+        },
+        {
+          "word": "puppy",
+          "meaning": "小狗；幼犬",
+          "scene": "a playful puppy"
+        },
+        {
+          "word": "kitten",
+          "meaning": "小猫；幼猫",
+          "scene": "a sleepy kitten"
+        }
+      ]
+    }
+  },
+  {
+    "group": "landscape",
+    "name": "自然探险",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-landscape-v15.png",
+    "sha256": "ec7c90b8084997698fe2405560ac62b5c13283f3924f75886afb5718d9e5722b",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "sky",
+          "meaning": "天空",
+          "scene": "the blue sky"
+        },
+        {
+          "word": "sea",
+          "meaning": "海",
+          "scene": "the blue sea"
+        },
+        {
+          "word": "ocean",
+          "meaning": "海洋",
+          "scene": "the deep ocean"
+        },
+        {
+          "word": "lake",
+          "meaning": "湖",
+          "scene": "a quiet lake"
+        },
+        {
+          "word": "pond",
+          "meaning": "池塘",
+          "scene": "a small pond"
+        },
+        {
+          "word": "forest",
+          "meaning": "森林",
+          "scene": "a green forest"
+        },
+        {
+          "word": "wood",
+          "meaning": "木头",
+          "scene": "a piece of wood"
+        },
+        {
+          "word": "desert",
+          "meaning": "沙漠",
+          "scene": "a sandy desert"
+        },
+        {
+          "word": "valley",
+          "meaning": "山谷",
+          "scene": "a green valley"
+        },
+        {
+          "word": "waterfall",
+          "meaning": "瀑布",
+          "scene": "a waterfall"
+        },
+        {
+          "word": "stream",
+          "meaning": "小溪",
+          "scene": "a little stream"
+        },
+        {
+          "word": "sand",
+          "meaning": "沙子",
+          "scene": "soft sand"
+        },
+        {
+          "word": "soil",
+          "meaning": "土壤",
+          "scene": "dark soil"
+        },
+        {
+          "word": "stone",
+          "meaning": "石头",
+          "scene": "a smooth stone"
+        },
+        {
+          "word": "seed",
+          "meaning": "种子",
+          "scene": "a tiny seed"
+        },
+        {
+          "word": "root",
+          "meaning": "根",
+          "scene": "a tree root"
+        },
+        {
+          "word": "branch",
+          "meaning": "树枝",
+          "scene": "a long branch"
+        },
+        {
+          "word": "bamboo",
+          "meaning": "竹子",
+          "scene": "green bamboo"
+        },
+        {
+          "word": "rainbow",
+          "meaning": "彩虹",
+          "scene": "a bright rainbow"
+        },
+        {
+          "word": "lightning",
+          "meaning": "闪电",
+          "scene": "a flash of lightning"
+        }
+      ]
+    }
+  },
+  {
+    "group": "transport",
+    "name": "出行与安全",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-transport-v15.png",
+    "sha256": "2bdb74d1a45eadaf14b84f76564703e94e56924627ea50a2c5800bb97e5b7eeb",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "ship",
+          "meaning": "大船；轮船",
+          "scene": "a big ship"
+        },
+        {
+          "word": "ferry",
+          "meaning": "渡船",
+          "scene": "a ferry"
+        },
+        {
+          "word": "canoe",
+          "meaning": "独木舟",
+          "scene": "a red canoe"
+        },
+        {
+          "word": "submarine",
+          "meaning": "潜水艇",
+          "scene": "a yellow submarine"
+        },
+        {
+          "word": "van",
+          "meaning": "厢式货车",
+          "scene": "a white van"
+        },
+        {
+          "word": "ambulance",
+          "meaning": "救护车",
+          "scene": "an ambulance"
+        },
+        {
+          "word": "fire engine",
+          "meaning": "消防车",
+          "scene": "a fire engine"
+        },
+        {
+          "word": "police car",
+          "meaning": "警车",
+          "scene": "a police car"
+        },
+        {
+          "word": "tractor",
+          "meaning": "拖拉机",
+          "scene": "a green tractor"
+        },
+        {
+          "word": "lorry",
+          "meaning": "卡车",
+          "scene": "a big lorry"
+        },
+        {
+          "word": "tram",
+          "meaning": "有轨电车",
+          "scene": "a city tram"
+        },
+        {
+          "word": "subway",
+          "meaning": "地铁",
+          "scene": "the subway"
+        },
+        {
+          "word": "railway station",
+          "meaning": "火车站",
+          "scene": "a railway station"
+        },
+        {
+          "word": "airport",
+          "meaning": "机场",
+          "scene": "a busy airport"
+        },
+        {
+          "word": "traffic light",
+          "meaning": "交通信号灯",
+          "scene": "a traffic light"
+        },
+        {
+          "word": "helmet",
+          "meaning": "头盔",
+          "scene": "a safety helmet"
+        },
+        {
+          "word": "seat",
+          "meaning": "座位",
+          "scene": "an empty seat"
+        },
+        {
+          "word": "ticket",
+          "meaning": "票",
+          "scene": "a train ticket"
+        },
+        {
+          "word": "suitcase",
+          "meaning": "行李箱",
+          "scene": "a small suitcase"
+        },
+        {
+          "word": "passport",
+          "meaning": "护照",
+          "scene": "my passport"
+        }
+      ]
+    }
+  },
+  {
+    "group": "jobs",
+    "name": "长大做什么",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-jobs-v15.png",
+    "sha256": "7fa8da87d8ded62275c939f03edd4d3c6b9bbcc3f9e8a5e309341f549733556c",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "doctor",
+          "meaning": "医生",
+          "scene": "a kind doctor"
+        },
+        {
+          "word": "nurse",
+          "meaning": "护士",
+          "scene": "a helpful nurse"
+        },
+        {
+          "word": "dentist",
+          "meaning": "牙医",
+          "scene": "a friendly dentist"
+        },
+        {
+          "word": "farmer",
+          "meaning": "农民",
+          "scene": "a busy farmer"
+        },
+        {
+          "word": "cook",
+          "meaning": "厨师",
+          "scene": "a good cook"
+        },
+        {
+          "word": "baker",
+          "meaning": "面包师",
+          "scene": "a happy baker"
+        },
+        {
+          "word": "driver",
+          "meaning": "司机",
+          "scene": "a bus driver"
+        },
+        {
+          "word": "pilot",
+          "meaning": "飞行员",
+          "scene": "a pilot"
+        },
+        {
+          "word": "firefighter",
+          "meaning": "消防员",
+          "scene": "a brave firefighter"
+        },
+        {
+          "word": "police officer",
+          "meaning": "警察",
+          "scene": "a police officer"
+        },
+        {
+          "word": "artist",
+          "meaning": "画家；艺术家",
+          "scene": "a young artist"
+        },
+        {
+          "word": "singer",
+          "meaning": "歌手",
+          "scene": "a singer"
+        },
+        {
+          "word": "dancer",
+          "meaning": "舞者",
+          "scene": "a dancer"
+        },
+        {
+          "word": "actor",
+          "meaning": "演员",
+          "scene": "an actor"
+        },
+        {
+          "word": "scientist",
+          "meaning": "科学家",
+          "scene": "a scientist"
+        },
+        {
+          "word": "engineer",
+          "meaning": "工程师",
+          "scene": "an engineer"
+        },
+        {
+          "word": "worker",
+          "meaning": "工人",
+          "scene": "a careful worker"
+        },
+        {
+          "word": "waiter",
+          "meaning": "服务员",
+          "scene": "a helpful waiter"
+        },
+        {
+          "word": "librarian",
+          "meaning": "图书管理员",
+          "scene": "a librarian"
+        },
+        {
+          "word": "vet",
+          "meaning": "兽医",
+          "scene": "a gentle vet"
+        }
+      ]
+    }
+  },
+  {
+    "group": "colours",
+    "name": "颜色与形状",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-colours-v15.png",
+    "sha256": "cc1b79361b842b95406e06a5b4e47b3835e6e8ee12e6b44b688b72307a6e5bff",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "red",
+          "meaning": "红色的",
+          "scene": "a red kite"
+        },
+        {
+          "word": "blue",
+          "meaning": "蓝色的",
+          "scene": "a blue boat"
+        },
+        {
+          "word": "yellow",
+          "meaning": "黄色的",
+          "scene": "a yellow duck"
+        },
+        {
+          "word": "green",
+          "meaning": "绿色的",
+          "scene": "a green leaf"
+        },
+        {
+          "word": "purple",
+          "meaning": "紫色的",
+          "scene": "a purple hat"
+        },
+        {
+          "word": "pink",
+          "meaning": "粉色的",
+          "scene": "a pink flower"
+        },
+        {
+          "word": "black",
+          "meaning": "黑色的",
+          "scene": "a black cat"
+        },
+        {
+          "word": "white",
+          "meaning": "白色的",
+          "scene": "a white rabbit"
+        },
+        {
+          "word": "brown",
+          "meaning": "棕色的",
+          "scene": "a brown bear"
+        },
+        {
+          "word": "grey",
+          "meaning": "灰色的",
+          "scene": "a grey cloud"
+        },
+        {
+          "word": "gold",
+          "meaning": "金色；金子",
+          "scene": "a gold star"
+        },
+        {
+          "word": "silver",
+          "meaning": "银色；银子",
+          "scene": "a silver spoon"
+        },
+        {
+          "word": "circle",
+          "meaning": "圆形",
+          "scene": "a red circle"
+        },
+        {
+          "word": "square",
+          "meaning": "正方形",
+          "scene": "a blue square"
+        },
+        {
+          "word": "triangle",
+          "meaning": "三角形",
+          "scene": "a yellow triangle"
+        },
+        {
+          "word": "rectangle",
+          "meaning": "长方形",
+          "scene": "a green rectangle"
+        },
+        {
+          "word": "oval",
+          "meaning": "椭圆形",
+          "scene": "a pink oval"
+        },
+        {
+          "word": "heart",
+          "meaning": "心形；心脏",
+          "scene": "a red heart"
+        },
+        {
+          "word": "diamond",
+          "meaning": "菱形；钻石",
+          "scene": "a purple diamond"
+        },
+        {
+          "word": "cube",
+          "meaning": "立方体",
+          "scene": "a wooden cube"
+        }
+      ]
+    }
+  },
+  {
+    "group": "time",
+    "name": "数字与时间",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-time-v15.png",
+    "sha256": "a71ff98551ff1dd644d87607972512529be63fe1ece9ab2b3becaa4cf49a24ea",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "one",
+          "meaning": "一",
+          "scene": "one apple"
+        },
+        {
+          "word": "two",
+          "meaning": "二",
+          "scene": "two birds"
+        },
+        {
+          "word": "three",
+          "meaning": "三",
+          "scene": "three balls"
+        },
+        {
+          "word": "four",
+          "meaning": "四",
+          "scene": "four ducks"
+        },
+        {
+          "word": "five",
+          "meaning": "五",
+          "scene": "five stars"
+        },
+        {
+          "word": "six",
+          "meaning": "六",
+          "scene": "six eggs"
+        },
+        {
+          "word": "seven",
+          "meaning": "七",
+          "scene": "seven flowers"
+        },
+        {
+          "word": "eight",
+          "meaning": "八",
+          "scene": "eight crayons"
+        },
+        {
+          "word": "nine",
+          "meaning": "九",
+          "scene": "nine cookies"
+        },
+        {
+          "word": "ten",
+          "meaning": "十",
+          "scene": "ten fingers"
+        },
+        {
+          "word": "eleven",
+          "meaning": "十一",
+          "scene": "eleven blocks"
+        },
+        {
+          "word": "twelve",
+          "meaning": "十二",
+          "scene": "twelve months"
+        },
+        {
+          "word": "twenty",
+          "meaning": "二十",
+          "scene": "twenty pencils"
+        },
+        {
+          "word": "thirty",
+          "meaning": "三十",
+          "scene": "thirty days"
+        },
+        {
+          "word": "hundred",
+          "meaning": "一百",
+          "scene": "one hundred beads"
+        },
+        {
+          "word": "morning",
+          "meaning": "早晨",
+          "scene": "in the morning"
+        },
+        {
+          "word": "afternoon",
+          "meaning": "下午",
+          "scene": "in the afternoon"
+        },
+        {
+          "word": "evening",
+          "meaning": "傍晚；晚上",
+          "scene": "in the evening"
+        },
+        {
+          "word": "night",
+          "meaning": "夜晚",
+          "scene": "at night"
+        },
+        {
+          "word": "today",
+          "meaning": "今天",
+          "scene": "today is sunny"
+        }
+      ]
+    }
+  },
+  {
+    "group": "opposites",
+    "name": "发现不同",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-opposites-v15.png",
+    "sha256": "a4fa8ce5821494baac5bd93319434e752cb881548968a0e200c69f43c1074919",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "big",
+          "meaning": "大的",
+          "scene": "a big elephant"
+        },
+        {
+          "word": "small",
+          "meaning": "小的",
+          "scene": "a small ant"
+        },
+        {
+          "word": "tall",
+          "meaning": "高的",
+          "scene": "a tall giraffe"
+        },
+        {
+          "word": "short",
+          "meaning": "矮的；短的",
+          "scene": "a short pencil"
+        },
+        {
+          "word": "long",
+          "meaning": "长的",
+          "scene": "a long snake"
+        },
+        {
+          "word": "round",
+          "meaning": "圆的",
+          "scene": "a round ball"
+        },
+        {
+          "word": "new",
+          "meaning": "新的",
+          "scene": "a new bag"
+        },
+        {
+          "word": "old",
+          "meaning": "旧的；年老的",
+          "scene": "an old shoe"
+        },
+        {
+          "word": "young",
+          "meaning": "年轻的",
+          "scene": "a young tree"
+        },
+        {
+          "word": "clean",
+          "meaning": "干净的",
+          "scene": "a clean plate"
+        },
+        {
+          "word": "dirty",
+          "meaning": "脏的",
+          "scene": "a dirty shoe"
+        },
+        {
+          "word": "hot",
+          "meaning": "热的",
+          "scene": "hot soup"
+        },
+        {
+          "word": "cold",
+          "meaning": "冷的",
+          "scene": "cold water"
+        },
+        {
+          "word": "wet",
+          "meaning": "湿的",
+          "scene": "a wet towel"
+        },
+        {
+          "word": "dry",
+          "meaning": "干的",
+          "scene": "a dry towel"
+        },
+        {
+          "word": "fast",
+          "meaning": "快的",
+          "scene": "a fast train"
+        },
+        {
+          "word": "slow",
+          "meaning": "慢的",
+          "scene": "a slow turtle"
+        },
+        {
+          "word": "heavy",
+          "meaning": "重的",
+          "scene": "a heavy box"
+        },
+        {
+          "word": "light",
+          "meaning": "轻的",
+          "scene": "a light feather"
+        },
+        {
+          "word": "soft",
+          "meaning": "柔软的",
+          "scene": "a soft pillow"
+        }
+      ]
+    }
+  },
+  {
+    "group": "feelings",
+    "name": "心情与性格",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-feelings-v15.png",
+    "sha256": "4004b765ecede07e57553af806c0be5dc605802bcc0701e805bbbcfd4d51f3db",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "happy",
+          "meaning": "开心的",
+          "scene": "a happy smile"
+        },
+        {
+          "word": "sad",
+          "meaning": "难过的",
+          "scene": "a sad face"
+        },
+        {
+          "word": "angry",
+          "meaning": "生气的",
+          "scene": "an angry face"
+        },
+        {
+          "word": "scared",
+          "meaning": "害怕的",
+          "scene": "a scared kitten"
+        },
+        {
+          "word": "tired",
+          "meaning": "累的",
+          "scene": "a tired runner"
+        },
+        {
+          "word": "hungry",
+          "meaning": "饿的",
+          "scene": "a hungry bear"
+        },
+        {
+          "word": "thirsty",
+          "meaning": "渴的",
+          "scene": "a thirsty dog"
+        },
+        {
+          "word": "sleepy",
+          "meaning": "困倦的",
+          "scene": "a sleepy baby"
+        },
+        {
+          "word": "excited",
+          "meaning": "兴奋的",
+          "scene": "an excited child"
+        },
+        {
+          "word": "surprised",
+          "meaning": "惊讶的",
+          "scene": "a surprised face"
+        },
+        {
+          "word": "worried",
+          "meaning": "担心的",
+          "scene": "a worried friend"
+        },
+        {
+          "word": "proud",
+          "meaning": "自豪的",
+          "scene": "a proud winner"
+        },
+        {
+          "word": "shy",
+          "meaning": "害羞的",
+          "scene": "a shy child"
+        },
+        {
+          "word": "brave",
+          "meaning": "勇敢的",
+          "scene": "a brave firefighter"
+        },
+        {
+          "word": "kind",
+          "meaning": "友善的",
+          "scene": "a kind friend"
+        },
+        {
+          "word": "calm",
+          "meaning": "平静的",
+          "scene": "a calm lake"
+        },
+        {
+          "word": "bored",
+          "meaning": "无聊的",
+          "scene": "a bored cat"
+        },
+        {
+          "word": "silly",
+          "meaning": "傻乎乎的；滑稽的",
+          "scene": "a silly dance"
+        },
+        {
+          "word": "lonely",
+          "meaning": "孤独的",
+          "scene": "a lonely bird"
+        },
+        {
+          "word": "friendly",
+          "meaning": "友好的",
+          "scene": "a friendly smile"
+        }
+      ]
+    }
+  },
+  {
+    "group": "places",
+    "name": "城市小旅行",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-places-v15.png",
+    "sha256": "ab03200ab930a40dd221e9812c7946c8890e655789ff09b67b7e42f895209c03",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "hospital",
+          "meaning": "医院",
+          "scene": "a hospital"
+        },
+        {
+          "word": "library",
+          "meaning": "图书馆",
+          "scene": "a quiet library"
+        },
+        {
+          "word": "museum",
+          "meaning": "博物馆",
+          "scene": "a science museum"
+        },
+        {
+          "word": "zoo",
+          "meaning": "动物园",
+          "scene": "a big zoo"
+        },
+        {
+          "word": "farm",
+          "meaning": "农场",
+          "scene": "a green farm"
+        },
+        {
+          "word": "supermarket",
+          "meaning": "超市",
+          "scene": "a supermarket"
+        },
+        {
+          "word": "restaurant",
+          "meaning": "餐馆",
+          "scene": "a family restaurant"
+        },
+        {
+          "word": "cafe",
+          "meaning": "咖啡馆",
+          "scene": "a little cafe"
+        },
+        {
+          "word": "bakery",
+          "meaning": "面包店",
+          "scene": "a bakery"
+        },
+        {
+          "word": "playground",
+          "meaning": "游乐场；操场",
+          "scene": "a school playground"
+        },
+        {
+          "word": "cinema",
+          "meaning": "电影院",
+          "scene": "a cinema"
+        },
+        {
+          "word": "pool",
+          "meaning": "游泳池",
+          "scene": "a swimming pool"
+        },
+        {
+          "word": "gym",
+          "meaning": "体育馆；健身房",
+          "scene": "a school gym"
+        },
+        {
+          "word": "hotel",
+          "meaning": "旅馆",
+          "scene": "a small hotel"
+        },
+        {
+          "word": "post office",
+          "meaning": "邮局",
+          "scene": "a post office"
+        },
+        {
+          "word": "bank",
+          "meaning": "银行",
+          "scene": "a bank"
+        },
+        {
+          "word": "factory",
+          "meaning": "工厂",
+          "scene": "a toy factory"
+        },
+        {
+          "word": "stadium",
+          "meaning": "体育场",
+          "scene": "a football stadium"
+        },
+        {
+          "word": "aquarium",
+          "meaning": "水族馆",
+          "scene": "an aquarium"
+        },
+        {
+          "word": "station",
+          "meaning": "车站",
+          "scene": "a bus station"
+        }
+      ]
+    }
+  },
+  {
+    "group": "sports",
+    "name": "运动与游戏",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-sports-v15.png",
+    "sha256": "97fe30d23afbc6d6026f925bb1eda6491db9d0beb6090124720ea2b576ea0e0a",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "football",
+          "meaning": "足球",
+          "scene": "a football"
+        },
+        {
+          "word": "basketball",
+          "meaning": "篮球",
+          "scene": "a basketball"
+        },
+        {
+          "word": "tennis",
+          "meaning": "网球",
+          "scene": "play tennis"
+        },
+        {
+          "word": "badminton",
+          "meaning": "羽毛球",
+          "scene": "play badminton"
+        },
+        {
+          "word": "baseball",
+          "meaning": "棒球",
+          "scene": "a baseball"
+        },
+        {
+          "word": "volleyball",
+          "meaning": "排球",
+          "scene": "a volleyball"
+        },
+        {
+          "word": "golf",
+          "meaning": "高尔夫球",
+          "scene": "play golf"
+        },
+        {
+          "word": "hockey",
+          "meaning": "曲棍球",
+          "scene": "play hockey"
+        },
+        {
+          "word": "rugby",
+          "meaning": "橄榄球",
+          "scene": "a rugby ball"
+        },
+        {
+          "word": "chess",
+          "meaning": "国际象棋",
+          "scene": "play chess"
+        },
+        {
+          "word": "puzzle",
+          "meaning": "拼图；谜题",
+          "scene": "a picture puzzle"
+        },
+        {
+          "word": "game",
+          "meaning": "游戏",
+          "scene": "a fun game"
+        },
+        {
+          "word": "team",
+          "meaning": "队；组",
+          "scene": "our team"
+        },
+        {
+          "word": "race",
+          "meaning": "比赛；赛跑",
+          "scene": "a running race"
+        },
+        {
+          "word": "goal",
+          "meaning": "球门；进球",
+          "scene": "a football goal"
+        },
+        {
+          "word": "net",
+          "meaning": "网",
+          "scene": "a tennis net"
+        },
+        {
+          "word": "racket",
+          "meaning": "球拍",
+          "scene": "a tennis racket"
+        },
+        {
+          "word": "baseball bat",
+          "meaning": "棒球棒",
+          "scene": "a baseball bat"
+        },
+        {
+          "word": "medal",
+          "meaning": "奖牌",
+          "scene": "a gold medal"
+        },
+        {
+          "word": "winner",
+          "meaning": "获胜者",
+          "scene": "a happy winner"
+        }
+      ]
+    }
+  },
+  {
+    "group": "health",
+    "name": "健康好习惯",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-health-v15.png",
+    "sha256": "781d64f0eece97e845a63cb48d25f20886c2b6becc2f34ba5c2bba5c0bcb34b2",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "breakfast",
+          "meaning": "早餐",
+          "scene": "a healthy breakfast"
+        },
+        {
+          "word": "lunch",
+          "meaning": "午餐",
+          "scene": "a tasty lunch"
+        },
+        {
+          "word": "dinner",
+          "meaning": "晚餐",
+          "scene": "a family dinner"
+        },
+        {
+          "word": "snack",
+          "meaning": "点心；零食",
+          "scene": "a small snack"
+        },
+        {
+          "word": "fruit",
+          "meaning": "水果",
+          "scene": "fresh fruit"
+        },
+        {
+          "word": "vegetable",
+          "meaning": "蔬菜",
+          "scene": "a green vegetable"
+        },
+        {
+          "word": "meal",
+          "meaning": "一餐；一顿饭",
+          "scene": "a warm meal"
+        },
+        {
+          "word": "vitamin",
+          "meaning": "维生素",
+          "scene": "a vitamin"
+        },
+        {
+          "word": "medicine",
+          "meaning": "药",
+          "scene": "some medicine"
+        },
+        {
+          "word": "bandage",
+          "meaning": "绷带",
+          "scene": "a clean bandage"
+        },
+        {
+          "word": "thermometer",
+          "meaning": "温度计",
+          "scene": "a thermometer"
+        },
+        {
+          "word": "mask",
+          "meaning": "口罩；面罩",
+          "scene": "a face mask"
+        },
+        {
+          "word": "cough",
+          "meaning": "咳嗽",
+          "scene": "a little cough"
+        },
+        {
+          "word": "sneeze",
+          "meaning": "打喷嚏",
+          "scene": "a loud sneeze"
+        },
+        {
+          "word": "fever",
+          "meaning": "发烧",
+          "scene": "a high fever"
+        },
+        {
+          "word": "headache",
+          "meaning": "头痛",
+          "scene": "a headache"
+        },
+        {
+          "word": "stomachache",
+          "meaning": "肚子痛",
+          "scene": "a stomachache"
+        },
+        {
+          "word": "exercise",
+          "meaning": "锻炼",
+          "scene": "daily exercise"
+        },
+        {
+          "word": "rest",
+          "meaning": "休息",
+          "scene": "a good rest"
+        },
+        {
+          "word": "healthy",
+          "meaning": "健康的",
+          "scene": "a healthy child"
+        }
+      ]
+    }
+  },
+  {
+    "group": "positions",
+    "name": "位置在哪里",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-positions-v15.png",
+    "sha256": "30ff91bfb04a27c220a94d493738571965ee87bc2b3e3c7c8f1d841d3a00ce7a",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "in",
+          "meaning": "在……里面",
+          "scene": "in a box"
+        },
+        {
+          "word": "on",
+          "meaning": "在……上面",
+          "scene": "on the table"
+        },
+        {
+          "word": "under",
+          "meaning": "在……下面",
+          "scene": "under the bed"
+        },
+        {
+          "word": "behind",
+          "meaning": "在……后面",
+          "scene": "behind a tree"
+        },
+        {
+          "word": "beside",
+          "meaning": "在……旁边",
+          "scene": "beside the chair"
+        },
+        {
+          "word": "between",
+          "meaning": "在……中间",
+          "scene": "between two trees"
+        },
+        {
+          "word": "above",
+          "meaning": "在……上方",
+          "scene": "above the clouds"
+        },
+        {
+          "word": "below",
+          "meaning": "在……下方",
+          "scene": "below the window"
+        },
+        {
+          "word": "near",
+          "meaning": "在……附近",
+          "scene": "near the school"
+        },
+        {
+          "word": "far",
+          "meaning": "远的；远地",
+          "scene": "far away"
+        },
+        {
+          "word": "inside",
+          "meaning": "在里面",
+          "scene": "inside the house"
+        },
+        {
+          "word": "outside",
+          "meaning": "在外面",
+          "scene": "outside the house"
+        },
+        {
+          "word": "left",
+          "meaning": "左边",
+          "scene": "on the left"
+        },
+        {
+          "word": "right",
+          "meaning": "右边",
+          "scene": "on the right"
+        },
+        {
+          "word": "up",
+          "meaning": "向上",
+          "scene": "look up"
+        },
+        {
+          "word": "down",
+          "meaning": "向下",
+          "scene": "look down"
+        },
+        {
+          "word": "front",
+          "meaning": "前面",
+          "scene": "in front of the door"
+        },
+        {
+          "word": "middle",
+          "meaning": "中间",
+          "scene": "in the middle"
+        },
+        {
+          "word": "top",
+          "meaning": "顶部",
+          "scene": "at the top"
+        },
+        {
+          "word": "bottom",
+          "meaning": "底部",
+          "scene": "at the bottom"
+        }
+      ]
+    }
+  },
+  {
+    "group": "actions2",
+    "name": "一起学本领",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-actions2-v15.png",
+    "sha256": "a36bf62448d39eb15f2d8686fbdc8ed87d3b28023c2c90c12faf5a0467347c3e",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "look",
+          "meaning": "看",
+          "scene": "look at the moon"
+        },
+        {
+          "word": "listen",
+          "meaning": "听",
+          "scene": "listen to music"
+        },
+        {
+          "word": "speak",
+          "meaning": "说；讲",
+          "scene": "speak English"
+        },
+        {
+          "word": "talk",
+          "meaning": "交谈",
+          "scene": "talk to a friend"
+        },
+        {
+          "word": "say",
+          "meaning": "说",
+          "scene": "say hello"
+        },
+        {
+          "word": "tell",
+          "meaning": "告诉；讲述",
+          "scene": "tell a story"
+        },
+        {
+          "word": "ask",
+          "meaning": "问",
+          "scene": "ask a question"
+        },
+        {
+          "word": "answer",
+          "meaning": "回答",
+          "scene": "answer a question"
+        },
+        {
+          "word": "learn",
+          "meaning": "学习",
+          "scene": "learn English"
+        },
+        {
+          "word": "study",
+          "meaning": "学习；研读",
+          "scene": "study together"
+        },
+        {
+          "word": "count",
+          "meaning": "数数",
+          "scene": "count the stars"
+        },
+        {
+          "word": "spell",
+          "meaning": "拼写",
+          "scene": "spell a word"
+        },
+        {
+          "word": "help",
+          "meaning": "帮助",
+          "scene": "help a friend"
+        },
+        {
+          "word": "share",
+          "meaning": "分享",
+          "scene": "share a toy"
+        },
+        {
+          "word": "give",
+          "meaning": "给",
+          "scene": "give a gift"
+        },
+        {
+          "word": "take",
+          "meaning": "拿；取",
+          "scene": "take a book"
+        },
+        {
+          "word": "bring",
+          "meaning": "带来",
+          "scene": "bring a ball"
+        },
+        {
+          "word": "carry",
+          "meaning": "搬；携带",
+          "scene": "carry a bag"
+        },
+        {
+          "word": "push",
+          "meaning": "推",
+          "scene": "push a cart"
+        },
+        {
+          "word": "pull",
+          "meaning": "拉",
+          "scene": "pull a wagon"
+        }
+      ]
+    }
+  },
+  {
+    "group": "actions3",
+    "name": "动手与表达",
+    "mode": "built-in image_gen",
+    "asset": "tmp/content600/assets/polly-expand-actions3-v15.png",
+    "sha256": "95f8c9f2142db300f987d313f00e91187f9a29487b883ad20568bba60781220b",
+    "prompt_spec": {
+      "style": "Polly plush 3D, warm ivory paper, 4 columns by 5 rows, safe padding, varied poses, no duplicate scenes",
+      "cells": [
+        {
+          "word": "catch",
+          "meaning": "接住；抓住",
+          "scene": "catch a ball"
+        },
+        {
+          "word": "throw",
+          "meaning": "扔；投",
+          "scene": "throw a ball"
+        },
+        {
+          "word": "kick",
+          "meaning": "踢",
+          "scene": "kick a ball"
+        },
+        {
+          "word": "hit",
+          "meaning": "击打",
+          "scene": "hit the ball"
+        },
+        {
+          "word": "hold",
+          "meaning": "握住；拿着",
+          "scene": "hold my hand"
+        },
+        {
+          "word": "pick",
+          "meaning": "摘；挑选",
+          "scene": "pick a flower"
+        },
+        {
+          "word": "plant",
+          "meaning": "种植",
+          "scene": "plant a seed"
+        },
+        {
+          "word": "grow",
+          "meaning": "生长",
+          "scene": "grow tall"
+        },
+        {
+          "word": "build",
+          "meaning": "建造",
+          "scene": "build a tower"
+        },
+        {
+          "word": "make",
+          "meaning": "制作",
+          "scene": "make a kite"
+        },
+        {
+          "word": "cut",
+          "meaning": "剪；切",
+          "scene": "cut the paper"
+        },
+        {
+          "word": "fold",
+          "meaning": "折叠",
+          "scene": "fold the paper"
+        },
+        {
+          "word": "tie",
+          "meaning": "系；绑",
+          "scene": "tie a bow"
+        },
+        {
+          "word": "wear",
+          "meaning": "穿；戴",
+          "scene": "wear a hat"
+        },
+        {
+          "word": "bake",
+          "meaning": "烘焙",
+          "scene": "bake a cake"
+        },
+        {
+          "word": "tidy",
+          "meaning": "整理",
+          "scene": "tidy the room"
+        },
+        {
+          "word": "laugh",
+          "meaning": "大笑",
+          "scene": "laugh together"
+        },
+        {
+          "word": "smile",
+          "meaning": "微笑",
+          "scene": "smile at a friend"
+        },
+        {
+          "word": "cry",
+          "meaning": "哭",
+          "scene": "cry softly"
+        },
+        {
+          "word": "hug",
+          "meaning": "拥抱",
+          "scene": "hug a friend"
+        }
+      ]
+    }
+  }
+]

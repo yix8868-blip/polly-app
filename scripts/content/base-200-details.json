@@ -1,0 +1,3642 @@
+{
+  "cat": {
+    "id": "cat",
+    "tile": 0,
+    "ex": [
+      {
+        "en": "Look at the cat!",
+        "zh": "看那只小猫！"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "animals",
+    "phrase": {
+      "en": "a little cat",
+      "zh": "一只小猫"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fdf8f2",
+    "reviewPaper": "#fdf8f3"
+  },
+  "dog": {
+    "id": "dog",
+    "tile": 1,
+    "ex": [
+      {
+        "en": "I like dogs.",
+        "zh": "我喜欢小狗。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "animals",
+    "phrase": {
+      "en": "a happy dog",
+      "zh": "一只开心的小狗"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fdf9f3",
+    "reviewPaper": "#fdf9f4"
+  },
+  "rabbit": {
+    "id": "rabbit",
+    "tile": 2,
+    "ex": [
+      {
+        "en": "A white rabbit.",
+        "zh": "一只白兔。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "animals",
+    "phrase": {
+      "en": "a white rabbit",
+      "zh": "一只白兔"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fdfaf5",
+    "reviewPaper": "#fefaf5"
+  },
+  "duck": {
+    "id": "duck",
+    "tile": 3,
+    "ex": [
+      {
+        "en": "The duck is walking.",
+        "zh": "鸭子在走路。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "animals",
+    "phrase": {
+      "en": "a yellow duck",
+      "zh": "一只黄鸭"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fdfaf4",
+    "reviewPaper": "#fdfaf4"
+  },
+  "bird": {
+    "id": "bird",
+    "tile": 4,
+    "ex": [
+      {
+        "en": "The bird is blue.",
+        "zh": "这只小鸟是蓝色的。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "animals",
+    "phrase": {
+      "en": "a blue bird",
+      "zh": "一只蓝色的小鸟"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fefaf5",
+    "reviewPaper": "#fdf9f4"
+  },
+  "apple": {
+    "id": "apple",
+    "tile": 5,
+    "ex": [
+      {
+        "en": "I like apples.",
+        "zh": "我喜欢苹果。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "fruit",
+    "phrase": {
+      "en": "a red apple",
+      "zh": "一个红苹果"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fefaf4",
+    "reviewPaper": "#fef9f4"
+  },
+  "banana": {
+    "id": "banana",
+    "tile": 6,
+    "ex": [
+      {
+        "en": "A yellow banana.",
+        "zh": "一根黄色的香蕉。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "fruit",
+    "phrase": {
+      "en": "a yellow banana",
+      "zh": "一根黄香蕉"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fffbf7",
+    "reviewPaper": "#fefaf4"
+  },
+  "orange": {
+    "id": "orange",
+    "tile": 7,
+    "ex": [
+      {
+        "en": "This is an orange.",
+        "zh": "这是一个橙子。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "fruit",
+    "phrase": {
+      "en": "an orange",
+      "zh": "一个橙子"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fdf9f4",
+    "reviewPaper": "#fdf9f4"
+  },
+  "strawberry": {
+    "id": "strawberry",
+    "tile": 8,
+    "ex": [
+      {
+        "en": "A red strawberry.",
+        "zh": "一颗红色的草莓。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "fruit",
+    "phrase": {
+      "en": "a big strawberry",
+      "zh": "一颗大草莓"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fefaf4",
+    "reviewPaper": "#fef9f4"
+  },
+  "watermelon": {
+    "id": "watermelon",
+    "tile": 9,
+    "ex": [
+      {
+        "en": "A big watermelon.",
+        "zh": "一个大西瓜。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "fruit",
+    "phrase": {
+      "en": "a big watermelon",
+      "zh": "一个大西瓜"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fef9f4",
+    "reviewPaper": "#fefaf4"
+  },
+  "ball": {
+    "id": "ball",
+    "tile": 10,
+    "ex": [
+      {
+        "en": "Let's play with a ball.",
+        "zh": "我们来玩球吧。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "play",
+    "phrase": {
+      "en": "kick a ball",
+      "zh": "踢球"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fefaf4",
+    "reviewPaper": "#fefaf5"
+  },
+  "book": {
+    "id": "book",
+    "tile": 11,
+    "ex": [
+      {
+        "en": "Open the book.",
+        "zh": "打开书。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "play",
+    "phrase": {
+      "en": "read a book",
+      "zh": "读书"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fefbf5",
+    "reviewPaper": "#fefaf6"
+  },
+  "pencil": {
+    "id": "pencil",
+    "tile": 12,
+    "ex": [
+      {
+        "en": "This is my pencil.",
+        "zh": "这是我的铅笔。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "play",
+    "phrase": {
+      "en": "a red pencil",
+      "zh": "一支红铅笔"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fefaf4",
+    "reviewPaper": "#fefaf6"
+  },
+  "teddy bear": {
+    "id": "teddy bear",
+    "tile": 13,
+    "ex": [
+      {
+        "en": "I love my teddy bear.",
+        "zh": "我喜欢我的玩具熊。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "play",
+    "phrase": {
+      "en": "a teddy bear",
+      "zh": "一只玩具熊"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fdf9f4",
+    "reviewPaper": "#fef9f4"
+  },
+  "kite": {
+    "id": "kite",
+    "tile": 14,
+    "ex": [
+      {
+        "en": "Look at the kite!",
+        "zh": "看那个风筝！"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "play",
+    "phrase": {
+      "en": "fly a kite",
+      "zh": "放风筝"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fefbf6",
+    "reviewPaper": "#fefbf7"
+  },
+  "car": {
+    "id": "car",
+    "tile": 15,
+    "ex": [
+      {
+        "en": "The car is blue.",
+        "zh": "这辆小汽车是蓝色的。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "travel",
+    "phrase": {
+      "en": "a blue car",
+      "zh": "一辆蓝色小汽车"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fdf9f4",
+    "reviewPaper": "#fdfaf6"
+  },
+  "bus": {
+    "id": "bus",
+    "tile": 16,
+    "ex": [
+      {
+        "en": "A yellow bus.",
+        "zh": "一辆黄色的公共汽车。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "travel",
+    "phrase": {
+      "en": "a yellow bus",
+      "zh": "一辆黄色公共汽车"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fefbf5",
+    "reviewPaper": "#fefaf6"
+  },
+  "train": {
+    "id": "train",
+    "tile": 17,
+    "ex": [
+      {
+        "en": "Look at the train!",
+        "zh": "看那辆火车！"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "travel",
+    "phrase": {
+      "en": "a green train",
+      "zh": "一列绿色火车"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fefaf4",
+    "reviewPaper": "#fefaf5"
+  },
+  "airplane": {
+    "id": "airplane",
+    "tile": 18,
+    "ex": [
+      {
+        "en": "An airplane can fly.",
+        "zh": "飞机会飞。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "travel",
+    "phrase": {
+      "en": "a blue airplane",
+      "zh": "一架蓝色飞机"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fefbf6",
+    "reviewPaper": "#fefbf7"
+  },
+  "bike": {
+    "id": "bike",
+    "tile": 19,
+    "ex": [
+      {
+        "en": "This is my bike.",
+        "zh": "这是我的自行车。"
+      }
+    ],
+    "tip": "听一遍单词，再结合 Polly 的图片和例句理解。",
+    "theme": "travel",
+    "phrase": {
+      "en": "ride a bike",
+      "zh": "骑自行车"
+    },
+    "sheet": "story",
+    "reviewSheet": "storyReview",
+    "paper": "#fdfaf5",
+    "reviewPaper": "#fefbf6"
+  },
+  "fish": {
+    "id": "fish",
+    "tile": 0,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Look at the fish!",
+        "zh": "看那条鱼！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little fish",
+      "zh": "一条小鱼"
+    },
+    "paper": "#fef6f0"
+  },
+  "turtle": {
+    "id": "turtle",
+    "tile": 1,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The turtle is walking.",
+        "zh": "乌龟在走路。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a green turtle",
+      "zh": "一只绿海龟"
+    },
+    "paper": "#fef6f0"
+  },
+  "frog": {
+    "id": "frog",
+    "tile": 2,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The frog can jump.",
+        "zh": "青蛙会跳。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a green frog",
+      "zh": "一只绿青蛙"
+    },
+    "paper": "#fef6f0"
+  },
+  "butterfly": {
+    "id": "butterfly",
+    "tile": 3,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Look at the butterfly!",
+        "zh": "看那只蝴蝶！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a pretty butterfly",
+      "zh": "一只漂亮的蝴蝶"
+    },
+    "paper": "#fef5ef"
+  },
+  "bee": {
+    "id": "bee",
+    "tile": 4,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The bee can fly.",
+        "zh": "蜜蜂会飞。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little bee",
+      "zh": "一只小蜜蜂"
+    },
+    "paper": "#fef6f0"
+  },
+  "elephant": {
+    "id": "elephant",
+    "tile": 5,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The elephant is big.",
+        "zh": "大象很大。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a big elephant",
+      "zh": "一头大象"
+    },
+    "paper": "#fef6f0"
+  },
+  "monkey": {
+    "id": "monkey",
+    "tile": 6,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The monkey is funny.",
+        "zh": "猴子很有趣。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a funny monkey",
+      "zh": "一只滑稽的猴子"
+    },
+    "paper": "#fef6f0"
+  },
+  "lion": {
+    "id": "lion",
+    "tile": 7,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Look at the lion!",
+        "zh": "看那只狮子！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a big lion",
+      "zh": "一头大狮子"
+    },
+    "paper": "#fef6f0"
+  },
+  "tiger": {
+    "id": "tiger",
+    "tile": 8,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The tiger has stripes.",
+        "zh": "老虎身上有条纹。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a big tiger",
+      "zh": "一只大老虎"
+    },
+    "paper": "#fef6f0"
+  },
+  "bear": {
+    "id": "bear",
+    "tile": 9,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The bear is brown.",
+        "zh": "这只熊是棕色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a brown bear",
+      "zh": "一只棕熊"
+    },
+    "paper": "#fef7f1"
+  },
+  "panda": {
+    "id": "panda",
+    "tile": 10,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The panda is black and white.",
+        "zh": "熊猫是黑白相间的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a cute panda",
+      "zh": "一只可爱的熊猫"
+    },
+    "paper": "#fef6f1"
+  },
+  "giraffe": {
+    "id": "giraffe",
+    "tile": 11,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The giraffe is tall.",
+        "zh": "长颈鹿很高。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a tall giraffe",
+      "zh": "一只高高的长颈鹿"
+    },
+    "paper": "#fef6f0"
+  },
+  "zebra": {
+    "id": "zebra",
+    "tile": 12,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The zebra has stripes.",
+        "zh": "斑马身上有条纹。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a zebra",
+      "zh": "一匹斑马"
+    },
+    "paper": "#fef6f0"
+  },
+  "horse": {
+    "id": "horse",
+    "tile": 13,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The horse can run.",
+        "zh": "马会跑。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a brown horse",
+      "zh": "一匹棕马"
+    },
+    "paper": "#fef6ef"
+  },
+  "cow": {
+    "id": "cow",
+    "tile": 14,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Look at the cow!",
+        "zh": "看那头奶牛！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a cow",
+      "zh": "一头奶牛"
+    },
+    "paper": "#fef6f0"
+  },
+  "pig": {
+    "id": "pig",
+    "tile": 15,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The pig is pink.",
+        "zh": "这只小猪是粉色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a pink pig",
+      "zh": "一只粉色的小猪"
+    },
+    "paper": "#fdf5ef"
+  },
+  "sheep": {
+    "id": "sheep",
+    "tile": 16,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The sheep is white.",
+        "zh": "这只绵羊是白色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a white sheep",
+      "zh": "一只白绵羊"
+    },
+    "paper": "#fef6f1"
+  },
+  "chicken": {
+    "id": "chicken",
+    "tile": 17,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Look at the chicken!",
+        "zh": "看那只母鸡！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little chicken",
+      "zh": "一只小鸡"
+    },
+    "paper": "#fef6f1"
+  },
+  "mouse": {
+    "id": "mouse",
+    "tile": 18,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The mouse is small.",
+        "zh": "老鼠很小。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little mouse",
+      "zh": "一只小老鼠"
+    },
+    "paper": "#fff7f0"
+  },
+  "snake": {
+    "id": "snake",
+    "tile": 19,
+    "sheet": "animals",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The snake is green.",
+        "zh": "这条蛇是绿色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a long snake",
+      "zh": "一条长蛇"
+    },
+    "paper": "#fef6f0"
+  },
+  "pear": {
+    "id": "pear",
+    "tile": 0,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "This is a pear.",
+        "zh": "这是一个梨。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a green pear",
+      "zh": "一个绿梨"
+    },
+    "paper": "#fdf9f4"
+  },
+  "peach": {
+    "id": "peach",
+    "tile": 1,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "I like peaches.",
+        "zh": "我喜欢桃子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a sweet peach",
+      "zh": "一个甜桃子"
+    },
+    "paper": "#fef8f4"
+  },
+  "grape": {
+    "id": "grape",
+    "tile": 2,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "This grape is purple.",
+        "zh": "这颗葡萄是紫色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a purple grape",
+      "zh": "一颗紫葡萄"
+    },
+    "paper": "#fdf9f4"
+  },
+  "lemon": {
+    "id": "lemon",
+    "tile": 3,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "The lemon is yellow.",
+        "zh": "柠檬是黄色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a yellow lemon",
+      "zh": "一个黄柠檬"
+    },
+    "paper": "#fdf8f4"
+  },
+  "mango": {
+    "id": "mango",
+    "tile": 4,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "I like mangoes.",
+        "zh": "我喜欢芒果。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a sweet mango",
+      "zh": "一个甜芒果"
+    },
+    "paper": "#fef9f5"
+  },
+  "cherry": {
+    "id": "cherry",
+    "tile": 5,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "The cherry is red.",
+        "zh": "这颗樱桃是红色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a red cherry",
+      "zh": "一颗红樱桃"
+    },
+    "paper": "#fff9f5"
+  },
+  "pineapple": {
+    "id": "pineapple",
+    "tile": 6,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "This is a pineapple.",
+        "zh": "这是一个菠萝。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a big pineapple",
+      "zh": "一个大菠萝"
+    },
+    "paper": "#fefaf5"
+  },
+  "carrot": {
+    "id": "carrot",
+    "tile": 7,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "The carrot is orange.",
+        "zh": "胡萝卜是橙色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an orange carrot",
+      "zh": "一根橙色的胡萝卜"
+    },
+    "paper": "#fef9f5"
+  },
+  "tomato": {
+    "id": "tomato",
+    "tile": 8,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "The tomato is red.",
+        "zh": "西红柿是红色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a red tomato",
+      "zh": "一个红番茄"
+    },
+    "paper": "#fef9f4"
+  },
+  "potato": {
+    "id": "potato",
+    "tile": 9,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "This is a potato.",
+        "zh": "这是一个土豆。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a potato",
+      "zh": "一个土豆"
+    },
+    "paper": "#fdf9f4"
+  },
+  "corn": {
+    "id": "corn",
+    "tile": 10,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "The corn is yellow.",
+        "zh": "玉米是黄色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some corn",
+      "zh": "一些玉米"
+    },
+    "paper": "#fef9f5"
+  },
+  "broccoli": {
+    "id": "broccoli",
+    "tile": 11,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "The broccoli is green.",
+        "zh": "西兰花是绿色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some broccoli",
+      "zh": "一些西兰花"
+    },
+    "paper": "#fef9f5"
+  },
+  "bread": {
+    "id": "bread",
+    "tile": 12,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "I like bread.",
+        "zh": "我喜欢面包。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some bread",
+      "zh": "一些面包"
+    },
+    "paper": "#fdf9f5"
+  },
+  "egg": {
+    "id": "egg",
+    "tile": 13,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "This is an egg.",
+        "zh": "这是一个鸡蛋。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an egg",
+      "zh": "一个鸡蛋"
+    },
+    "paper": "#fdf9f4"
+  },
+  "milk": {
+    "id": "milk",
+    "tile": 14,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "I drink milk.",
+        "zh": "我喝牛奶。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some milk",
+      "zh": "一些牛奶"
+    },
+    "paper": "#fef9f5"
+  },
+  "rice": {
+    "id": "rice",
+    "tile": 15,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "I like rice.",
+        "zh": "我喜欢米饭。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some rice",
+      "zh": "一些米饭"
+    },
+    "paper": "#fdf9f5"
+  },
+  "cheese": {
+    "id": "cheese",
+    "tile": 16,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "This cheese is yellow.",
+        "zh": "这块奶酪是黄色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some cheese",
+      "zh": "一些奶酪"
+    },
+    "paper": "#fefaf6"
+  },
+  "cake": {
+    "id": "cake",
+    "tile": 17,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Look at the cake!",
+        "zh": "看那个蛋糕！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little cake",
+      "zh": "一个小蛋糕"
+    },
+    "paper": "#fefaf6"
+  },
+  "cookie": {
+    "id": "cookie",
+    "tile": 18,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "I like this cookie.",
+        "zh": "我喜欢这块饼干。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a cookie",
+      "zh": "一块饼干"
+    },
+    "paper": "#fefaf5"
+  },
+  "ice cream": {
+    "id": "ice cream",
+    "tile": 19,
+    "sheet": "food",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "I like ice cream.",
+        "zh": "我喜欢冰淇淋。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an ice cream",
+      "zh": "一个冰淇淋"
+    },
+    "paper": "#fefaf6"
+  },
+  "cup": {
+    "id": "cup",
+    "tile": 0,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "This is my cup.",
+        "zh": "这是我的杯子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a cup",
+      "zh": "一个杯子"
+    },
+    "paper": "#fdf8f3"
+  },
+  "bowl": {
+    "id": "bowl",
+    "tile": 1,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "This is a bowl.",
+        "zh": "这是一个碗。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a bowl",
+      "zh": "一个碗"
+    },
+    "paper": "#fdf8f3"
+  },
+  "plate": {
+    "id": "plate",
+    "tile": 2,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "The plate is round.",
+        "zh": "盘子是圆的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a plate",
+      "zh": "一个盘子"
+    },
+    "paper": "#fdf8f4"
+  },
+  "spoon": {
+    "id": "spoon",
+    "tile": 3,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "I have a spoon.",
+        "zh": "我有一把勺子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a spoon",
+      "zh": "一把勺子"
+    },
+    "paper": "#fef8f4"
+  },
+  "fork": {
+    "id": "fork",
+    "tile": 4,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "This is my fork.",
+        "zh": "这是我的叉子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a fork",
+      "zh": "一把叉子"
+    },
+    "paper": "#fdf9f4"
+  },
+  "chair": {
+    "id": "chair",
+    "tile": 5,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Sit on the chair.",
+        "zh": "坐在椅子上。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "sit on a chair",
+      "zh": "坐在椅子上"
+    },
+    "paper": "#fdf8f4"
+  },
+  "table": {
+    "id": "table",
+    "tile": 6,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Look at the table!",
+        "zh": "看那张桌子！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little table",
+      "zh": "一张小桌子"
+    },
+    "paper": "#fdf8f4"
+  },
+  "bed": {
+    "id": "bed",
+    "tile": 7,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "This is my bed.",
+        "zh": "这是我的床。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a soft bed",
+      "zh": "一张柔软的床"
+    },
+    "paper": "#fef9f5"
+  },
+  "door": {
+    "id": "door",
+    "tile": 8,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Open the door.",
+        "zh": "打开门。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a door",
+      "zh": "一扇门"
+    },
+    "paper": "#fdf8f4"
+  },
+  "window": {
+    "id": "window",
+    "tile": 9,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Open the window.",
+        "zh": "打开窗户。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a window",
+      "zh": "一扇窗"
+    },
+    "paper": "#fdf8f4"
+  },
+  "clock": {
+    "id": "clock",
+    "tile": 10,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Look at the clock!",
+        "zh": "看那个时钟！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a clock",
+      "zh": "一个时钟"
+    },
+    "paper": "#fdf8f4"
+  },
+  "lamp": {
+    "id": "lamp",
+    "tile": 11,
+    "sheet": "home",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Turn on the lamp.",
+        "zh": "打开台灯。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a lamp",
+      "zh": "一盏台灯"
+    },
+    "paper": "#fef8f4"
+  },
+  "bag": {
+    "id": "bag",
+    "tile": 12,
+    "sheet": "home",
+    "theme": "school",
+    "ex": [
+      {
+        "en": "This is my bag.",
+        "zh": "这是我的书包。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a school bag",
+      "zh": "一个书包"
+    },
+    "paper": "#fdf8f4"
+  },
+  "eraser": {
+    "id": "eraser",
+    "tile": 13,
+    "sheet": "home",
+    "theme": "school",
+    "ex": [
+      {
+        "en": "I have an eraser.",
+        "zh": "我有一块橡皮。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an eraser",
+      "zh": "一块橡皮"
+    },
+    "paper": "#fdf7f3"
+  },
+  "ruler": {
+    "id": "ruler",
+    "tile": 14,
+    "sheet": "home",
+    "theme": "school",
+    "ex": [
+      {
+        "en": "This is my ruler.",
+        "zh": "这是我的尺子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a ruler",
+      "zh": "一把尺子"
+    },
+    "paper": "#fef8f4"
+  },
+  "crayon": {
+    "id": "crayon",
+    "tile": 15,
+    "sheet": "home",
+    "theme": "school",
+    "ex": [
+      {
+        "en": "The crayon is red.",
+        "zh": "这支蜡笔是红色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a crayon",
+      "zh": "一支蜡笔"
+    },
+    "paper": "#fdf8f4"
+  },
+  "scissors": {
+    "id": "scissors",
+    "tile": 16,
+    "sheet": "home",
+    "theme": "school",
+    "ex": [
+      {
+        "en": "These are my scissors.",
+        "zh": "这是我的剪刀。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a pair of scissors",
+      "zh": "一把剪刀"
+    },
+    "paper": "#fef9f5"
+  },
+  "hat": {
+    "id": "hat",
+    "tile": 17,
+    "sheet": "home",
+    "theme": "clothes",
+    "ex": [
+      {
+        "en": "This is my hat.",
+        "zh": "这是我的帽子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little hat",
+      "zh": "一顶小帽子"
+    },
+    "paper": "#fdf9f5"
+  },
+  "shoe": {
+    "id": "shoe",
+    "tile": 18,
+    "sheet": "home",
+    "theme": "clothes",
+    "ex": [
+      {
+        "en": "This shoe is blue.",
+        "zh": "这只鞋是蓝色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a shoe",
+      "zh": "一只鞋"
+    },
+    "paper": "#fdf9f5"
+  },
+  "sock": {
+    "id": "sock",
+    "tile": 19,
+    "sheet": "home",
+    "theme": "clothes",
+    "ex": [
+      {
+        "en": "Look at this sock!",
+        "zh": "看这只袜子！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a sock",
+      "zh": "一只袜子"
+    },
+    "paper": "#fef8f5"
+  },
+  "shirt": {
+    "id": "shirt",
+    "tile": 0,
+    "sheet": "nature",
+    "theme": "clothes",
+    "ex": [
+      {
+        "en": "My shirt is blue.",
+        "zh": "我的衬衫是蓝色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a shirt",
+      "zh": "一件衬衫"
+    },
+    "paper": "#fef8f4"
+  },
+  "dress": {
+    "id": "dress",
+    "tile": 1,
+    "sheet": "nature",
+    "theme": "clothes",
+    "ex": [
+      {
+        "en": "The dress is yellow.",
+        "zh": "这条连衣裙是黄色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a pretty dress",
+      "zh": "一条漂亮的连衣裙"
+    },
+    "paper": "#fdf8f4"
+  },
+  "coat": {
+    "id": "coat",
+    "tile": 2,
+    "sheet": "nature",
+    "theme": "clothes",
+    "ex": [
+      {
+        "en": "Put on your coat.",
+        "zh": "穿上你的外套。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a warm coat",
+      "zh": "一件暖和的外套"
+    },
+    "paper": "#fef8f5"
+  },
+  "umbrella": {
+    "id": "umbrella",
+    "tile": 3,
+    "sheet": "nature",
+    "theme": "clothes",
+    "ex": [
+      {
+        "en": "I have an umbrella.",
+        "zh": "我有一把雨伞。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an umbrella",
+      "zh": "一把雨伞"
+    },
+    "paper": "#fef8f4"
+  },
+  "sun": {
+    "id": "sun",
+    "tile": 4,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "The sun is bright.",
+        "zh": "太阳很明亮。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "the bright sun",
+      "zh": "明亮的太阳"
+    },
+    "paper": "#fef9f4"
+  },
+  "moon": {
+    "id": "moon",
+    "tile": 5,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "Look at the moon!",
+        "zh": "看那轮月亮！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "the moon",
+      "zh": "月亮"
+    },
+    "paper": "#fef8f4"
+  },
+  "star": {
+    "id": "star",
+    "tile": 6,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "Look at the star!",
+        "zh": "看那颗星星！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little star",
+      "zh": "一颗小星星"
+    },
+    "paper": "#fef9f4"
+  },
+  "cloud": {
+    "id": "cloud",
+    "tile": 7,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "The cloud is white.",
+        "zh": "这朵云是白色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a white cloud",
+      "zh": "一朵白云"
+    },
+    "paper": "#fef9f4"
+  },
+  "rain": {
+    "id": "rain",
+    "tile": 8,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "Look at the rain!",
+        "zh": "看，下雨了！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "in the rain",
+      "zh": "在雨中"
+    },
+    "paper": "#fef9f5"
+  },
+  "snow": {
+    "id": "snow",
+    "tile": 9,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "The snow is white.",
+        "zh": "雪是白色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "in the snow",
+      "zh": "在雪中"
+    },
+    "paper": "#fef8f5"
+  },
+  "tree": {
+    "id": "tree",
+    "tile": 10,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "The tree is tall.",
+        "zh": "这棵树很高。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a green tree",
+      "zh": "一棵绿树"
+    },
+    "paper": "#fdf9f5"
+  },
+  "flower": {
+    "id": "flower",
+    "tile": 11,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "The flower is pink.",
+        "zh": "这朵花是粉色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a pretty flower",
+      "zh": "一朵漂亮的花"
+    },
+    "paper": "#fef8f4"
+  },
+  "grass": {
+    "id": "grass",
+    "tile": 12,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "The grass is green.",
+        "zh": "草是绿色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "green grass",
+      "zh": "绿草"
+    },
+    "paper": "#fef9f4"
+  },
+  "leaf": {
+    "id": "leaf",
+    "tile": 13,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "Look at this leaf!",
+        "zh": "看这片树叶！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a green leaf",
+      "zh": "一片绿叶"
+    },
+    "paper": "#fef8f4"
+  },
+  "rock": {
+    "id": "rock",
+    "tile": 14,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "This rock is gray.",
+        "zh": "这块石头是灰色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a big rock",
+      "zh": "一块大石头"
+    },
+    "paper": "#fdf8f4"
+  },
+  "mountain": {
+    "id": "mountain",
+    "tile": 15,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "The mountain is high.",
+        "zh": "这座山很高。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a high mountain",
+      "zh": "一座高山"
+    },
+    "paper": "#fdf8f4"
+  },
+  "river": {
+    "id": "river",
+    "tile": 16,
+    "sheet": "nature",
+    "theme": "nature",
+    "ex": [
+      {
+        "en": "The river is blue.",
+        "zh": "这条河是蓝色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a long river",
+      "zh": "一条长河"
+    },
+    "paper": "#fef9f5"
+  },
+  "boat": {
+    "id": "boat",
+    "tile": 17,
+    "sheet": "nature",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Look at the boat!",
+        "zh": "看那艘小船！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little boat",
+      "zh": "一条小船"
+    },
+    "paper": "#fefaf5"
+  },
+  "truck": {
+    "id": "truck",
+    "tile": 18,
+    "sheet": "nature",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "The truck is big.",
+        "zh": "这辆卡车很大。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a big truck",
+      "zh": "一辆大卡车"
+    },
+    "paper": "#fef9f5"
+  },
+  "robot": {
+    "id": "robot",
+    "tile": 19,
+    "sheet": "nature",
+    "theme": "play",
+    "ex": [
+      {
+        "en": "Look at my robot!",
+        "zh": "看我的机器人！"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a funny robot",
+      "zh": "一个滑稽的机器人"
+    },
+    "paper": "#fef9f5"
+  },
+  "goat": {
+    "id": "goat",
+    "tile": 0,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Polly feeds a goat.",
+        "zh": "Polly 喂一只山羊。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little goat",
+      "zh": "一只小山羊"
+    },
+    "paper": "#fef8f4"
+  },
+  "donkey": {
+    "id": "donkey",
+    "tile": 1,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The donkey walks with Polly.",
+        "zh": "毛驴和 Polly 一起走。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a donkey",
+      "zh": "一头毛驴"
+    },
+    "paper": "#fef8f4"
+  },
+  "deer": {
+    "id": "deer",
+    "tile": 2,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Polly sees a deer.",
+        "zh": "Polly 看见一只鹿。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a deer",
+      "zh": "一只鹿"
+    },
+    "paper": "#fef8f4"
+  },
+  "fox": {
+    "id": "fox",
+    "tile": 3,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The fox waves at Polly.",
+        "zh": "狐狸向 Polly 挥手。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a fox",
+      "zh": "一只狐狸"
+    },
+    "paper": "#fef8f4"
+  },
+  "wolf": {
+    "id": "wolf",
+    "tile": 4,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Polly hears a wolf.",
+        "zh": "Polly 听见一只狼的叫声。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a wolf",
+      "zh": "一只狼"
+    },
+    "paper": "#fef8f3"
+  },
+  "squirrel": {
+    "id": "squirrel",
+    "tile": 5,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The squirrel has a nut.",
+        "zh": "松鼠有一颗坚果。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little squirrel",
+      "zh": "一只小松鼠"
+    },
+    "paper": "#fdf8f4"
+  },
+  "hedgehog": {
+    "id": "hedgehog",
+    "tile": 6,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Polly sees a little hedgehog.",
+        "zh": "Polly 看见一只小刺猬。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little hedgehog",
+      "zh": "一只小刺猬"
+    },
+    "paper": "#fdf8f4"
+  },
+  "kangaroo": {
+    "id": "kangaroo",
+    "tile": 7,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The kangaroo can jump.",
+        "zh": "袋鼠会跳。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a kangaroo",
+      "zh": "一只袋鼠"
+    },
+    "paper": "#fef8f4"
+  },
+  "koala": {
+    "id": "koala",
+    "tile": 8,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The koala is in a tree.",
+        "zh": "考拉在树上。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a koala",
+      "zh": "一只考拉"
+    },
+    "paper": "#fef8f3"
+  },
+  "penguin": {
+    "id": "penguin",
+    "tile": 9,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Polly walks like a penguin.",
+        "zh": "Polly 像企鹅一样走路。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a penguin",
+      "zh": "一只企鹅"
+    },
+    "paper": "#fef9f5"
+  },
+  "owl": {
+    "id": "owl",
+    "tile": 10,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The owl has big eyes.",
+        "zh": "猫头鹰有大眼睛。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an owl",
+      "zh": "一只猫头鹰"
+    },
+    "paper": "#fef8f4"
+  },
+  "parrot": {
+    "id": "parrot",
+    "tile": 11,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The parrot is green.",
+        "zh": "鹦鹉是绿色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a green parrot",
+      "zh": "一只绿鹦鹉"
+    },
+    "paper": "#fef8f4"
+  },
+  "eagle": {
+    "id": "eagle",
+    "tile": 12,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The eagle can fly.",
+        "zh": "鹰会飞。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an eagle",
+      "zh": "一只鹰"
+    },
+    "paper": "#fef9f4"
+  },
+  "swan": {
+    "id": "swan",
+    "tile": 13,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The swan is white.",
+        "zh": "天鹅是白色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a white swan",
+      "zh": "一只白天鹅"
+    },
+    "paper": "#fdf8f4"
+  },
+  "dolphin": {
+    "id": "dolphin",
+    "tile": 14,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The dolphin jumps out of the water.",
+        "zh": "海豚跃出水面。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a dolphin",
+      "zh": "一只海豚"
+    },
+    "paper": "#fef9f5"
+  },
+  "whale": {
+    "id": "whale",
+    "tile": 15,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The whale is very big.",
+        "zh": "鲸鱼很大。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a big whale",
+      "zh": "一头大鲸鱼"
+    },
+    "paper": "#fdf7f3"
+  },
+  "shark": {
+    "id": "shark",
+    "tile": 16,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The shark swims in the sea.",
+        "zh": "鲨鱼在海里游。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a shark",
+      "zh": "一条鲨鱼"
+    },
+    "paper": "#fef9f5"
+  },
+  "octopus": {
+    "id": "octopus",
+    "tile": 17,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The octopus has eight arms.",
+        "zh": "章鱼有八条腕足。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an octopus",
+      "zh": "一只章鱼"
+    },
+    "paper": "#fef9f5"
+  },
+  "crab": {
+    "id": "crab",
+    "tile": 18,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "Polly sees a red crab.",
+        "zh": "Polly 看见一只红螃蟹。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a red crab",
+      "zh": "一只红螃蟹"
+    },
+    "paper": "#fef9f5"
+  },
+  "seal": {
+    "id": "seal",
+    "tile": 19,
+    "sheet": "animals2",
+    "theme": "animals",
+    "ex": [
+      {
+        "en": "The seal can swim.",
+        "zh": "海豹会游泳。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a seal",
+      "zh": "一只海豹"
+    },
+    "paper": "#fef9f5"
+  },
+  "cucumber": {
+    "id": "cucumber",
+    "tile": 0,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "The cucumber is green.",
+        "zh": "黄瓜是绿色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a green cucumber",
+      "zh": "一根绿黄瓜"
+    },
+    "paper": "#fdf7f2"
+  },
+  "pumpkin": {
+    "id": "pumpkin",
+    "tile": 1,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly pushes a pumpkin.",
+        "zh": "Polly 推着一个南瓜。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a big pumpkin",
+      "zh": "一个大南瓜"
+    },
+    "paper": "#fdf6f2"
+  },
+  "mushroom": {
+    "id": "mushroom",
+    "tile": 2,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly sees a mushroom.",
+        "zh": "Polly 看见一个蘑菇。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a mushroom",
+      "zh": "一个蘑菇"
+    },
+    "paper": "#fdf7f3"
+  },
+  "onion": {
+    "id": "onion",
+    "tile": 3,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "This is an onion.",
+        "zh": "这是一个洋葱。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an onion",
+      "zh": "一个洋葱"
+    },
+    "paper": "#fdf7f2"
+  },
+  "peas": {
+    "id": "peas",
+    "tile": 4,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly likes green peas.",
+        "zh": "Polly 喜欢绿豌豆。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "green peas",
+      "zh": "绿豌豆"
+    },
+    "paper": "#fdf7f3"
+  },
+  "lettuce": {
+    "id": "lettuce",
+    "tile": 5,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "The lettuce is green.",
+        "zh": "生菜是绿色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some lettuce",
+      "zh": "一些生菜"
+    },
+    "paper": "#fdf7f2"
+  },
+  "avocado": {
+    "id": "avocado",
+    "tile": 6,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly has an avocado.",
+        "zh": "Polly 有一个牛油果。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an avocado",
+      "zh": "一个牛油果"
+    },
+    "paper": "#fdf7f3"
+  },
+  "coconut": {
+    "id": "coconut",
+    "tile": 7,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly opens a coconut.",
+        "zh": "Polly 打开一个椰子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a coconut",
+      "zh": "一个椰子"
+    },
+    "paper": "#fef7f3"
+  },
+  "blueberry": {
+    "id": "blueberry",
+    "tile": 8,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly finds a blueberry.",
+        "zh": "Polly 找到一颗蓝莓。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a blueberry",
+      "zh": "一颗蓝莓"
+    },
+    "paper": "#fef7f3"
+  },
+  "raspberry": {
+    "id": "raspberry",
+    "tile": 9,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "This raspberry is red.",
+        "zh": "这颗树莓是红色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a red raspberry",
+      "zh": "一颗红树莓"
+    },
+    "paper": "#fdf8f3"
+  },
+  "hot dog": {
+    "id": "hot dog",
+    "tile": 10,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly has a hot dog.",
+        "zh": "Polly 有一个热狗。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a hot dog",
+      "zh": "一个热狗"
+    },
+    "paper": "#fdf7f3"
+  },
+  "sandwich": {
+    "id": "sandwich",
+    "tile": 11,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly makes a sandwich.",
+        "zh": "Polly 做一个三明治。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a sandwich",
+      "zh": "一个三明治"
+    },
+    "paper": "#fef8f3"
+  },
+  "pizza": {
+    "id": "pizza",
+    "tile": 12,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly likes pizza.",
+        "zh": "Polly 喜欢披萨。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some pizza",
+      "zh": "一些披萨"
+    },
+    "paper": "#fdf7f3"
+  },
+  "noodles": {
+    "id": "noodles",
+    "tile": 13,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly eats noodles.",
+        "zh": "Polly 吃面条。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some noodles",
+      "zh": "一些面条"
+    },
+    "paper": "#fdf7f4"
+  },
+  "soup": {
+    "id": "soup",
+    "tile": 14,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "The soup is warm.",
+        "zh": "汤是温热的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "warm soup",
+      "zh": "温热的汤"
+    },
+    "paper": "#fef8f4"
+  },
+  "chocolate": {
+    "id": "chocolate",
+    "tile": 15,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly has some chocolate.",
+        "zh": "Polly 有一些巧克力。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some chocolate",
+      "zh": "一些巧克力"
+    },
+    "paper": "#fcf6f3"
+  },
+  "honey": {
+    "id": "honey",
+    "tile": 16,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "The honey is sweet.",
+        "zh": "蜂蜜是甜的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "sweet honey",
+      "zh": "甜甜的蜂蜜"
+    },
+    "paper": "#fef8f4"
+  },
+  "juice": {
+    "id": "juice",
+    "tile": 17,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly drinks orange juice.",
+        "zh": "Polly 喝橙汁。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some juice",
+      "zh": "一些果汁"
+    },
+    "paper": "#fdf7f4"
+  },
+  "water": {
+    "id": "water",
+    "tile": 18,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly drinks some water.",
+        "zh": "Polly 喝一些水。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some water",
+      "zh": "一些水"
+    },
+    "paper": "#fdf7f4"
+  },
+  "yogurt": {
+    "id": "yogurt",
+    "tile": 19,
+    "sheet": "food2",
+    "theme": "food",
+    "ex": [
+      {
+        "en": "Polly likes yogurt.",
+        "zh": "Polly 喜欢酸奶。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some yogurt",
+      "zh": "一些酸奶"
+    },
+    "paper": "#fdf8f4"
+  },
+  "sofa": {
+    "id": "sofa",
+    "tile": 0,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly sits on the sofa.",
+        "zh": "Polly 坐在沙发上。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a soft sofa",
+      "zh": "一张柔软的沙发"
+    },
+    "paper": "#fef8f3"
+  },
+  "pillow": {
+    "id": "pillow",
+    "tile": 1,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "The pillow is soft.",
+        "zh": "枕头很柔软。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a soft pillow",
+      "zh": "一个柔软的枕头"
+    },
+    "paper": "#fdf8f4"
+  },
+  "blanket": {
+    "id": "blanket",
+    "tile": 2,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly has a warm blanket.",
+        "zh": "Polly 有一条暖暖的毯子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a warm blanket",
+      "zh": "一条暖和的毯子"
+    },
+    "paper": "#fdf8f4"
+  },
+  "mirror": {
+    "id": "mirror",
+    "tile": 3,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly looks in the mirror.",
+        "zh": "Polly 照镜子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a mirror",
+      "zh": "一面镜子"
+    },
+    "paper": "#fef8f3"
+  },
+  "towel": {
+    "id": "towel",
+    "tile": 4,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly uses a towel.",
+        "zh": "Polly 使用毛巾。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a towel",
+      "zh": "一条毛巾"
+    },
+    "paper": "#fef9f5"
+  },
+  "toothbrush": {
+    "id": "toothbrush",
+    "tile": 5,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "This is Polly's toothbrush.",
+        "zh": "这是 Polly 的牙刷。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a toothbrush",
+      "zh": "一把牙刷"
+    },
+    "paper": "#fef8f3"
+  },
+  "toothpaste": {
+    "id": "toothpaste",
+    "tile": 6,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly uses some toothpaste.",
+        "zh": "Polly 使用一些牙膏。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some toothpaste",
+      "zh": "一些牙膏"
+    },
+    "paper": "#fef8f4"
+  },
+  "soap": {
+    "id": "soap",
+    "tile": 7,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly washes with soap.",
+        "zh": "Polly 用肥皂清洗。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "some soap",
+      "zh": "一些肥皂"
+    },
+    "paper": "#fef9f4"
+  },
+  "comb": {
+    "id": "comb",
+    "tile": 8,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly has a comb.",
+        "zh": "Polly 有一把梳子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a comb",
+      "zh": "一把梳子"
+    },
+    "paper": "#fef9f5"
+  },
+  "bath": {
+    "id": "bath",
+    "tile": 9,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly has a bath.",
+        "zh": "Polly 洗澡。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "have a bath",
+      "zh": "洗澡"
+    },
+    "paper": "#fdf8f4"
+  },
+  "fridge": {
+    "id": "fridge",
+    "tile": 10,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "The milk is in the fridge.",
+        "zh": "牛奶在冰箱里。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a fridge",
+      "zh": "一台冰箱"
+    },
+    "paper": "#fdf8f4"
+  },
+  "oven": {
+    "id": "oven",
+    "tile": 11,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "The cake is in the oven.",
+        "zh": "蛋糕在烤箱里。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "an oven",
+      "zh": "一台烤箱"
+    },
+    "paper": "#fdf8f4"
+  },
+  "kettle": {
+    "id": "kettle",
+    "tile": 12,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "The kettle is yellow.",
+        "zh": "水壶是黄色的。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a kettle",
+      "zh": "一个水壶"
+    },
+    "paper": "#fdf8f4"
+  },
+  "bottle": {
+    "id": "bottle",
+    "tile": 13,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly has a blue bottle.",
+        "zh": "Polly 有一个蓝色瓶子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a bottle",
+      "zh": "一个瓶子"
+    },
+    "paper": "#fef9f4"
+  },
+  "basket": {
+    "id": "basket",
+    "tile": 14,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly sits in a basket.",
+        "zh": "Polly 坐在篮子里。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a basket",
+      "zh": "一个篮子"
+    },
+    "paper": "#fef8f4"
+  },
+  "key": {
+    "id": "key",
+    "tile": 15,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly finds a key.",
+        "zh": "Polly 找到一把钥匙。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a key",
+      "zh": "一把钥匙"
+    },
+    "paper": "#fdf9f4"
+  },
+  "phone": {
+    "id": "phone",
+    "tile": 16,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly has a phone.",
+        "zh": "Polly 有一部手机。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a phone",
+      "zh": "一部手机"
+    },
+    "paper": "#fef9f5"
+  },
+  "computer": {
+    "id": "computer",
+    "tile": 17,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly uses a computer.",
+        "zh": "Polly 使用电脑。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a computer",
+      "zh": "一台电脑"
+    },
+    "paper": "#fef9f5"
+  },
+  "camera": {
+    "id": "camera",
+    "tile": 18,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly has a camera.",
+        "zh": "Polly 有一台相机。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a camera",
+      "zh": "一台相机"
+    },
+    "paper": "#fef9f5"
+  },
+  "television": {
+    "id": "television",
+    "tile": 19,
+    "sheet": "home2",
+    "theme": "home",
+    "ex": [
+      {
+        "en": "Polly watches television.",
+        "zh": "Polly 看电视。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "watch television",
+      "zh": "看电视"
+    },
+    "paper": "#fdf9f5"
+  },
+  "house": {
+    "id": "house",
+    "tile": 0,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly sees a little house.",
+        "zh": "Polly 看见一座小房子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little house",
+      "zh": "一座小房子"
+    },
+    "paper": "#fdf8f1"
+  },
+  "school": {
+    "id": "school",
+    "tile": 1,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly goes to school.",
+        "zh": "Polly 去上学。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "go to school",
+      "zh": "去上学"
+    },
+    "paper": "#fdf8f2"
+  },
+  "park": {
+    "id": "park",
+    "tile": 2,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly plays in the park.",
+        "zh": "Polly 在公园里玩。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "in the park",
+      "zh": "在公园里"
+    },
+    "paper": "#fef9f2"
+  },
+  "shop": {
+    "id": "shop",
+    "tile": 3,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly goes to the shop.",
+        "zh": "Polly 去商店。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a little shop",
+      "zh": "一家小商店"
+    },
+    "paper": "#fdf8f2"
+  },
+  "bridge": {
+    "id": "bridge",
+    "tile": 4,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly walks over the bridge.",
+        "zh": "Polly 走过桥。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a bridge",
+      "zh": "一座桥"
+    },
+    "paper": "#fef7f2"
+  },
+  "road": {
+    "id": "road",
+    "tile": 5,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "The road is long.",
+        "zh": "这条道路很长。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a long road",
+      "zh": "一条长路"
+    },
+    "paper": "#fef8f1"
+  },
+  "beach": {
+    "id": "beach",
+    "tile": 6,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly plays on the beach.",
+        "zh": "Polly 在海滩上玩。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "on the beach",
+      "zh": "在海滩上"
+    },
+    "paper": "#fef7f1"
+  },
+  "island": {
+    "id": "island",
+    "tile": 7,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly sees a small island.",
+        "zh": "Polly 看见一座小岛。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a small island",
+      "zh": "一座小岛"
+    },
+    "paper": "#fdf8f9"
+  },
+  "tent": {
+    "id": "tent",
+    "tile": 8,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly sits in a tent.",
+        "zh": "Polly 坐在帐篷里。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a tent",
+      "zh": "一顶帐篷"
+    },
+    "paper": "#fdf8f3"
+  },
+  "rocket": {
+    "id": "rocket",
+    "tile": 9,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly has a toy rocket.",
+        "zh": "Polly 有一个玩具火箭。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a toy rocket",
+      "zh": "一个玩具火箭"
+    },
+    "paper": "#fef8f3"
+  },
+  "helicopter": {
+    "id": "helicopter",
+    "tile": 10,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "The helicopter can fly.",
+        "zh": "直升机会飞。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a helicopter",
+      "zh": "一架直升机"
+    },
+    "paper": "#fef8f2"
+  },
+  "taxi": {
+    "id": "taxi",
+    "tile": 11,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly sees a yellow taxi.",
+        "zh": "Polly 看见一辆黄色出租车。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a yellow taxi",
+      "zh": "一辆黄色出租车"
+    },
+    "paper": "#fef8f3"
+  },
+  "motorcycle": {
+    "id": "motorcycle",
+    "tile": 12,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "This is a toy motorcycle.",
+        "zh": "这是一辆玩具摩托车。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a toy motorcycle",
+      "zh": "一辆玩具摩托车"
+    },
+    "paper": "#fef8f3"
+  },
+  "scooter": {
+    "id": "scooter",
+    "tile": 13,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly rides a scooter.",
+        "zh": "Polly 骑滑板车。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "ride a scooter",
+      "zh": "骑滑板车"
+    },
+    "paper": "#fef8f3"
+  },
+  "skateboard": {
+    "id": "skateboard",
+    "tile": 14,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly has a skateboard.",
+        "zh": "Polly 有一个滑板。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a skateboard",
+      "zh": "一个滑板"
+    },
+    "paper": "#fef9f3"
+  },
+  "swing": {
+    "id": "swing",
+    "tile": 15,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly sits on a swing.",
+        "zh": "Polly 坐在秋千上。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "on a swing",
+      "zh": "在秋千上"
+    },
+    "paper": "#fef9f3"
+  },
+  "slide": {
+    "id": "slide",
+    "tile": 16,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly goes down the slide.",
+        "zh": "Polly 从滑梯滑下来。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a slide",
+      "zh": "一个滑梯"
+    },
+    "paper": "#fef9f3"
+  },
+  "bucket": {
+    "id": "bucket",
+    "tile": 17,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly carries a bucket.",
+        "zh": "Polly 提着一个水桶。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a bucket",
+      "zh": "一个水桶"
+    },
+    "paper": "#fdf8f3"
+  },
+  "shovel": {
+    "id": "shovel",
+    "tile": 18,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly digs with a shovel.",
+        "zh": "Polly 用铲子挖土。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a shovel",
+      "zh": "一把铲子"
+    },
+    "paper": "#fef8f3"
+  },
+  "wheel": {
+    "id": "wheel",
+    "tile": 19,
+    "sheet": "outside",
+    "theme": "travel",
+    "ex": [
+      {
+        "en": "Polly rolls a wheel.",
+        "zh": "Polly 滚动一个轮子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "a wheel",
+      "zh": "一个轮子"
+    },
+    "paper": "#fef9f3"
+  },
+  "jump": {
+    "id": "jump",
+    "tile": 0,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can jump.",
+        "zh": "Polly 会跳。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "jump up",
+      "zh": "向上跳"
+    },
+    "paper": "#fdf7f3"
+  },
+  "run": {
+    "id": "run",
+    "tile": 1,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can run fast.",
+        "zh": "Polly 能跑得很快。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "run fast",
+      "zh": "快跑"
+    },
+    "paper": "#fdf8f3"
+  },
+  "walk": {
+    "id": "walk",
+    "tile": 2,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly likes to walk.",
+        "zh": "Polly 喜欢走路。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "walk slowly",
+      "zh": "慢慢走"
+    },
+    "paper": "#fdf8f3"
+  },
+  "swim": {
+    "id": "swim",
+    "tile": 3,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can swim.",
+        "zh": "Polly 会游泳。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "swim in water",
+      "zh": "在水里游泳"
+    },
+    "paper": "#fdf8f4"
+  },
+  "fly": {
+    "id": "fly",
+    "tile": 4,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can fly.",
+        "zh": "Polly 会飞。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "fly high",
+      "zh": "高高地飞"
+    },
+    "paper": "#fdf8f4"
+  },
+  "sleep": {
+    "id": "sleep",
+    "tile": 5,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly wants to sleep.",
+        "zh": "Polly 想睡觉。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "sleep well",
+      "zh": "睡个好觉"
+    },
+    "paper": "#fdf8f4"
+  },
+  "eat": {
+    "id": "eat",
+    "tile": 6,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly likes to eat apples.",
+        "zh": "Polly 喜欢吃苹果。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "eat an apple",
+      "zh": "吃苹果"
+    },
+    "paper": "#fdf8f4"
+  },
+  "drink": {
+    "id": "drink",
+    "tile": 7,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly wants to drink water.",
+        "zh": "Polly 想喝水。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "drink some water",
+      "zh": "喝一些水"
+    },
+    "paper": "#fdf8f4"
+  },
+  "read": {
+    "id": "read",
+    "tile": 8,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can read a book.",
+        "zh": "Polly 会读书。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "read a book",
+      "zh": "读书"
+    },
+    "paper": "#fdf8f4"
+  },
+  "draw": {
+    "id": "draw",
+    "tile": 9,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can draw a flower.",
+        "zh": "Polly 会画花。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "draw a flower",
+      "zh": "画一朵花"
+    },
+    "paper": "#fdf8f4"
+  },
+  "write": {
+    "id": "write",
+    "tile": 10,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can write.",
+        "zh": "Polly 会写字。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "write a word",
+      "zh": "写一个单词"
+    },
+    "paper": "#fdf8f4"
+  },
+  "sing": {
+    "id": "sing",
+    "tile": 11,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly likes to sing.",
+        "zh": "Polly 喜欢唱歌。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "sing a song",
+      "zh": "唱歌"
+    },
+    "paper": "#fdf9f5"
+  },
+  "dance": {
+    "id": "dance",
+    "tile": 12,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly likes to dance.",
+        "zh": "Polly 喜欢跳舞。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "dance with Polly",
+      "zh": "和 Polly 跳舞"
+    },
+    "paper": "#fdf9f4"
+  },
+  "clap": {
+    "id": "clap",
+    "tile": 13,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can clap.",
+        "zh": "Polly 会拍手。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "clap your hands",
+      "zh": "拍拍手"
+    },
+    "paper": "#fcf8f4"
+  },
+  "sit": {
+    "id": "sit",
+    "tile": 14,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly likes to sit here.",
+        "zh": "Polly 喜欢坐在这里。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "sit down",
+      "zh": "坐下"
+    },
+    "paper": "#fdf9f4"
+  },
+  "stand": {
+    "id": "stand",
+    "tile": 15,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can stand here.",
+        "zh": "Polly 可以站在这里。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "stand up",
+      "zh": "站起来"
+    },
+    "paper": "#fdf8f4"
+  },
+  "open": {
+    "id": "open",
+    "tile": 16,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can open the box.",
+        "zh": "Polly 能打开盒子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "open the box",
+      "zh": "打开盒子"
+    },
+    "paper": "#fdf9f5"
+  },
+  "close": {
+    "id": "close",
+    "tile": 17,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can close the box.",
+        "zh": "Polly 能关上盒子。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "close the box",
+      "zh": "关上盒子"
+    },
+    "paper": "#fdf9f5"
+  },
+  "wash": {
+    "id": "wash",
+    "tile": 18,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly likes to wash with soap.",
+        "zh": "Polly 喜欢用肥皂清洗。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "wash your hands",
+      "zh": "洗手"
+    },
+    "paper": "#fdf9f4"
+  },
+  "brush": {
+    "id": "brush",
+    "tile": 19,
+    "sheet": "actions",
+    "theme": "actions",
+    "ex": [
+      {
+        "en": "Polly can brush its teeth.",
+        "zh": "Polly 会刷牙。"
+      }
+    ],
+    "tip": "听单词，再看看 Polly 在做什么。",
+    "phrase": {
+      "en": "brush your teeth",
+      "zh": "刷牙"
+    },
+    "paper": "#fdf9f5"
+  }
+}

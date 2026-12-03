@@ -1,0 +1,21 @@
+/* Regenerate a mismatching full clip; never cut a guessed suffix off speech. */
+import fs from 'node:fs';import path from 'node:path';import vm from 'node:vm';import {createRequire} from 'node:module';import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),out=path.join(root,'tmp/content600'),tooling=process.env.POLLY_MEDIA_TOOLS||path.resolve(root,'../polly-voice-work'),req=createRequire(path.join(tooling,'package.json'));
+const {KokoroTTS}=await import(req.resolve('kokoro-js')),tr=await import(req.resolve('@huggingface/transformers')),ph=await import(req.resolve('phonemizer')),pipeline=tr.pipeline||tr.default.pipeline,phonemize=ph.phonemize||ph.default.phonemize;
+const asr=await pipeline('automatic-speech-recognition','onnx-community/whisper-tiny.en',{dtype:'q8',device:'cpu',local_files_only:true}),tts=await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX',{dtype:'q8',device:'cpu'});
+const scope={};vm.runInNewContext(fs.readFileSync(path.join(tooling,'node_modules/lamejs/lame.all.js'),'utf8'),scope);
+const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(),sound=async s=>(await phonemize(normalize(s),'en-us')).join(' ').replace(/[ˈˌ\s]/g,'');
+const reportPath=path.join(out,'speech-repairs.json'),results=fs.existsSync(reportPath)?JSON.parse(fs.readFileSync(reportPath)):[],done=new Set(results.map(r=>normalize(r.text))),audit=JSON.parse(fs.readFileSync(path.join(out,'speech-audit.json')));
+const to16=raw=>{const p=new Float32Array(raw.length+24000);p.set(raw,12000);const a=new Float32Array(Math.floor(p.length/1.5));for(let i=0;i<a.length;i++){const x=i*1.5,j=Math.floor(x),f=x-j;a[i]=p[j]*(1-f)+(p[j+1]||0)*f}return a};
+function encode(raw,file){const energies=[];for(let i=0;i<raw.length;i+=120){let e=0;for(let j=i;j<Math.min(raw.length,i+120);j++)e+=raw[j]*raw[j];energies.push(Math.sqrt(e/Math.min(120,raw.length-i)))}const threshold=Math.max(.0003,Math.min(.0012,Math.max(...energies)*.01));let first=energies.findIndex(x=>x>threshold),last=energies.length-1;while(last>first&&energies[last]<=threshold)last--;if(first<0)throw Error('Silent candidate');const data=raw.subarray(Math.max(0,first*120-1200),Math.min(raw.length,(last+1)*120+2880));const pcm=new Int16Array(data.length);for(let i=0;i<data.length;i++)pcm[i]=Math.round(Math.max(-.99,Math.min(.99,data[i]))*30000);const enc=new scope.lamejs.Mp3Encoder(1,24000,64),parts=[];for(let i=0;i<pcm.length;i+=1152){const b=enc.encodeBuffer(pcm.subarray(i,i+1152));if(b.length)parts.push(Buffer.from(b))}parts.push(Buffer.from(enc.flush()));fs.writeFileSync(file,Buffer.concat(parts));return data.length/24000}
+for(const row of audit.filter(r=>!r.match)){
+ if(done.has(normalize(row.text)))continue;
+ if(await sound(row.text)===await sound(row.heard)){results.push({...row,resolution:'phonetic_equivalence',match:true,reviewNote:'Recognizer used a homophone spelling; not a pronunciation approval.'});}
+ else{const text=row.text.replace(/[.!?]+$/,'')+'.',candidate=(await tts.generate(text,{voice:'af_bella',speed:1})).audio,recognized=await asr(to16(candidate)),match=normalize(recognized.text)===normalize(row.text)||await sound(recognized.text)===await sound(row.text);
+  const repair={...row,originalHeard:row.heard,candidateHeard:recognized.text,candidateVoice:'af_bella',resolution:match?'regenerated_asr_agrees':'needs_listening_review',match};
+  if(match){fs.writeFileSync(row.file,Buffer.from(candidate.buffer,candidate.byteOffset,candidate.byteLength));const mp3=path.join(out,'assets/audio/fast-v5',encodeURIComponent(row.id)+'-'+row.kind+'.mp3');repair.duration=encode(candidate,mp3);repair.heard=recognized.text;}
+  results.push(repair);
+ }
+ fs.writeFileSync(reportPath,JSON.stringify(results,null,2));if(results.length%10===0)console.log(JSON.stringify({checked:results.length,regenerated:results.filter(x=>x.resolution==='regenerated_asr_agrees').length,homophones:results.filter(x=>x.resolution==='phonetic_equivalence').length,remaining:results.filter(x=>!x.match).length}));
+}
+console.log('COMPLETE',results.length,'mismatches investigated;',results.filter(x=>!x.match).length,'still require listening review.');

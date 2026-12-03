@@ -1,0 +1,8640 @@
+[
+  {
+    "id": "cat",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      2,
+      2,
+      270,
+      284
+    ],
+    "file": "assets/tiles-v16/cat.webp",
+    "bytes": 10224,
+    "sha256": "f09408625c01be319f7cd4cd7d40cea6409af62d50de1fa117d239b51881806c"
+  },
+  {
+    "id": "cat",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      2,
+      2,
+      269,
+      284
+    ],
+    "file": "assets/tiles-v16/cat-review.webp",
+    "bytes": 11334,
+    "sha256": "08e5b73eb45fca2e2dddba9e45e0110042633adb5e8d1dde6b85f9420ac68171"
+  },
+  {
+    "id": "dog",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      274,
+      2,
+      556,
+      284
+    ],
+    "file": "assets/tiles-v16/dog.webp",
+    "bytes": 10150,
+    "sha256": "3ce59ce86db2f9e820505c96a08d7c16e328a2596ac2e6c40b518e604d479e6b"
+  },
+  {
+    "id": "dog",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      273,
+      2,
+      556,
+      284
+    ],
+    "file": "assets/tiles-v16/dog-review.webp",
+    "bytes": 11284,
+    "sha256": "09238f4d4afc5a3c76144924c7a9a690026e64a74306d1755ceda97db7fc72a2"
+  },
+  {
+    "id": "rabbit",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      560,
+      2,
+      819,
+      284
+    ],
+    "file": "assets/tiles-v16/rabbit.webp",
+    "bytes": 8722,
+    "sha256": "4092f2abd86b1e4753ba707a54b1ce2b86b1ec5ae6fad8af95b4fa77cd159ec3"
+  },
+  {
+    "id": "rabbit",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      560,
+      2,
+      827,
+      284
+    ],
+    "file": "assets/tiles-v16/rabbit-review.webp",
+    "bytes": 8380,
+    "sha256": "211a7a6571759ee2b7fd02b94f70a1eb8b77b95352ba8526458a2153477208b9"
+  },
+  {
+    "id": "duck",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      823,
+      2,
+      1120,
+      284
+    ],
+    "file": "assets/tiles-v16/duck.webp",
+    "bytes": 9150,
+    "sha256": "62d1f2f96114d28d1404a54d5bf44234a51a176feb0b12a84de01a41d0a1d8a8"
+  },
+  {
+    "id": "duck",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      831,
+      2,
+      1120,
+      284
+    ],
+    "file": "assets/tiles-v16/duck-review.webp",
+    "bytes": 11392,
+    "sha256": "d510040764b45ae28149e6a5bd84c3d4ea42d192d5cb585b167b980e32b9f688"
+  },
+  {
+    "id": "bird",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      2,
+      288,
+      270,
+      561
+    ],
+    "file": "assets/tiles-v16/bird.webp",
+    "bytes": 10580,
+    "sha256": "519c7530c1a418acea1822bc2231e88a97ac1831051fe29b50fdfce92d530705"
+  },
+  {
+    "id": "bird",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      2,
+      288,
+      269,
+      563
+    ],
+    "file": "assets/tiles-v16/bird-review.webp",
+    "bytes": 10186,
+    "sha256": "faeb60ca11c483f6f29d7f6594e951a12bb6e831b6737edc760c9d914927b469"
+  },
+  {
+    "id": "apple",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      274,
+      288,
+      556,
+      561
+    ],
+    "file": "assets/tiles-v16/apple.webp",
+    "bytes": 9826,
+    "sha256": "e470fadf320c3642b8d6b2a36dec56c2f0cace6ebe3c12222afebc864da10197"
+  },
+  {
+    "id": "apple",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      273,
+      288,
+      556,
+      563
+    ],
+    "file": "assets/tiles-v16/apple-review.webp",
+    "bytes": 9818,
+    "sha256": "71c0f162f8fc9167e57c7715dcf9a14988dfc0d854b2b0ecad89f264bbaeebda"
+  },
+  {
+    "id": "banana",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      560,
+      288,
+      819,
+      561
+    ],
+    "file": "assets/tiles-v16/banana.webp",
+    "bytes": 9094,
+    "sha256": "80a615f7cbb1c43637cc871d7b25e0db35e3d517eac2e5224acf5da213074e58"
+  },
+  {
+    "id": "banana",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      560,
+      288,
+      827,
+      563
+    ],
+    "file": "assets/tiles-v16/banana-review.webp",
+    "bytes": 10460,
+    "sha256": "144fe1be8cd43e9d6dd7613ce4edc58b50e9cd8db4f35c2aa96a6ed4eb94f6be"
+  },
+  {
+    "id": "orange",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      823,
+      288,
+      1120,
+      561
+    ],
+    "file": "assets/tiles-v16/orange.webp",
+    "bytes": 11984,
+    "sha256": "4812df02e2b9b8b9ae19ed9a20d7274f95faa777fcb857caef6c337a7d159225"
+  },
+  {
+    "id": "orange",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      831,
+      288,
+      1120,
+      563
+    ],
+    "file": "assets/tiles-v16/orange-review.webp",
+    "bytes": 11488,
+    "sha256": "65496b545c0b55022106cf96cbb11e3aa04982a3a151dc87b85f93470b6c4314"
+  },
+  {
+    "id": "strawberry",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      2,
+      565,
+      270,
+      836
+    ],
+    "file": "assets/tiles-v16/strawberry.webp",
+    "bytes": 12102,
+    "sha256": "4163a4457f59fdd22d01a2dd0984cac0fb4efcbe527e4db0fa55dea9fa6abc3b"
+  },
+  {
+    "id": "strawberry",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      2,
+      567,
+      269,
+      835
+    ],
+    "file": "assets/tiles-v16/strawberry-review.webp",
+    "bytes": 11162,
+    "sha256": "4021057de63ab66e2153c1762a8a85a5f61230a80c8a6ed5155bce0e09ab71a8"
+  },
+  {
+    "id": "watermelon",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      274,
+      565,
+      556,
+      836
+    ],
+    "file": "assets/tiles-v16/watermelon.webp",
+    "bytes": 10582,
+    "sha256": "29f8a1d000c62c5160b4b17040e0b249a2047dcfbc9934727f1e1da68f2e841f"
+  },
+  {
+    "id": "watermelon",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      273,
+      567,
+      556,
+      835
+    ],
+    "file": "assets/tiles-v16/watermelon-review.webp",
+    "bytes": 10180,
+    "sha256": "3bcd1871a1926e3053db90bf2fb2a1e276b15732e8486a62ccab38e69e16cf4f"
+  },
+  {
+    "id": "ball",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      560,
+      565,
+      819,
+      836
+    ],
+    "file": "assets/tiles-v16/ball.webp",
+    "bytes": 8520,
+    "sha256": "fcecb9aeb50049e910a8349648c67820702e0b5f2739d9bbd7e418a4f4e3b55a"
+  },
+  {
+    "id": "ball",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      560,
+      567,
+      827,
+      835
+    ],
+    "file": "assets/tiles-v16/ball-review.webp",
+    "bytes": 7074,
+    "sha256": "68e2958b25b1ef71aaa333835e9554b433e101946ff6d592510d88b0b151cf8e"
+  },
+  {
+    "id": "book",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      823,
+      565,
+      1120,
+      836
+    ],
+    "file": "assets/tiles-v16/book.webp",
+    "bytes": 9674,
+    "sha256": "6c6f151be1558aa92ae22037c0c6b11162db313ddaaf0b93b166073a18137989"
+  },
+  {
+    "id": "book",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      831,
+      567,
+      1120,
+      835
+    ],
+    "file": "assets/tiles-v16/book-review.webp",
+    "bytes": 9174,
+    "sha256": "6674a8d3e697790975034c60030bba5096745049636091d23c43c55ec6cb64e6"
+  },
+  {
+    "id": "pencil",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      2,
+      840,
+      270,
+      1111
+    ],
+    "file": "assets/tiles-v16/pencil.webp",
+    "bytes": 9076,
+    "sha256": "054f2b6838e109235e027ae1380b6784d3629ecfcb36d500723f40a0cd83f30b"
+  },
+  {
+    "id": "pencil",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      2,
+      839,
+      269,
+      1112
+    ],
+    "file": "assets/tiles-v16/pencil-review.webp",
+    "bytes": 7490,
+    "sha256": "f7b85ab661b69691250897de1c02da4f523c6ff53142669858cad913fc66b72c"
+  },
+  {
+    "id": "teddy bear",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      274,
+      840,
+      556,
+      1111
+    ],
+    "file": "assets/tiles-v16/teddy_bear.webp",
+    "bytes": 12434,
+    "sha256": "d5e993e673967f716a9b3b444e010235a1cc9b6032cc4f99b4b22775601f4e89"
+  },
+  {
+    "id": "teddy bear",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      273,
+      839,
+      556,
+      1112
+    ],
+    "file": "assets/tiles-v16/teddy_bear-review.webp",
+    "bytes": 12360,
+    "sha256": "54b0db75dbee1b63790b3f948bd4b7acbae19c4245c1260bb7cbb5496eca12a0"
+  },
+  {
+    "id": "kite",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      560,
+      840,
+      819,
+      1111
+    ],
+    "file": "assets/tiles-v16/kite.webp",
+    "bytes": 8566,
+    "sha256": "886a6d742fe3ca0aa8733338b00b8e96eb5fc73e57668a10e5d3990f696751b3"
+  },
+  {
+    "id": "kite",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      560,
+      839,
+      827,
+      1112
+    ],
+    "file": "assets/tiles-v16/kite-review.webp",
+    "bytes": 8136,
+    "sha256": "f1bdaab813b5f8aae1856afbb5d83043f321e0ed2db016c0a3cb5d28832290a2"
+  },
+  {
+    "id": "car",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      823,
+      840,
+      1120,
+      1111
+    ],
+    "file": "assets/tiles-v16/car.webp",
+    "bytes": 13112,
+    "sha256": "ecb3b9340db7aeec5f85893b8e87e5421c9824f46dc9a9d61aa0909f705b9832"
+  },
+  {
+    "id": "car",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      831,
+      839,
+      1120,
+      1112
+    ],
+    "file": "assets/tiles-v16/car-review.webp",
+    "bytes": 11820,
+    "sha256": "129d1ed4b9a9912556442c4592e23e3f5ce1d33f5f4247f988a0c25c9d320b3b"
+  },
+  {
+    "id": "bus",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      2,
+      1115,
+      270,
+      1400
+    ],
+    "file": "assets/tiles-v16/bus.webp",
+    "bytes": 10584,
+    "sha256": "334966ea9207d3e08463ffdd052ea497bf150ba916a1fb0c2c566fddb7be9ef3"
+  },
+  {
+    "id": "bus",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      2,
+      1116,
+      269,
+      1400
+    ],
+    "file": "assets/tiles-v16/bus-review.webp",
+    "bytes": 10018,
+    "sha256": "40282701067e63e0e587a5784ba15c8260271f903a042ac838e7c736497b3c10"
+  },
+  {
+    "id": "train",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      274,
+      1115,
+      556,
+      1400
+    ],
+    "file": "assets/tiles-v16/train.webp",
+    "bytes": 12296,
+    "sha256": "b4adacd1a6c2ac853d370cfdfa4f9ccc0533e002c17cbd6c0ae362bb1a8b51f7"
+  },
+  {
+    "id": "train",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      273,
+      1116,
+      556,
+      1400
+    ],
+    "file": "assets/tiles-v16/train-review.webp",
+    "bytes": 12160,
+    "sha256": "ffe1011df0590939dd82a2e9b7470901d9074e2e2e9f4c53d0d2352db2c9286c"
+  },
+  {
+    "id": "airplane",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      560,
+      1115,
+      819,
+      1400
+    ],
+    "file": "assets/tiles-v16/airplane.webp",
+    "bytes": 10262,
+    "sha256": "ce70b2c8f378d22b549bee04a1c7ba0feeccde53e02fef7782133d80c54d5532"
+  },
+  {
+    "id": "airplane",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      560,
+      1116,
+      827,
+      1400
+    ],
+    "file": "assets/tiles-v16/airplane-review.webp",
+    "bytes": 9666,
+    "sha256": "2c0f758cf03a4f232ea05d8e8fe401d8da36dc6fac15a7e7eb1b37d1c45c4102"
+  },
+  {
+    "id": "bike",
+    "kind": "main",
+    "source": "assets/polly-story-v5.png",
+    "box": [
+      823,
+      1115,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/bike.webp",
+    "bytes": 14168,
+    "sha256": "82b7e4c581f195e9f1aa78ba71a1f30a11ab7816201129c221b9dd7f3ae76f6d"
+  },
+  {
+    "id": "bike",
+    "kind": "review",
+    "source": "assets/polly-story-review-v5.png",
+    "box": [
+      831,
+      1116,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/bike-review.webp",
+    "bytes": 13358,
+    "sha256": "f23740967933fc618b64bc01aa8142bc0443d951210d02d876219424b7e968fc"
+  },
+  {
+    "id": "fish",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      0,
+      0,
+      274,
+      280
+    ],
+    "file": "assets/tiles-v16/fish.webp",
+    "bytes": 6760,
+    "sha256": "83faa1807b23d8078a1bfb2356d2181a136b60677f07524c4eb98e4a1802de0d"
+  },
+  {
+    "id": "turtle",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      274,
+      0,
+      548,
+      280
+    ],
+    "file": "assets/tiles-v16/turtle.webp",
+    "bytes": 6110,
+    "sha256": "d2ced9042f1b4f027160a5fed407d276ab0ecefeb384ff41080b331048b78475"
+  },
+  {
+    "id": "frog",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      548,
+      0,
+      822,
+      280
+    ],
+    "file": "assets/tiles-v16/frog.webp",
+    "bytes": 6374,
+    "sha256": "d41459bf186894d3391f35d66e6f458450be045b782dc731d3776c06ca3988b9"
+  },
+  {
+    "id": "butterfly",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      822,
+      0,
+      1096,
+      280
+    ],
+    "file": "assets/tiles-v16/butterfly.webp",
+    "bytes": 7076,
+    "sha256": "965716f9e7ce90f4f0dacf5147776162223c14c7ebf5af7c5233acfc9ea24b0e"
+  },
+  {
+    "id": "bee",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      0,
+      280,
+      274,
+      560
+    ],
+    "file": "assets/tiles-v16/bee.webp",
+    "bytes": 5832,
+    "sha256": "f74ac0f864b81454f9bd0ed91e439333ca08cf8230c39d2d0f8ef65fcbe447db"
+  },
+  {
+    "id": "elephant",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      274,
+      280,
+      548,
+      560
+    ],
+    "file": "assets/tiles-v16/elephant.webp",
+    "bytes": 6826,
+    "sha256": "cf613c040467bd9a1e9639b8584a6601bd5725f46f9186732d247e9b76c02888"
+  },
+  {
+    "id": "monkey",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      548,
+      280,
+      822,
+      560
+    ],
+    "file": "assets/tiles-v16/monkey.webp",
+    "bytes": 8114,
+    "sha256": "c7a6a98879bf2684c070fa1e5f169fe7f293994ab21a4579f3ac7a0a8f8629e8"
+  },
+  {
+    "id": "lion",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      822,
+      280,
+      1096,
+      560
+    ],
+    "file": "assets/tiles-v16/lion.webp",
+    "bytes": 8822,
+    "sha256": "fc9e9f8445a04a932c1712c889088508d22050cfd3461936bbcb2db65dc6cf13"
+  },
+  {
+    "id": "tiger",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      0,
+      560,
+      274,
+      840
+    ],
+    "file": "assets/tiles-v16/tiger.webp",
+    "bytes": 8606,
+    "sha256": "3d15ce9bbfcf4afed165ff5d596cf944bf7be483f66bc2de0ed1178f8c2035f2"
+  },
+  {
+    "id": "bear",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      274,
+      560,
+      548,
+      840
+    ],
+    "file": "assets/tiles-v16/bear.webp",
+    "bytes": 7738,
+    "sha256": "402efb388436b6e1a7d618c1a83e74932120e24533906c64e595146b6b3ca1d1"
+  },
+  {
+    "id": "panda",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      548,
+      560,
+      822,
+      840
+    ],
+    "file": "assets/tiles-v16/panda.webp",
+    "bytes": 6770,
+    "sha256": "bfb228b8112b00f99c9072fb16e99db29e0f5d5b18d2eecf33da53bd38057faa"
+  },
+  {
+    "id": "giraffe",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      822,
+      560,
+      1096,
+      840
+    ],
+    "file": "assets/tiles-v16/giraffe.webp",
+    "bytes": 7142,
+    "sha256": "cef529a6ed07470dd941d2cd9aec7b35ae65a6659c9ba34a15f9e5eaa9bdee08"
+  },
+  {
+    "id": "zebra",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      0,
+      840,
+      274,
+      1120
+    ],
+    "file": "assets/tiles-v16/zebra.webp",
+    "bytes": 6788,
+    "sha256": "d5215a251a375cf4dae610f0cc8333f502955b372d1fc1e286806c465f46a03e"
+  },
+  {
+    "id": "horse",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      274,
+      840,
+      548,
+      1120
+    ],
+    "file": "assets/tiles-v16/horse.webp",
+    "bytes": 7192,
+    "sha256": "a9f74539c52dae1667b0d6bc2e1932b538fdc0958564a5d0881dbb9179da2d61"
+  },
+  {
+    "id": "cow",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      548,
+      840,
+      822,
+      1120
+    ],
+    "file": "assets/tiles-v16/cow.webp",
+    "bytes": 6316,
+    "sha256": "4c4f1f395bbcbd38389050923ac910420a081e218fd92280743d56fe116f7d9e"
+  },
+  {
+    "id": "pig",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      822,
+      840,
+      1096,
+      1120
+    ],
+    "file": "assets/tiles-v16/pig.webp",
+    "bytes": 6066,
+    "sha256": "b6eebe29c5333114bae1a04596ad248b9556fff652c6e280e5675aa8599d0db7"
+  },
+  {
+    "id": "sheep",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      0,
+      1120,
+      274,
+      1400
+    ],
+    "file": "assets/tiles-v16/sheep.webp",
+    "bytes": 5634,
+    "sha256": "12c08a5235dee75be6d31026b3e87085eab770c04528ec3fa1054c934dd7274c"
+  },
+  {
+    "id": "chicken",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      274,
+      1120,
+      548,
+      1400
+    ],
+    "file": "assets/tiles-v16/chicken.webp",
+    "bytes": 6494,
+    "sha256": "8728d86c5cc9e2143bdef7635304f662427a302c1f5c4075ea06e0db52bca527"
+  },
+  {
+    "id": "mouse",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      548,
+      1120,
+      822,
+      1400
+    ],
+    "file": "assets/tiles-v16/mouse.webp",
+    "bytes": 5814,
+    "sha256": "24a32bf9b5ea38c0e43840d4fdd16812e3440b92aa64f473b2f594f911452229"
+  },
+  {
+    "id": "snake",
+    "kind": "main",
+    "source": "assets/polly-animals-v3.png",
+    "box": [
+      822,
+      1120,
+      1096,
+      1400
+    ],
+    "file": "assets/tiles-v16/snake.webp",
+    "bytes": 6628,
+    "sha256": "c7cf09e8bc982b32159dd8a03764f5292cab3f35ae9cb5bf653ba7729477b392"
+  },
+  {
+    "id": "pear",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      0,
+      0,
+      274,
+      280
+    ],
+    "file": "assets/tiles-v16/pear.webp",
+    "bytes": 5960,
+    "sha256": "dcb4ca19b95b52d2a88773bf69e6975edaea622203719f90e77e1574f750a0bd"
+  },
+  {
+    "id": "peach",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      274,
+      0,
+      548,
+      280
+    ],
+    "file": "assets/tiles-v16/peach.webp",
+    "bytes": 5716,
+    "sha256": "73d4371eeab35be6cebcbd1b3b0d6b1f3d9a7b0bf8385eed4b89958b19bafb08"
+  },
+  {
+    "id": "grape",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      548,
+      0,
+      822,
+      280
+    ],
+    "file": "assets/tiles-v16/grape.webp",
+    "bytes": 6418,
+    "sha256": "80017a5ce179d7699b9a011f8fa94f794b2fa5af3231a189ad2d08097dec3424"
+  },
+  {
+    "id": "lemon",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      822,
+      0,
+      1096,
+      280
+    ],
+    "file": "assets/tiles-v16/lemon.webp",
+    "bytes": 6124,
+    "sha256": "47c595a718a2ec0c6eef3a642f33c4401b89100567da23f0f3bd3cf46f19b5fb"
+  },
+  {
+    "id": "mango",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      0,
+      280,
+      274,
+      560
+    ],
+    "file": "assets/tiles-v16/mango.webp",
+    "bytes": 5826,
+    "sha256": "c877982cdfbd80bba1e5f1eee9f03d02ffc6079181fb46817e1bf97836d4ad08"
+  },
+  {
+    "id": "cherry",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      274,
+      280,
+      548,
+      560
+    ],
+    "file": "assets/tiles-v16/cherry.webp",
+    "bytes": 5640,
+    "sha256": "b2ceb1f0008f48ee11093e401f904f8130720d8cacff75c0f650931a140fa2cf"
+  },
+  {
+    "id": "pineapple",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      548,
+      280,
+      822,
+      560
+    ],
+    "file": "assets/tiles-v16/pineapple.webp",
+    "bytes": 8268,
+    "sha256": "02c95633365b2345d4b981677c6cc3b9ba198d140697c3556c5a8f0f54e34e79"
+  },
+  {
+    "id": "carrot",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      822,
+      280,
+      1096,
+      560
+    ],
+    "file": "assets/tiles-v16/carrot.webp",
+    "bytes": 6422,
+    "sha256": "23fe93af8ccd35c5fe0416449c74ee63011adbf4becc93290fd585177cbea86d"
+  },
+  {
+    "id": "tomato",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      0,
+      560,
+      274,
+      840
+    ],
+    "file": "assets/tiles-v16/tomato.webp",
+    "bytes": 5766,
+    "sha256": "b35f38902d1520769b7c3e87ee44c8921a379f5f5692bc284cad35eca5739a6b"
+  },
+  {
+    "id": "potato",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      274,
+      560,
+      548,
+      840
+    ],
+    "file": "assets/tiles-v16/potato.webp",
+    "bytes": 5448,
+    "sha256": "d7109edd6a39ec80eda79ced0b259e3ba2dd125450e75000f2766ae15b1bacc5"
+  },
+  {
+    "id": "corn",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      548,
+      560,
+      822,
+      840
+    ],
+    "file": "assets/tiles-v16/corn.webp",
+    "bytes": 6488,
+    "sha256": "096063081201e9e079bdcd39c400b4f9ac479580733555546cb0754d7b790b67"
+  },
+  {
+    "id": "broccoli",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      822,
+      560,
+      1096,
+      840
+    ],
+    "file": "assets/tiles-v16/broccoli.webp",
+    "bytes": 8254,
+    "sha256": "aa9c003c4a2e220dbf50999518743b12017ee45c779459ac81494b408c866238"
+  },
+  {
+    "id": "bread",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      0,
+      840,
+      274,
+      1120
+    ],
+    "file": "assets/tiles-v16/bread.webp",
+    "bytes": 5632,
+    "sha256": "4aff7574d3d88895cf677cfc9aa028c9e12df6e5e9981daad1f796523576b843"
+  },
+  {
+    "id": "egg",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      274,
+      840,
+      548,
+      1120
+    ],
+    "file": "assets/tiles-v16/egg.webp",
+    "bytes": 4922,
+    "sha256": "b4515b17ec43c0efa2e193b5b40a9aedb268e2653a36dccf4df1969eab27e445"
+  },
+  {
+    "id": "milk",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      548,
+      840,
+      822,
+      1120
+    ],
+    "file": "assets/tiles-v16/milk.webp",
+    "bytes": 5118,
+    "sha256": "cc118750543c4eadbd28cc695be4353caef781b07de3a81d300bc0d97d6a266b"
+  },
+  {
+    "id": "rice",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      822,
+      840,
+      1096,
+      1120
+    ],
+    "file": "assets/tiles-v16/rice.webp",
+    "bytes": 5934,
+    "sha256": "7563feda896279ea9312bd53c3e362e1f783e507995f8aeb6c9b0521a4b54426"
+  },
+  {
+    "id": "cheese",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      0,
+      1120,
+      274,
+      1400
+    ],
+    "file": "assets/tiles-v16/cheese.webp",
+    "bytes": 4888,
+    "sha256": "69ad3a5418100735c4009ddc348bbdb3a09de8018782dcc7083687bb430020e6"
+  },
+  {
+    "id": "cake",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      274,
+      1120,
+      548,
+      1400
+    ],
+    "file": "assets/tiles-v16/cake.webp",
+    "bytes": 6652,
+    "sha256": "4b42b7dca08056807d747f98e113e830cf308c47c2aa7ec666da61c2ac21717b"
+  },
+  {
+    "id": "cookie",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      548,
+      1120,
+      822,
+      1400
+    ],
+    "file": "assets/tiles-v16/cookie.webp",
+    "bytes": 5150,
+    "sha256": "d5f76ac1e9b7340a788dd91eebd4c199bcaa810f739db7a049eac4a9949ea292"
+  },
+  {
+    "id": "ice cream",
+    "kind": "main",
+    "source": "assets/polly-food-v3.png",
+    "box": [
+      822,
+      1120,
+      1096,
+      1400
+    ],
+    "file": "assets/tiles-v16/ice_cream.webp",
+    "bytes": 7432,
+    "sha256": "610552b9de4059ed049c83e40b7bd7bda1dc612802fbd0303e2587b4ac7f6ec5"
+  },
+  {
+    "id": "cup",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      0,
+      0,
+      274,
+      280
+    ],
+    "file": "assets/tiles-v16/cup.webp",
+    "bytes": 6030,
+    "sha256": "3a5377073120fc2bb882207105e01a452ed876b3dc10bf8d255737d34652632d"
+  },
+  {
+    "id": "bowl",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      274,
+      0,
+      548,
+      280
+    ],
+    "file": "assets/tiles-v16/bowl.webp",
+    "bytes": 5356,
+    "sha256": "217e4c1e1ae569f01e26e9c713d2dd11370f36adf47f0425d29be21c1d6d0719"
+  },
+  {
+    "id": "plate",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      548,
+      0,
+      822,
+      280
+    ],
+    "file": "assets/tiles-v16/plate.webp",
+    "bytes": 6706,
+    "sha256": "b59e4eba1c8c5e7605e7a094bc0c963336b634d92f33a95d86c22b4f16d2ca5e"
+  },
+  {
+    "id": "spoon",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      822,
+      0,
+      1096,
+      280
+    ],
+    "file": "assets/tiles-v16/spoon.webp",
+    "bytes": 6296,
+    "sha256": "48188d937effbf343f3be32b730fac92ad05bd8df0024dd52cc0f8e86b878f5e"
+  },
+  {
+    "id": "fork",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      0,
+      280,
+      274,
+      560
+    ],
+    "file": "assets/tiles-v16/fork.webp",
+    "bytes": 6050,
+    "sha256": "d9b43cd84b0004ef824b0f36986c098c5a944a9bce163cf39fe49a410d66055b"
+  },
+  {
+    "id": "chair",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      274,
+      280,
+      548,
+      560
+    ],
+    "file": "assets/tiles-v16/chair.webp",
+    "bytes": 8006,
+    "sha256": "69fedec588100c4d7e90a02354b89f6969290d702a071e047da23dc47f1507eb"
+  },
+  {
+    "id": "table",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      548,
+      280,
+      822,
+      560
+    ],
+    "file": "assets/tiles-v16/table.webp",
+    "bytes": 5520,
+    "sha256": "0af5612d7a0d3e547c97ea3b4e6f7b8070a5984c3fc8344bce9c9b1f06b2998c"
+  },
+  {
+    "id": "bed",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      822,
+      280,
+      1096,
+      560
+    ],
+    "file": "assets/tiles-v16/bed.webp",
+    "bytes": 8554,
+    "sha256": "0e3fc1b38f32bde9d54b4843c925400d1964a76b60376b718d3c72ad64bdf95e"
+  },
+  {
+    "id": "door",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      0,
+      560,
+      274,
+      840
+    ],
+    "file": "assets/tiles-v16/door.webp",
+    "bytes": 6288,
+    "sha256": "08ac455cefcde3d60f59bc5e84d494822e5c17f1c488834e656ebe751b550ee7"
+  },
+  {
+    "id": "window",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      274,
+      560,
+      548,
+      840
+    ],
+    "file": "assets/tiles-v16/window.webp",
+    "bytes": 6416,
+    "sha256": "7a59075eba565282c91c796ddb222777fbef9f6ca56b039baeac8fd2b16cd25b"
+  },
+  {
+    "id": "clock",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      548,
+      560,
+      822,
+      840
+    ],
+    "file": "assets/tiles-v16/clock.webp",
+    "bytes": 7402,
+    "sha256": "17d6440ead9d2633d90998a26914818e0257f4e459d9ba5884abdc04ea402049"
+  },
+  {
+    "id": "lamp",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      822,
+      560,
+      1096,
+      840
+    ],
+    "file": "assets/tiles-v16/lamp.webp",
+    "bytes": 7104,
+    "sha256": "1f4d0fe656c85ac811fead6fde6f3dbff721943b0cd518eed2e6fc597308ab3c"
+  },
+  {
+    "id": "bag",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      0,
+      840,
+      274,
+      1120
+    ],
+    "file": "assets/tiles-v16/bag.webp",
+    "bytes": 6920,
+    "sha256": "336de58b218dfd1a334a340e19b1d8db23cd655aa7858ba48915ddd8fa1ce32f"
+  },
+  {
+    "id": "eraser",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      274,
+      840,
+      548,
+      1120
+    ],
+    "file": "assets/tiles-v16/eraser.webp",
+    "bytes": 5380,
+    "sha256": "92dd7becdcbda8f334dae506db143455172e25b2d4664ea808c92f710001212c"
+  },
+  {
+    "id": "ruler",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      548,
+      840,
+      822,
+      1120
+    ],
+    "file": "assets/tiles-v16/ruler.webp",
+    "bytes": 6266,
+    "sha256": "8ccf949d5ca741a36a4a5507599cb4d780315f7a627603192b82c8e15ea5a35b"
+  },
+  {
+    "id": "crayon",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      822,
+      840,
+      1096,
+      1120
+    ],
+    "file": "assets/tiles-v16/crayon.webp",
+    "bytes": 6212,
+    "sha256": "329f0ec85e5dd3926ad8d07a12693db9beb901a411befe844b2a2455b5c2c6ae"
+  },
+  {
+    "id": "scissors",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      0,
+      1120,
+      274,
+      1400
+    ],
+    "file": "assets/tiles-v16/scissors.webp",
+    "bytes": 7028,
+    "sha256": "e8e9871915e791987f9a224fe3cba326d5c9ad7e99f8606c4caddc1f3956d7f9"
+  },
+  {
+    "id": "hat",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      274,
+      1120,
+      548,
+      1400
+    ],
+    "file": "assets/tiles-v16/hat.webp",
+    "bytes": 7144,
+    "sha256": "f776128077653947e581a7c90fa756a435f166e42dcec2f666c799df94a6da90"
+  },
+  {
+    "id": "shoe",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      548,
+      1120,
+      822,
+      1400
+    ],
+    "file": "assets/tiles-v16/shoe.webp",
+    "bytes": 7108,
+    "sha256": "b097a6d364de637c06077188e7adb458b0cec778a06b7dbf6813cf58266ec1c4"
+  },
+  {
+    "id": "sock",
+    "kind": "main",
+    "source": "assets/polly-home-v3.png",
+    "box": [
+      822,
+      1120,
+      1096,
+      1400
+    ],
+    "file": "assets/tiles-v16/sock.webp",
+    "bytes": 6416,
+    "sha256": "59821a75750a4280ef06d3d4d80db7c0c8a9ca677579f2073f58dedce75929d6"
+  },
+  {
+    "id": "shirt",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      0,
+      0,
+      274,
+      280
+    ],
+    "file": "assets/tiles-v16/shirt.webp",
+    "bytes": 6714,
+    "sha256": "68e5d6fccdc7d2edf3057b18794439a1c7302868a92b8074c0b8c1a93d3e2ccd"
+  },
+  {
+    "id": "dress",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      274,
+      0,
+      548,
+      280
+    ],
+    "file": "assets/tiles-v16/dress.webp",
+    "bytes": 6980,
+    "sha256": "6827c5e5a7c33943cc83bc519a215f6d854219fec4576427c893ea08acad3dbd"
+  },
+  {
+    "id": "coat",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      548,
+      0,
+      822,
+      280
+    ],
+    "file": "assets/tiles-v16/coat.webp",
+    "bytes": 6914,
+    "sha256": "1c2188c3abd224760c37081a9fc5ea53dad39dc1a4db8c17dd92fb253ec70687"
+  },
+  {
+    "id": "umbrella",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      822,
+      0,
+      1096,
+      280
+    ],
+    "file": "assets/tiles-v16/umbrella.webp",
+    "bytes": 5654,
+    "sha256": "b4149927d25b569d1362e3080e311fcb5161fbed1e067a7d90c4260822bba332"
+  },
+  {
+    "id": "sun",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      0,
+      280,
+      274,
+      560
+    ],
+    "file": "assets/tiles-v16/sun.webp",
+    "bytes": 5938,
+    "sha256": "c01a29ce14a18df640dce84bf5992b95399a4ee24a2446834073f2d23f938183"
+  },
+  {
+    "id": "moon",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      274,
+      280,
+      548,
+      560
+    ],
+    "file": "assets/tiles-v16/moon.webp",
+    "bytes": 7042,
+    "sha256": "5a95cd7ac0617b17303620e9b3df9979dc37575ffc6ded82c87a820708580209"
+  },
+  {
+    "id": "star",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      548,
+      280,
+      822,
+      560
+    ],
+    "file": "assets/tiles-v16/star.webp",
+    "bytes": 5194,
+    "sha256": "a1c36b25b8407b5a71aa12b5c127bfa32c2f7c4889fcdc7eb679f8178dda0f56"
+  },
+  {
+    "id": "cloud",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      822,
+      280,
+      1096,
+      560
+    ],
+    "file": "assets/tiles-v16/cloud.webp",
+    "bytes": 5604,
+    "sha256": "f5f21bfb0bb7d064b9130391f0ad6f8deebf13cb1fb772b8d17abce5ca24d9c0"
+  },
+  {
+    "id": "rain",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      0,
+      560,
+      274,
+      840
+    ],
+    "file": "assets/tiles-v16/rain.webp",
+    "bytes": 6590,
+    "sha256": "afe3cc40989669fe349f3077e9c2d15ebe9cf09c830a087fef8fe6e606507e45"
+  },
+  {
+    "id": "snow",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      274,
+      560,
+      548,
+      840
+    ],
+    "file": "assets/tiles-v16/snow.webp",
+    "bytes": 7894,
+    "sha256": "1c21d27c747db438b009699b769923bff68ac4e3b2561c0cfe796ddfc46e5861"
+  },
+  {
+    "id": "tree",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      548,
+      560,
+      822,
+      840
+    ],
+    "file": "assets/tiles-v16/tree.webp",
+    "bytes": 7054,
+    "sha256": "3b9645d5a7cfef74d5e956af64156030cad35f8f38e2e24887c1c00e78300725"
+  },
+  {
+    "id": "flower",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      822,
+      560,
+      1096,
+      840
+    ],
+    "file": "assets/tiles-v16/flower.webp",
+    "bytes": 6626,
+    "sha256": "cdc52a21973ecbd82f39e4a12a72a77d68aa675faacce786aeba0fd1a1f523b6"
+  },
+  {
+    "id": "grass",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      0,
+      840,
+      274,
+      1120
+    ],
+    "file": "assets/tiles-v16/grass.webp",
+    "bytes": 6340,
+    "sha256": "65e9d82210a75414d9ead446acc7c449fcd5c7b5ca886de645d7b9094b19bdd4"
+  },
+  {
+    "id": "leaf",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      274,
+      840,
+      548,
+      1120
+    ],
+    "file": "assets/tiles-v16/leaf.webp",
+    "bytes": 5070,
+    "sha256": "d426eda9bb3ec10f5a810d170f0cca9d55db8a7e28d8f64d832bc2e551378834"
+  },
+  {
+    "id": "rock",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      548,
+      840,
+      822,
+      1120
+    ],
+    "file": "assets/tiles-v16/rock.webp",
+    "bytes": 5088,
+    "sha256": "feea25118421c152d71427e00a3d1ac576fc10b7bb210a7276c33fbb95049c4d"
+  },
+  {
+    "id": "mountain",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      822,
+      840,
+      1096,
+      1120
+    ],
+    "file": "assets/tiles-v16/mountain.webp",
+    "bytes": 5918,
+    "sha256": "fd373cc9619624d87b6efd1db2de56e143de8477f3db3468e8c2e0b8a77b1ec2"
+  },
+  {
+    "id": "river",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      0,
+      1120,
+      274,
+      1400
+    ],
+    "file": "assets/tiles-v16/river.webp",
+    "bytes": 9470,
+    "sha256": "60ae65918e5509dc39ac3709691660e86c5659469b3f27736f8675046a764225"
+  },
+  {
+    "id": "boat",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      274,
+      1120,
+      548,
+      1400
+    ],
+    "file": "assets/tiles-v16/boat.webp",
+    "bytes": 6058,
+    "sha256": "fcf59438377163d1dd4707dd524dc45a938c984676529d4cff88077dcae0c4a7"
+  },
+  {
+    "id": "truck",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      548,
+      1120,
+      822,
+      1400
+    ],
+    "file": "assets/tiles-v16/truck.webp",
+    "bytes": 7054,
+    "sha256": "987038d9e93f18b074e5ae2a0be91b0d2f4718570f79bbd050ef9b6cbea6b493"
+  },
+  {
+    "id": "robot",
+    "kind": "main",
+    "source": "assets/polly-nature-v3.png",
+    "box": [
+      822,
+      1120,
+      1096,
+      1400
+    ],
+    "file": "assets/tiles-v16/robot.webp",
+    "bytes": 6870,
+    "sha256": "12d86e0f124be00d5e8939ef42b76ebfdac1975460b5f909e16cb38a197e67ce"
+  },
+  {
+    "id": "goat",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      0,
+      0,
+      280,
+      280
+    ],
+    "file": "assets/tiles-v16/goat.webp",
+    "bytes": 8460,
+    "sha256": "00689fef71b3bcbf260bc3843c046a0dfd95aad245000158305fb43a85ca522e"
+  },
+  {
+    "id": "donkey",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      280,
+      0,
+      561,
+      280
+    ],
+    "file": "assets/tiles-v16/donkey.webp",
+    "bytes": 8518,
+    "sha256": "9e4fa2af5b67367585237d5fbe51160c4defd1a2123bc1cda25068940fe51bdc"
+  },
+  {
+    "id": "deer",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      561,
+      0,
+      842,
+      280
+    ],
+    "file": "assets/tiles-v16/deer.webp",
+    "bytes": 9306,
+    "sha256": "1bf225be3fe95c852b1e9af27468f7ff07badd063b2f4d281e74e649fa8137bf"
+  },
+  {
+    "id": "fox",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      842,
+      0,
+      1122,
+      280
+    ],
+    "file": "assets/tiles-v16/fox.webp",
+    "bytes": 9310,
+    "sha256": "4daed599bf43375922481a9af7c35ec1871287cefb0b5afb28b159e076daf59d"
+  },
+  {
+    "id": "wolf",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      0,
+      280,
+      280,
+      561
+    ],
+    "file": "assets/tiles-v16/wolf.webp",
+    "bytes": 7972,
+    "sha256": "c289c29a8b9dc8bd470f00d2243b9692baa9f503fedc00dada5823499b67257d"
+  },
+  {
+    "id": "squirrel",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      280,
+      280,
+      561,
+      561
+    ],
+    "file": "assets/tiles-v16/squirrel.webp",
+    "bytes": 8152,
+    "sha256": "4c1aa1ab88872741d630187112a904ff3ccbeba002f809bae2976deff022ab78"
+  },
+  {
+    "id": "hedgehog",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      561,
+      280,
+      842,
+      561
+    ],
+    "file": "assets/tiles-v16/hedgehog.webp",
+    "bytes": 7386,
+    "sha256": "fc3ad36b37653a8f9d990a52e5fa0d55c009685c06bac3659037c7fdeac87feb"
+  },
+  {
+    "id": "kangaroo",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      842,
+      280,
+      1122,
+      561
+    ],
+    "file": "assets/tiles-v16/kangaroo.webp",
+    "bytes": 8468,
+    "sha256": "ee372711df51573655fc09b3a2a71959b55501a3482780579e9236584057490b"
+  },
+  {
+    "id": "koala",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      0,
+      561,
+      280,
+      841
+    ],
+    "file": "assets/tiles-v16/koala.webp",
+    "bytes": 10722,
+    "sha256": "8d1e5a9c164f6d2cdcffccb221a73e91a9ab56a87535e03d83d9e9a204fd73a3"
+  },
+  {
+    "id": "penguin",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      280,
+      561,
+      561,
+      841
+    ],
+    "file": "assets/tiles-v16/penguin.webp",
+    "bytes": 7618,
+    "sha256": "20a65c2c5f4833d6f28ee191ea4f92a2355fb434256580c548cd2bc287fd1dd5"
+  },
+  {
+    "id": "owl",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      561,
+      561,
+      842,
+      841
+    ],
+    "file": "assets/tiles-v16/owl.webp",
+    "bytes": 9730,
+    "sha256": "96568ed55afce29be6932f32c0b1970de8fb092112cf921240f72a4ecfe6c92c"
+  },
+  {
+    "id": "parrot",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      842,
+      561,
+      1122,
+      841
+    ],
+    "file": "assets/tiles-v16/parrot.webp",
+    "bytes": 9432,
+    "sha256": "b370f4ba80b38a16c5ef9ab72817d0758c9c3823b4286530cd590703d4007be6"
+  },
+  {
+    "id": "eagle",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      0,
+      841,
+      280,
+      1122
+    ],
+    "file": "assets/tiles-v16/eagle.webp",
+    "bytes": 8672,
+    "sha256": "3585c8208f4d907905d3ee8da88383a236ff5cfd06e7695b75ba1fe815e9a1f1"
+  },
+  {
+    "id": "swan",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      280,
+      841,
+      561,
+      1122
+    ],
+    "file": "assets/tiles-v16/swan.webp",
+    "bytes": 6742,
+    "sha256": "f64d92ba5f36fce6ace67ca1db50b4cd2cc99cbdcffc16ecf037bbc1e2560821"
+  },
+  {
+    "id": "dolphin",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      561,
+      841,
+      842,
+      1122
+    ],
+    "file": "assets/tiles-v16/dolphin.webp",
+    "bytes": 8982,
+    "sha256": "98a31f92d494f3f601365ba1b0bfa2836725eb4849f69355698d2ea9a8a303a4"
+  },
+  {
+    "id": "whale",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      842,
+      841,
+      1122,
+      1122
+    ],
+    "file": "assets/tiles-v16/whale.webp",
+    "bytes": 10338,
+    "sha256": "05db2667bfa83e4ee44846b1365e1a7b94a443ca82e20cf40b0f6e542f7d5d48"
+  },
+  {
+    "id": "shark",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      0,
+      1122,
+      280,
+      1402
+    ],
+    "file": "assets/tiles-v16/shark.webp",
+    "bytes": 8144,
+    "sha256": "927b5f9ae1b5f4469156c844e8a0e864c020147f23ccf2a22838c0765b27b91f"
+  },
+  {
+    "id": "octopus",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      280,
+      1122,
+      561,
+      1402
+    ],
+    "file": "assets/tiles-v16/octopus.webp",
+    "bytes": 9778,
+    "sha256": "2b83b30365695c616ce65517cc3acac631ea265a36ce1da39ca244aad1697c83"
+  },
+  {
+    "id": "crab",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      561,
+      1122,
+      842,
+      1402
+    ],
+    "file": "assets/tiles-v16/crab.webp",
+    "bytes": 8690,
+    "sha256": "4cf47e82c6ca396b82d9603a4459c0abaff9507120bc7878f38f26a3ac537b9b"
+  },
+  {
+    "id": "seal",
+    "kind": "main",
+    "source": "assets/polly-animals2-v4.png",
+    "box": [
+      842,
+      1122,
+      1122,
+      1402
+    ],
+    "file": "assets/tiles-v16/seal.webp",
+    "bytes": 7522,
+    "sha256": "83ab192c4a040f0e4c195b68b240cb8e5d256006b65454780bbfa7ef5e31dedf"
+  },
+  {
+    "id": "cucumber",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      0,
+      0,
+      280,
+      280
+    ],
+    "file": "assets/tiles-v16/cucumber.webp",
+    "bytes": 7290,
+    "sha256": "7ea81f7a0fb2be434cbd215d82330bbf44abde433b42adaa319d3d1415a61bb4"
+  },
+  {
+    "id": "pumpkin",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      280,
+      0,
+      561,
+      280
+    ],
+    "file": "assets/tiles-v16/pumpkin.webp",
+    "bytes": 8542,
+    "sha256": "ffc3f97ac44d71769cbd3e6583afeba911ca4e6eb2c284c5e9bef9bfa64e5053"
+  },
+  {
+    "id": "mushroom",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      561,
+      0,
+      842,
+      280
+    ],
+    "file": "assets/tiles-v16/mushroom.webp",
+    "bytes": 6580,
+    "sha256": "d69c762ec3df621ebce3a53312bbc026b811e3f487aac460879babba5430aecf"
+  },
+  {
+    "id": "onion",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      842,
+      0,
+      1122,
+      280
+    ],
+    "file": "assets/tiles-v16/onion.webp",
+    "bytes": 8674,
+    "sha256": "eda5622e0a855adad7ae1f09fc52713448dcf25343dc5920a0372c8b14c90f71"
+  },
+  {
+    "id": "peas",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      0,
+      280,
+      280,
+      561
+    ],
+    "file": "assets/tiles-v16/peas.webp",
+    "bytes": 8246,
+    "sha256": "f2025419a129d5693af2d180c6209362ecd6001e94bc8637c17a68f1d3dbfeba"
+  },
+  {
+    "id": "lettuce",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      280,
+      280,
+      561,
+      561
+    ],
+    "file": "assets/tiles-v16/lettuce.webp",
+    "bytes": 10220,
+    "sha256": "a7be7de40d95fbd7d6c3431be4135de24a4e8d6bd79a82ad7f4724c7f498bf27"
+  },
+  {
+    "id": "avocado",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      561,
+      280,
+      842,
+      561
+    ],
+    "file": "assets/tiles-v16/avocado.webp",
+    "bytes": 8810,
+    "sha256": "5553307f4c481332dd4ac614d859d79b5cb42eb3486a2550d01538b37d393fb2"
+  },
+  {
+    "id": "coconut",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      842,
+      280,
+      1122,
+      561
+    ],
+    "file": "assets/tiles-v16/coconut.webp",
+    "bytes": 10076,
+    "sha256": "994cf02330d0582d40e5963de24d1150530606a8be5347a17970c6389c4c1b1d"
+  },
+  {
+    "id": "blueberry",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      0,
+      561,
+      280,
+      841
+    ],
+    "file": "assets/tiles-v16/blueberry.webp",
+    "bytes": 8358,
+    "sha256": "9bff8e7805281cc0273ff6e2ecb7cce9f313e787fb62419304f00035aa4c14e9"
+  },
+  {
+    "id": "raspberry",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      280,
+      561,
+      561,
+      841
+    ],
+    "file": "assets/tiles-v16/raspberry.webp",
+    "bytes": 10562,
+    "sha256": "424e73e5fd092af808aaf4dcaaa9071ba70400566c2780863967b6f931ec8ab5"
+  },
+  {
+    "id": "hot dog",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      561,
+      561,
+      842,
+      841
+    ],
+    "file": "assets/tiles-v16/hot_dog.webp",
+    "bytes": 8726,
+    "sha256": "4e8008805dd4f5db6d87bc81d97fada5e14abb42b5cb3720f0adb2a5ac592302"
+  },
+  {
+    "id": "sandwich",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      842,
+      561,
+      1122,
+      841
+    ],
+    "file": "assets/tiles-v16/sandwich.webp",
+    "bytes": 10218,
+    "sha256": "993863d6c6598d40b0fb26a1602621e6b2b36bba792ae0e7d94ceaf5e8ab1f18"
+  },
+  {
+    "id": "pizza",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      0,
+      841,
+      280,
+      1122
+    ],
+    "file": "assets/tiles-v16/pizza.webp",
+    "bytes": 9268,
+    "sha256": "b80c48a88cef0dbe3b4cec90a6723624111d1d878314e05ae4ab1eec306d008e"
+  },
+  {
+    "id": "noodles",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      280,
+      841,
+      561,
+      1122
+    ],
+    "file": "assets/tiles-v16/noodles.webp",
+    "bytes": 10096,
+    "sha256": "5acd8079a0159c83685747717b691c8da9a336ac8c6809507ab8e1d3f8adb0fc"
+  },
+  {
+    "id": "soup",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      561,
+      841,
+      842,
+      1122
+    ],
+    "file": "assets/tiles-v16/soup.webp",
+    "bytes": 9276,
+    "sha256": "8110fb259101487c9fe05ca90c2802951cdefd7bb21da5b35f541792fc07b1e1"
+  },
+  {
+    "id": "chocolate",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      842,
+      841,
+      1122,
+      1122
+    ],
+    "file": "assets/tiles-v16/chocolate.webp",
+    "bytes": 9234,
+    "sha256": "35424f1421d3709a24f35c8f33150035ec01d20104f95fa930a92346d40586a4"
+  },
+  {
+    "id": "honey",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      0,
+      1122,
+      280,
+      1402
+    ],
+    "file": "assets/tiles-v16/honey.webp",
+    "bytes": 9616,
+    "sha256": "77e0610a2069fab4568fa858132edbd4f3f60dc5fe4aea8b4d058fe3dbc2e387"
+  },
+  {
+    "id": "juice",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      280,
+      1122,
+      561,
+      1402
+    ],
+    "file": "assets/tiles-v16/juice.webp",
+    "bytes": 7988,
+    "sha256": "65e387de4d9ded72482985085aa6e3246e7df095274c3f32e74934708ea03f6b"
+  },
+  {
+    "id": "water",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      561,
+      1122,
+      842,
+      1402
+    ],
+    "file": "assets/tiles-v16/water.webp",
+    "bytes": 8818,
+    "sha256": "e0a1d17368ff4bf84c024c3d2955f16c951428c925b089239ba513b0c8749740"
+  },
+  {
+    "id": "yogurt",
+    "kind": "main",
+    "source": "assets/polly-food2-v4.png",
+    "box": [
+      842,
+      1122,
+      1122,
+      1402
+    ],
+    "file": "assets/tiles-v16/yogurt.webp",
+    "bytes": 8532,
+    "sha256": "9ba716920e2f929c52a81f73913501ca2b65eed89c7e22d9ca0590c9fd58ab74"
+  },
+  {
+    "id": "sofa",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      0,
+      0,
+      280,
+      280
+    ],
+    "file": "assets/tiles-v16/sofa.webp",
+    "bytes": 9610,
+    "sha256": "000bc4b7c29aca4b9da34037df5629133ba906523017c9037f3e90e58ae90d8a"
+  },
+  {
+    "id": "pillow",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      280,
+      0,
+      561,
+      280
+    ],
+    "file": "assets/tiles-v16/pillow.webp",
+    "bytes": 7408,
+    "sha256": "9e3707c861946bec89c6f41ea1db5baadaf8a247526da8963235a7b4c9a503e4"
+  },
+  {
+    "id": "blanket",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      561,
+      0,
+      842,
+      280
+    ],
+    "file": "assets/tiles-v16/blanket.webp",
+    "bytes": 8402,
+    "sha256": "a0598a5bd57751ca6ff50a67ec4728661fb0a590158d6306b7a87a624c37f92f"
+  },
+  {
+    "id": "mirror",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      842,
+      0,
+      1122,
+      280
+    ],
+    "file": "assets/tiles-v16/mirror.webp",
+    "bytes": 10280,
+    "sha256": "2907237ffa4fb0a74b77b225f2e82672926bb5033966da50f25d42cd32682e68"
+  },
+  {
+    "id": "towel",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      0,
+      280,
+      280,
+      561
+    ],
+    "file": "assets/tiles-v16/towel.webp",
+    "bytes": 8032,
+    "sha256": "95a44209bfc30d924f22480cc0eaeb17ea655a894ec2f6d52a745d72ce9badee"
+  },
+  {
+    "id": "toothbrush",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      280,
+      280,
+      561,
+      561
+    ],
+    "file": "assets/tiles-v16/toothbrush.webp",
+    "bytes": 7984,
+    "sha256": "fbe2bfac499be70b806960d6585bcc8296c0232f6f43af308449315637d8754c"
+  },
+  {
+    "id": "toothpaste",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      561,
+      280,
+      842,
+      561
+    ],
+    "file": "assets/tiles-v16/toothpaste.webp",
+    "bytes": 7780,
+    "sha256": "54ca78e261a2082f0d5bf5c6daae758fa235a55b13902f6106adca553918866e"
+  },
+  {
+    "id": "soap",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      842,
+      280,
+      1122,
+      561
+    ],
+    "file": "assets/tiles-v16/soap.webp",
+    "bytes": 7754,
+    "sha256": "76f08f27d1d6805dd4957d30ef1de86c363f923e9539ef1d8d5b77bb9c55d4b1"
+  },
+  {
+    "id": "comb",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      0,
+      561,
+      280,
+      841
+    ],
+    "file": "assets/tiles-v16/comb.webp",
+    "bytes": 8504,
+    "sha256": "1305a99e1ad143b9676ed7a6211148af860b38c6eb4d0df483d1a5263a99e1b6"
+  },
+  {
+    "id": "bath",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      280,
+      561,
+      561,
+      841
+    ],
+    "file": "assets/tiles-v16/bath.webp",
+    "bytes": 8094,
+    "sha256": "2efd133c351189c9437988fc2c18cb57dbaa535580e2fdf854c7397abf9794f6"
+  },
+  {
+    "id": "fridge",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      561,
+      561,
+      842,
+      841
+    ],
+    "file": "assets/tiles-v16/fridge.webp",
+    "bytes": 9772,
+    "sha256": "fe829bace258bcee4f7531860b900a4ff549f9f38511f54a5607d91a0f5c80eb"
+  },
+  {
+    "id": "oven",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      842,
+      561,
+      1122,
+      841
+    ],
+    "file": "assets/tiles-v16/oven.webp",
+    "bytes": 8662,
+    "sha256": "85f93306e402615c8b13420a74e97e8e9d767c396fb44efe51b22441201f6c43"
+  },
+  {
+    "id": "kettle",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      0,
+      841,
+      280,
+      1122
+    ],
+    "file": "assets/tiles-v16/kettle.webp",
+    "bytes": 8374,
+    "sha256": "9eb5bb4b8a01771cbd6d5d148009cee51d073a41d83c8fae1cb8a70f623e614f"
+  },
+  {
+    "id": "bottle",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      280,
+      841,
+      561,
+      1122
+    ],
+    "file": "assets/tiles-v16/bottle.webp",
+    "bytes": 8716,
+    "sha256": "e8b5cfe4a1da16eb649c4c84e94ce4df4cfa88fcaf135a85d44cfc103a2069d4"
+  },
+  {
+    "id": "basket",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      561,
+      841,
+      842,
+      1122
+    ],
+    "file": "assets/tiles-v16/basket.webp",
+    "bytes": 11568,
+    "sha256": "418b522d3c428948117c2146afc5d307464e5e768235b9bc33d2b8e434612bff"
+  },
+  {
+    "id": "key",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      842,
+      841,
+      1122,
+      1122
+    ],
+    "file": "assets/tiles-v16/key.webp",
+    "bytes": 8702,
+    "sha256": "0d79ba69064904dbbe1dd25be240d232737cfb7bf2324fdb6e47a9859d970b29"
+  },
+  {
+    "id": "phone",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      0,
+      1122,
+      280,
+      1402
+    ],
+    "file": "assets/tiles-v16/phone.webp",
+    "bytes": 7628,
+    "sha256": "648d98087801ae7a6c42c6e59be74ad3b71d3d68cb4d6e81a4b82fe0f59e054c"
+  },
+  {
+    "id": "computer",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      280,
+      1122,
+      561,
+      1402
+    ],
+    "file": "assets/tiles-v16/computer.webp",
+    "bytes": 6840,
+    "sha256": "290b60ed438d4c71db41596c8cef8e52fb602e24cf0a470d8b9326b626a010c9"
+  },
+  {
+    "id": "camera",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      561,
+      1122,
+      842,
+      1402
+    ],
+    "file": "assets/tiles-v16/camera.webp",
+    "bytes": 8792,
+    "sha256": "6e23e4e0cc6aa44b3c0b205fd372449b03488b74ab1f592d2573702e8ce69096"
+  },
+  {
+    "id": "television",
+    "kind": "main",
+    "source": "assets/polly-home2-v4.png",
+    "box": [
+      842,
+      1122,
+      1122,
+      1402
+    ],
+    "file": "assets/tiles-v16/television.webp",
+    "bytes": 8044,
+    "sha256": "ff390d092ad4acee244da0b1e2736edfa1b8186f84831ddd891e6accd02edde1"
+  },
+  {
+    "id": "house",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      0,
+      0,
+      280,
+      280
+    ],
+    "file": "assets/tiles-v16/house.webp",
+    "bytes": 10468,
+    "sha256": "68b29897bb20503c1e71fc9745b3d1b1027ca8724cf6f6c73ad4f6a001209a02"
+  },
+  {
+    "id": "school",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      280,
+      0,
+      561,
+      280
+    ],
+    "file": "assets/tiles-v16/school.webp",
+    "bytes": 10568,
+    "sha256": "f096d1e34a3d330506cd9a92f52ea5b96430d2574f579f51da90d4687c23343a"
+  },
+  {
+    "id": "park",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      561,
+      0,
+      842,
+      280
+    ],
+    "file": "assets/tiles-v16/park.webp",
+    "bytes": 12702,
+    "sha256": "d962ef764d0ea45b313f4c85ab14268ed1127ce8c277432f1aba35dff0755a35"
+  },
+  {
+    "id": "shop",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      842,
+      0,
+      1122,
+      280
+    ],
+    "file": "assets/tiles-v16/shop.webp",
+    "bytes": 10004,
+    "sha256": "293f76092e39d3a3835afecdbf82e06b7544d8470c9121e6a6af4ce21e602404"
+  },
+  {
+    "id": "bridge",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      0,
+      280,
+      280,
+      561
+    ],
+    "file": "assets/tiles-v16/bridge.webp",
+    "bytes": 10828,
+    "sha256": "eadd1cb381a5a67a9ae9c398cb510ae34c88e12781ca3c320be6f60805424459"
+  },
+  {
+    "id": "road",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      280,
+      280,
+      561,
+      561
+    ],
+    "file": "assets/tiles-v16/road.webp",
+    "bytes": 9990,
+    "sha256": "369228e9a3dde1a4267f5e742b486687297b3f886306302716a3c6a55e6f50b6"
+  },
+  {
+    "id": "beach",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      561,
+      280,
+      842,
+      561
+    ],
+    "file": "assets/tiles-v16/beach.webp",
+    "bytes": 9996,
+    "sha256": "70c6fa51eabfa8ee181e09961b69cea22a2c8a967fe04a1074579501fc8868ad"
+  },
+  {
+    "id": "island",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      842,
+      280,
+      1122,
+      561
+    ],
+    "file": "assets/tiles-v16/island.webp",
+    "bytes": 11138,
+    "sha256": "8313ebe28ce38f882ce9711901ba5436ada937087690fddb6d3662d4879ad588"
+  },
+  {
+    "id": "tent",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      0,
+      561,
+      280,
+      841
+    ],
+    "file": "assets/tiles-v16/tent.webp",
+    "bytes": 9372,
+    "sha256": "53d58577b4847aec8293645278b65e09a6b4a3ed43688799d7d4af61447e57af"
+  },
+  {
+    "id": "rocket",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      280,
+      561,
+      561,
+      841
+    ],
+    "file": "assets/tiles-v16/rocket.webp",
+    "bytes": 9216,
+    "sha256": "bce0ed7a21e185fa626bcc5866821f60580118ce478f6375ec679776392ba57c"
+  },
+  {
+    "id": "helicopter",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      561,
+      561,
+      842,
+      841
+    ],
+    "file": "assets/tiles-v16/helicopter.webp",
+    "bytes": 9950,
+    "sha256": "59bf02a3a9579aec9548d0ce632d80be171677909cd98377758c1ef1bbd728d0"
+  },
+  {
+    "id": "taxi",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      842,
+      561,
+      1122,
+      841
+    ],
+    "file": "assets/tiles-v16/taxi.webp",
+    "bytes": 9432,
+    "sha256": "83cf02770f3c139ada425b5146be28a8c4af27c8e2d6ecd927c428d23af215ea"
+  },
+  {
+    "id": "motorcycle",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      0,
+      841,
+      280,
+      1122
+    ],
+    "file": "assets/tiles-v16/motorcycle.webp",
+    "bytes": 9064,
+    "sha256": "6f1539cd020101f4c636e9d24b855ac71955a09991fab3e6ad8701cffbc7caf6"
+  },
+  {
+    "id": "scooter",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      280,
+      841,
+      561,
+      1122
+    ],
+    "file": "assets/tiles-v16/scooter.webp",
+    "bytes": 8662,
+    "sha256": "467bd75c137e7962ce29c5555f94380041f5c1a3195a227f919dd72728deadde"
+  },
+  {
+    "id": "skateboard",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      561,
+      841,
+      842,
+      1122
+    ],
+    "file": "assets/tiles-v16/skateboard.webp",
+    "bytes": 8118,
+    "sha256": "099355247ba35c3ddbd69bbe3caa70a92f51db46d18d57f20c2654592bb5272d"
+  },
+  {
+    "id": "swing",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      842,
+      841,
+      1122,
+      1122
+    ],
+    "file": "assets/tiles-v16/swing.webp",
+    "bytes": 10292,
+    "sha256": "33aedc79078d75803b1af2203b99ed25984bb88d7a6d4c64e2ac6b92e5c2140c"
+  },
+  {
+    "id": "slide",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      0,
+      1122,
+      280,
+      1402
+    ],
+    "file": "assets/tiles-v16/slide.webp",
+    "bytes": 10464,
+    "sha256": "6f6d448fb009f6c776e136602c3ac1bd76730892a0cbccf567e879ec441d7f11"
+  },
+  {
+    "id": "bucket",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      280,
+      1122,
+      561,
+      1402
+    ],
+    "file": "assets/tiles-v16/bucket.webp",
+    "bytes": 7574,
+    "sha256": "0930cac5c8f26204a0bd96917146f0541774518d5e1681e1ed3947f53add80d6"
+  },
+  {
+    "id": "shovel",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      561,
+      1122,
+      842,
+      1402
+    ],
+    "file": "assets/tiles-v16/shovel.webp",
+    "bytes": 7980,
+    "sha256": "da744dfa02064d766409b44830845eec0767b0cb93151eb1938fb4b12bdd4fcc"
+  },
+  {
+    "id": "wheel",
+    "kind": "main",
+    "source": "assets/polly-outside-v4.png",
+    "box": [
+      842,
+      1122,
+      1122,
+      1402
+    ],
+    "file": "assets/tiles-v16/wheel.webp",
+    "bytes": 9150,
+    "sha256": "1d1e0062aebfc1ed88f73d73a1f86fdd4a3f5cea6a5a3eb7db787dc4f0240723"
+  },
+  {
+    "id": "jump",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      0,
+      0,
+      280,
+      280
+    ],
+    "file": "assets/tiles-v16/jump.webp",
+    "bytes": 6690,
+    "sha256": "968559484adeee04c5736732e460f427d6290ff4e0106f0f5533fe1d8a633ec2"
+  },
+  {
+    "id": "run",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      280,
+      0,
+      561,
+      280
+    ],
+    "file": "assets/tiles-v16/run.webp",
+    "bytes": 6896,
+    "sha256": "ffa028325a37034a552bdab30a8e497679897370787d0ea8f8d393c0e9cd8cf0"
+  },
+  {
+    "id": "walk",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      561,
+      0,
+      842,
+      280
+    ],
+    "file": "assets/tiles-v16/walk.webp",
+    "bytes": 6808,
+    "sha256": "cc9296486089bc213c67b399fc9efbc5afce1ee8b734ad8d2e8aa91702e2d5fd"
+  },
+  {
+    "id": "swim",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      842,
+      0,
+      1122,
+      280
+    ],
+    "file": "assets/tiles-v16/swim.webp",
+    "bytes": 9182,
+    "sha256": "34e3842f0cf37651440baae6c8253c16bb22c0afc33f2df0063b02f90396c3c3"
+  },
+  {
+    "id": "fly",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      0,
+      280,
+      280,
+      561
+    ],
+    "file": "assets/tiles-v16/fly.webp",
+    "bytes": 7132,
+    "sha256": "1a4b6fe3a279d3a1b5391c006d24833254978a53f7f9b56a86c0865e63454ac0"
+  },
+  {
+    "id": "sleep",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      280,
+      280,
+      561,
+      561
+    ],
+    "file": "assets/tiles-v16/sleep.webp",
+    "bytes": 8550,
+    "sha256": "5a2b24452f12037c52416939f9d883b85e7985279d2faf0b07ea6f674104ea17"
+  },
+  {
+    "id": "eat",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      561,
+      280,
+      842,
+      561
+    ],
+    "file": "assets/tiles-v16/eat.webp",
+    "bytes": 8204,
+    "sha256": "90c788a3050900be0e524611d57bc9e7ee8fc8d1c5eeb0105740b20c8f19229f"
+  },
+  {
+    "id": "drink",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      842,
+      280,
+      1122,
+      561
+    ],
+    "file": "assets/tiles-v16/drink.webp",
+    "bytes": 8256,
+    "sha256": "d33a5aaf3c760952241ee2155ee20d77f708a77c4d9c2af044703e73a8e428d1"
+  },
+  {
+    "id": "read",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      0,
+      561,
+      280,
+      841
+    ],
+    "file": "assets/tiles-v16/read.webp",
+    "bytes": 8578,
+    "sha256": "bd5b14a54ee7d61d7bbd5638923f086ffca745a2e07958b1f480b8e843a90f21"
+  },
+  {
+    "id": "draw",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      280,
+      561,
+      561,
+      841
+    ],
+    "file": "assets/tiles-v16/draw.webp",
+    "bytes": 8820,
+    "sha256": "136e588f6fb2a6eed7ec23abb0e606d726420fa98517a2032586198f250b755e"
+  },
+  {
+    "id": "write",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      561,
+      561,
+      842,
+      841
+    ],
+    "file": "assets/tiles-v16/write.webp",
+    "bytes": 7704,
+    "sha256": "e57c4b1e920033c464d1abf98ed0acf02711ee6882c05a142e1326ecd0d1faea"
+  },
+  {
+    "id": "sing",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      842,
+      561,
+      1122,
+      841
+    ],
+    "file": "assets/tiles-v16/sing.webp",
+    "bytes": 8404,
+    "sha256": "d87f26e55c23d42307d35bcfdb7ebfe8166597147598753020c4d90b74020dfc"
+  },
+  {
+    "id": "dance",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      0,
+      841,
+      280,
+      1122
+    ],
+    "file": "assets/tiles-v16/dance.webp",
+    "bytes": 8198,
+    "sha256": "a3b1f7c734bded24d63123d32d92c14f83607b761db00b610c883e0e53383028"
+  },
+  {
+    "id": "clap",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      280,
+      841,
+      561,
+      1122
+    ],
+    "file": "assets/tiles-v16/clap.webp",
+    "bytes": 7170,
+    "sha256": "b781f9708e40889657855dd7290760710af512e7577b8eb8f01a37e69f07c6f7"
+  },
+  {
+    "id": "sit",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      561,
+      841,
+      842,
+      1122
+    ],
+    "file": "assets/tiles-v16/sit.webp",
+    "bytes": 7784,
+    "sha256": "171d99c37fa6952a6de2ef00dbdd288866e790cce3f31bc5c9ca203ec6b326ee"
+  },
+  {
+    "id": "stand",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      842,
+      841,
+      1122,
+      1122
+    ],
+    "file": "assets/tiles-v16/stand.webp",
+    "bytes": 7012,
+    "sha256": "58df73d249be35c7e80bf418e181e4e6497da754408e816e42573d0e573f7c6c"
+  },
+  {
+    "id": "open",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      0,
+      1122,
+      280,
+      1402
+    ],
+    "file": "assets/tiles-v16/open.webp",
+    "bytes": 10252,
+    "sha256": "e642d4296d580ecbddcbb74c5d6c1e5d9c2d34e81d5f9b31be96dd16ac8f109f"
+  },
+  {
+    "id": "close",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      280,
+      1122,
+      561,
+      1402
+    ],
+    "file": "assets/tiles-v16/close.webp",
+    "bytes": 7882,
+    "sha256": "1d9ed115cb0c9a651cc02b2312d6f4ddecc52d200da4c7506371a6d57b95266c"
+  },
+  {
+    "id": "wash",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      561,
+      1122,
+      842,
+      1402
+    ],
+    "file": "assets/tiles-v16/wash.webp",
+    "bytes": 8272,
+    "sha256": "1f222cb49c680799a4a9c6844c54fd279f386256025a993faab2f5acd3a3b327"
+  },
+  {
+    "id": "brush",
+    "kind": "main",
+    "source": "assets/polly-actions-v4.png",
+    "box": [
+      842,
+      1122,
+      1122,
+      1402
+    ],
+    "file": "assets/tiles-v16/brush.webp",
+    "bytes": 8056,
+    "sha256": "cb5584f462e7ed58d39bf9f7c9dd175811006457b537f1895d67f96c687d7059"
+  },
+  {
+    "id": "mother",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      2,
+      2,
+      281,
+      281
+    ],
+    "file": "assets/tiles-v16/mother.webp",
+    "bytes": 13734,
+    "sha256": "1a1a4289d08f027dded02e51ceea72275c560090fc47a39147cd5fdf71bf7b38"
+  },
+  {
+    "id": "father",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      285,
+      2,
+      561,
+      281
+    ],
+    "file": "assets/tiles-v16/father.webp",
+    "bytes": 14940,
+    "sha256": "20c42940a7003dbfbe17468e16b87b947d05ab0eb54338615aa286b527854541"
+  },
+  {
+    "id": "sister",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      565,
+      2,
+      841,
+      281
+    ],
+    "file": "assets/tiles-v16/sister.webp",
+    "bytes": 13312,
+    "sha256": "09f39e41f4256215fbc998b4bc2ed65f8e86f8d8de653f3571e226955befe0ff"
+  },
+  {
+    "id": "brother",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      845,
+      2,
+      1120,
+      281
+    ],
+    "file": "assets/tiles-v16/brother.webp",
+    "bytes": 12226,
+    "sha256": "3696f96f1437802a53c67f8d5f7dcad1fa1e4082fb846e09382d2f84f24bb87f"
+  },
+  {
+    "id": "baby",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      2,
+      285,
+      281,
+      556
+    ],
+    "file": "assets/tiles-v16/baby.webp",
+    "bytes": 12086,
+    "sha256": "2a702e50ff8a2e3361778aecde11e14d201dfcb2d1676cb5414a37207c0631e3"
+  },
+  {
+    "id": "grandmother",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      285,
+      285,
+      561,
+      556
+    ],
+    "file": "assets/tiles-v16/grandmother.webp",
+    "bytes": 17290,
+    "sha256": "fb4a2cf1e2467eeb0c1b743abbaca330f15e8c44c524451f02a2949a32524949"
+  },
+  {
+    "id": "grandfather",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      565,
+      285,
+      841,
+      556
+    ],
+    "file": "assets/tiles-v16/grandfather.webp",
+    "bytes": 21112,
+    "sha256": "48295f96e0928126c30018f8b747832bf21e60cb8609c4ca3e173989799b5aac"
+  },
+  {
+    "id": "aunt",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      845,
+      285,
+      1120,
+      556
+    ],
+    "file": "assets/tiles-v16/aunt.webp",
+    "bytes": 16090,
+    "sha256": "5593897bf0c29b3dde62c9cc132e3106738020cdac4859da1e2f025345cd61db"
+  },
+  {
+    "id": "uncle",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      2,
+      560,
+      281,
+      842
+    ],
+    "file": "assets/tiles-v16/uncle.webp",
+    "bytes": 12906,
+    "sha256": "0c7f07732a80829d5c55eb4aca1d7bb84ea479d0cbee0ec89733c35d80d328cc"
+  },
+  {
+    "id": "cousin",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      285,
+      560,
+      561,
+      842
+    ],
+    "file": "assets/tiles-v16/cousin.webp",
+    "bytes": 14978,
+    "sha256": "bc69d2bf93964da51741fbbab4058684a93546b1beb27b1b75f81dcca549dfee"
+  },
+  {
+    "id": "family",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      565,
+      560,
+      841,
+      842
+    ],
+    "file": "assets/tiles-v16/family.webp",
+    "bytes": 24116,
+    "sha256": "f545e8c08e60bd4a8ff5c1cae2006e2cd7d02b9a8c0b85a9b6923fc9f7ef9411"
+  },
+  {
+    "id": "friend",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      845,
+      560,
+      1120,
+      842
+    ],
+    "file": "assets/tiles-v16/friend.webp",
+    "bytes": 13738,
+    "sha256": "462c82962d615aca60b6f1e0256d11010787cef24b020b8de14bf060b1c28d47"
+  },
+  {
+    "id": "child",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      2,
+      846,
+      281,
+      1121
+    ],
+    "file": "assets/tiles-v16/child.webp",
+    "bytes": 13360,
+    "sha256": "9999a1d0c0eb89dc85843fddd0540151d18012037373ca5f87a298426cae2b14"
+  },
+  {
+    "id": "boy",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      285,
+      846,
+      561,
+      1121
+    ],
+    "file": "assets/tiles-v16/boy.webp",
+    "bytes": 12346,
+    "sha256": "eb06b7dcda300f9b5967fdddbd938da4ac253d1417ec4d4c616e2b8c4d5010ea"
+  },
+  {
+    "id": "girl",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      565,
+      846,
+      841,
+      1121
+    ],
+    "file": "assets/tiles-v16/girl.webp",
+    "bytes": 12738,
+    "sha256": "85475c052b102f979d97da4c98d5e48f6b1f0c2d166334ea9db49db675af255f"
+  },
+  {
+    "id": "woman",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      845,
+      846,
+      1120,
+      1121
+    ],
+    "file": "assets/tiles-v16/woman.webp",
+    "bytes": 18700,
+    "sha256": "58627419399c0fec4ae8eb0d5fd93f4c3d8ec97da6d1e0f56edbda474810beb5"
+  },
+  {
+    "id": "man",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      2,
+      1125,
+      281,
+      1400
+    ],
+    "file": "assets/tiles-v16/man.webp",
+    "bytes": 12178,
+    "sha256": "8241f641838efeeb075439d0d57f933cbfec00dc9e5351d29a66bb2fe6e8eefe"
+  },
+  {
+    "id": "parents",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      285,
+      1125,
+      561,
+      1400
+    ],
+    "file": "assets/tiles-v16/parents.webp",
+    "bytes": 17336,
+    "sha256": "0464f6074c28e42b238522b3b29b3d69de4da0fc7e9dcaaa4b0c423babaa939a"
+  },
+  {
+    "id": "twins",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      565,
+      1125,
+      841,
+      1400
+    ],
+    "file": "assets/tiles-v16/twins.webp",
+    "bytes": 12926,
+    "sha256": "11f4f745b2ed7b0f866517c6275ac22b208cce9488aaf083c5122848403e8b4b"
+  },
+  {
+    "id": "neighbor",
+    "kind": "main",
+    "source": "assets/polly-expand-family-v15.png",
+    "box": [
+      845,
+      1125,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/neighbor.webp",
+    "bytes": 21406,
+    "sha256": "17615c0a9143cdaa7b916b87c5f3bef282658824ee71dd339a7e63670a79b6f4"
+  },
+  {
+    "id": "head",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      2,
+      2,
+      280,
+      284
+    ],
+    "file": "assets/tiles-v16/head.webp",
+    "bytes": 12512,
+    "sha256": "e7dab618e4c66d658656d94a4a678a25320a533b8be34266116a3dca99a847a6"
+  },
+  {
+    "id": "face",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      284,
+      2,
+      556,
+      284
+    ],
+    "file": "assets/tiles-v16/face.webp",
+    "bytes": 13492,
+    "sha256": "93422a756014c5b8fcd2ffb674380463d75fe134aa6c39aef1f3f57f6151b1de"
+  },
+  {
+    "id": "hair",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      560,
+      2,
+      838,
+      284
+    ],
+    "file": "assets/tiles-v16/hair.webp",
+    "bytes": 13514,
+    "sha256": "ee0f8ea9cda6a45bfb87c469c085c4e39034a4c8c037bf0aa8d28f54862fac84"
+  },
+  {
+    "id": "eye",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      842,
+      2,
+      1120,
+      284
+    ],
+    "file": "assets/tiles-v16/eye.webp",
+    "bytes": 13506,
+    "sha256": "489c34f678c4cea8fcfa73af465fdce45b057537773b0f08d4d608462432d1e6"
+  },
+  {
+    "id": "ear",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      2,
+      288,
+      280,
+      558
+    ],
+    "file": "assets/tiles-v16/ear.webp",
+    "bytes": 12906,
+    "sha256": "3de645c7d907b06308c95ed57ba0f28da79960c9cc902d0d28ec845236ae5414"
+  },
+  {
+    "id": "nose",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      284,
+      288,
+      556,
+      558
+    ],
+    "file": "assets/tiles-v16/nose.webp",
+    "bytes": 12332,
+    "sha256": "cc568099205d789e66fa51cc179fd0a322d7ac772e769f150beb0556253ace71"
+  },
+  {
+    "id": "mouth",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      560,
+      288,
+      838,
+      558
+    ],
+    "file": "assets/tiles-v16/mouth.webp",
+    "bytes": 13500,
+    "sha256": "a89202ed0edea5361efe76fd055c69889249da37d179f9f369073fbb6664cd8e"
+  },
+  {
+    "id": "tooth",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      842,
+      288,
+      1120,
+      558
+    ],
+    "file": "assets/tiles-v16/tooth.webp",
+    "bytes": 15390,
+    "sha256": "b831a6a8ada1b26c2660332b2e118936a614000ba1d13cef68d1488f47d6ad90"
+  },
+  {
+    "id": "tongue",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      2,
+      562,
+      280,
+      836
+    ],
+    "file": "assets/tiles-v16/tongue.webp",
+    "bytes": 13370,
+    "sha256": "5d7b4fda37c9db3bf42aa793558fe94b960c35e8d260b2c53ea4616fce353b6e"
+  },
+  {
+    "id": "neck",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      284,
+      562,
+      556,
+      836
+    ],
+    "file": "assets/tiles-v16/neck.webp",
+    "bytes": 11000,
+    "sha256": "a343301f53a2869fd770e0a09ea00a8f00353577d572cb9ad8abc17f79c520da"
+  },
+  {
+    "id": "shoulder",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      560,
+      562,
+      838,
+      836
+    ],
+    "file": "assets/tiles-v16/shoulder.webp",
+    "bytes": 12856,
+    "sha256": "9dab9c5a27a31df20f0dcabb39b8da3f685cc13dae9b1859f072bb6362ff9904"
+  },
+  {
+    "id": "arm",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      842,
+      562,
+      1120,
+      836
+    ],
+    "file": "assets/tiles-v16/arm.webp",
+    "bytes": 13942,
+    "sha256": "64a9fcfd107d94829487f468bfb06417587fc21f92fb785f1cc37b1bbfe6833d"
+  },
+  {
+    "id": "hand",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      2,
+      840,
+      280,
+      1104
+    ],
+    "file": "assets/tiles-v16/hand.webp",
+    "bytes": 11502,
+    "sha256": "5ca33901c3345420a2b7f8245adddc5ab9c66e1765e6b44fc915f2e00ce6546a"
+  },
+  {
+    "id": "finger",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      284,
+      840,
+      556,
+      1104
+    ],
+    "file": "assets/tiles-v16/finger.webp",
+    "bytes": 13096,
+    "sha256": "d9270c70b707dfd217c6902867db4117197da61d8df25a44b76093ca26fd2310"
+  },
+  {
+    "id": "thumb",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      560,
+      840,
+      838,
+      1104
+    ],
+    "file": "assets/tiles-v16/thumb.webp",
+    "bytes": 12476,
+    "sha256": "19fa17b5b796606ef8893017455bb04ed695fa813f15ac6c70e1e8a8fdb9b3c6"
+  },
+  {
+    "id": "leg",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      842,
+      840,
+      1120,
+      1104
+    ],
+    "file": "assets/tiles-v16/leg.webp",
+    "bytes": 10392,
+    "sha256": "8b7fadbb02cf1d8ecae44786a6e56ded451c55dc5e8c68a06b66508ace29dd15"
+  },
+  {
+    "id": "knee",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      2,
+      1108,
+      280,
+      1400
+    ],
+    "file": "assets/tiles-v16/knee.webp",
+    "bytes": 13258,
+    "sha256": "f0932b1b45b6b3130149dff806313f4a9c4f38a90b18eee62bdd59ed013103d7"
+  },
+  {
+    "id": "foot",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      284,
+      1108,
+      556,
+      1400
+    ],
+    "file": "assets/tiles-v16/foot.webp",
+    "bytes": 13342,
+    "sha256": "01f4dbe82f8342e4e844a4001d87fb038cd25f884a837a3a77743b63b7898e81"
+  },
+  {
+    "id": "toe",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      560,
+      1108,
+      838,
+      1400
+    ],
+    "file": "assets/tiles-v16/toe.webp",
+    "bytes": 13910,
+    "sha256": "45311dcffe924087bc2c943f35a5f6e7bd5306bacac099947e2dfd44e8973467"
+  },
+  {
+    "id": "back",
+    "kind": "main",
+    "source": "assets/polly-expand-body-v15.png",
+    "box": [
+      842,
+      1108,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/back.webp",
+    "bytes": 13650,
+    "sha256": "f8e5f13750e5b2f2fabe6a0af8aeb02a41fa9d871fc06f5c18b946a3091f1804"
+  },
+  {
+    "id": "trousers",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      2,
+      2,
+      276,
+      282
+    ],
+    "file": "assets/tiles-v16/trousers.webp",
+    "bytes": 12862,
+    "sha256": "fd684d234434710b1be53814fca869dcdf5a99e73ae838ebc339a7ae4c044987"
+  },
+  {
+    "id": "shorts",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      280,
+      2,
+      554,
+      282
+    ],
+    "file": "assets/tiles-v16/shorts.webp",
+    "bytes": 12598,
+    "sha256": "4a1596eb800ea2855ad78bd6459ab4d410b6ff87b7b9a1e4e13d55947f8d2f03"
+  },
+  {
+    "id": "skirt",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      558,
+      2,
+      835,
+      282
+    ],
+    "file": "assets/tiles-v16/skirt.webp",
+    "bytes": 10780,
+    "sha256": "76d8ecbd49d2016c7ebbf6c5bfa6cf7d25f6e3c944d6c8fce505b6d944dbd6d9"
+  },
+  {
+    "id": "sweater",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      839,
+      2,
+      1120,
+      282
+    ],
+    "file": "assets/tiles-v16/sweater.webp",
+    "bytes": 15526,
+    "sha256": "46b283426b80ffe275c56f90ac00261b1e25ab769bbf4d79c43cb6507ceefbfb"
+  },
+  {
+    "id": "jacket",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      2,
+      286,
+      276,
+      560
+    ],
+    "file": "assets/tiles-v16/jacket.webp",
+    "bytes": 13788,
+    "sha256": "33e18baf7f4273740c5c53ca9874dffa72e606ff80f113e514bc6686aee23cd4"
+  },
+  {
+    "id": "t-shirt",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      280,
+      286,
+      554,
+      560
+    ],
+    "file": "assets/tiles-v16/t-shirt.webp",
+    "bytes": 11424,
+    "sha256": "268c26d2b92412462c03d408cd6e700cc951c48e6af20988fb51c1e4f71d91d7"
+  },
+  {
+    "id": "jeans",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      558,
+      286,
+      835,
+      560
+    ],
+    "file": "assets/tiles-v16/jeans.webp",
+    "bytes": 16514,
+    "sha256": "7933e5a4e82b857d4e6988c211d14789e82cee949d9ec21fabc875ee8d1cb5ee"
+  },
+  {
+    "id": "boots",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      839,
+      286,
+      1120,
+      560
+    ],
+    "file": "assets/tiles-v16/boots.webp",
+    "bytes": 11402,
+    "sha256": "c64e212f72242fcce0af793f8dcad838d4ee33c00ca6ade8a199ab20be34c6dc"
+  },
+  {
+    "id": "gloves",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      2,
+      564,
+      276,
+      839
+    ],
+    "file": "assets/tiles-v16/gloves.webp",
+    "bytes": 13876,
+    "sha256": "e31dbeed403cd7ee580b2ff500b87e51c604ee8ea2bbc8951fbf6d6b97a31ac3"
+  },
+  {
+    "id": "scarf",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      280,
+      564,
+      554,
+      839
+    ],
+    "file": "assets/tiles-v16/scarf.webp",
+    "bytes": 11848,
+    "sha256": "fecbff57cf949ff80bcd2c287ff04e86353ef810fa3d67cd352556668b6db40e"
+  },
+  {
+    "id": "cap",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      558,
+      564,
+      835,
+      839
+    ],
+    "file": "assets/tiles-v16/cap.webp",
+    "bytes": 11276,
+    "sha256": "e259d4cac6de9e1a7c05ad67cd82e02c41fca76a8c53d4a4921cf12a81d21246"
+  },
+  {
+    "id": "belt",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      839,
+      564,
+      1120,
+      839
+    ],
+    "file": "assets/tiles-v16/belt.webp",
+    "bytes": 10192,
+    "sha256": "48370202521d2793fe19dcc167ef58ea0b47742f08c59c718ea05af89cf1a6cc"
+  },
+  {
+    "id": "pocket",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      2,
+      843,
+      276,
+      1115
+    ],
+    "file": "assets/tiles-v16/pocket.webp",
+    "bytes": 14600,
+    "sha256": "21fef7d3f5fdcd808eac12467188299de5a21405502428f1b3b564c76d7b34f6"
+  },
+  {
+    "id": "button",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      280,
+      843,
+      554,
+      1115
+    ],
+    "file": "assets/tiles-v16/button.webp",
+    "bytes": 9362,
+    "sha256": "0eea3534cd4709dbd9f5483c8aeaa66b706d6bb1771832fe3c7fee48daf996b3"
+  },
+  {
+    "id": "zipper",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      558,
+      843,
+      835,
+      1115
+    ],
+    "file": "assets/tiles-v16/zipper.webp",
+    "bytes": 17434,
+    "sha256": "96e448922cb30633992711ba71e05d9fad6e4d8dd2093d1529986a78c9eba6a6"
+  },
+  {
+    "id": "uniform",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      839,
+      843,
+      1120,
+      1115
+    ],
+    "file": "assets/tiles-v16/uniform.webp",
+    "bytes": 14280,
+    "sha256": "c360741cf8f4c0631a6f9e836dcf4789b156570726d5aa8cc39c05e1ebf091ca"
+  },
+  {
+    "id": "pajamas",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      2,
+      1119,
+      276,
+      1400
+    ],
+    "file": "assets/tiles-v16/pajamas.webp",
+    "bytes": 14660,
+    "sha256": "90489964d5d59d4b8bd3132a53405f937de328562d012a69876dcbd43d0ed14e"
+  },
+  {
+    "id": "slippers",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      280,
+      1119,
+      554,
+      1400
+    ],
+    "file": "assets/tiles-v16/slippers.webp",
+    "bytes": 12392,
+    "sha256": "bc621b4821b02835ce06603525a3d7a605d7f0bd21b16ed44713d2b51308fe87"
+  },
+  {
+    "id": "raincoat",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      558,
+      1119,
+      835,
+      1400
+    ],
+    "file": "assets/tiles-v16/raincoat.webp",
+    "bytes": 11148,
+    "sha256": "ed4efa1c012b06c3248d24227dbf180483b4afb4455b11dd45692a9513d735da"
+  },
+  {
+    "id": "sunglasses",
+    "kind": "main",
+    "source": "assets/polly-expand-clothes2-v15.png",
+    "box": [
+      839,
+      1119,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/sunglasses.webp",
+    "bytes": 10896,
+    "sha256": "7267035cac3854a055279306328b6f54179a821ab59507d8c809660133f6feb5"
+  },
+  {
+    "id": "classroom",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      2,
+      2,
+      284,
+      295
+    ],
+    "file": "assets/tiles-v16/classroom.webp",
+    "bytes": 15290,
+    "sha256": "de61274f66036b83bac706afb426241ad57caabb6db06e6e833fb834bd03ac69"
+  },
+  {
+    "id": "teacher",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      288,
+      2,
+      554,
+      295
+    ],
+    "file": "assets/tiles-v16/teacher.webp",
+    "bytes": 13928,
+    "sha256": "42d7e789092135b87f143a815dfead2dd503696fa9f597842d43e2ddb5ef6de3"
+  },
+  {
+    "id": "student",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      558,
+      2,
+      832,
+      295
+    ],
+    "file": "assets/tiles-v16/student.webp",
+    "bytes": 14160,
+    "sha256": "441395e98bfd375810cd83484e7ebe2ffa832802c28c003dafd0f09d9cb353d4"
+  },
+  {
+    "id": "desk",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      836,
+      2,
+      1120,
+      295
+    ],
+    "file": "assets/tiles-v16/desk.webp",
+    "bytes": 10108,
+    "sha256": "27c055470cea51b5fa747457749d68630f1bcda1008b4285cf9d32ca35f558c3"
+  },
+  {
+    "id": "notebook",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      2,
+      299,
+      284,
+      558
+    ],
+    "file": "assets/tiles-v16/notebook.webp",
+    "bytes": 13282,
+    "sha256": "c89df72dbfef07c8f0bb609867e52874bd5d01b3701fba1fb66db2b69f061698"
+  },
+  {
+    "id": "paper",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      288,
+      299,
+      554,
+      558
+    ],
+    "file": "assets/tiles-v16/paper.webp",
+    "bytes": 6174,
+    "sha256": "3ba4650beda47658f9ca9f318a9eab6c5483d555411bbb979f981cc3a4e212e5"
+  },
+  {
+    "id": "pen",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      558,
+      299,
+      832,
+      558
+    ],
+    "file": "assets/tiles-v16/pen.webp",
+    "bytes": 9496,
+    "sha256": "52a31550ebceebf37882cc3b7c051b83968eb3833d0390b77672bb3a78f9f3a7"
+  },
+  {
+    "id": "marker",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      836,
+      299,
+      1120,
+      558
+    ],
+    "file": "assets/tiles-v16/marker.webp",
+    "bytes": 9218,
+    "sha256": "7795165bb4a5b0999867ea41bf866f06f06c2ec1d2648f0dc00f700323dc8c52"
+  },
+  {
+    "id": "sharpener",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      2,
+      562,
+      284,
+      828
+    ],
+    "file": "assets/tiles-v16/sharpener.webp",
+    "bytes": 11080,
+    "sha256": "baf3efa9ed94633da7b4b9c2a4981e5d67878527b9dae90c249f6ee3ee0d4957"
+  },
+  {
+    "id": "glue",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      288,
+      562,
+      554,
+      828
+    ],
+    "file": "assets/tiles-v16/glue.webp",
+    "bytes": 8396,
+    "sha256": "c0a528c3e008f868ed69858d870cdaa44bbcdee91b4b7f0b3cc2b4ad9a743280"
+  },
+  {
+    "id": "tape",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      558,
+      562,
+      832,
+      828
+    ],
+    "file": "assets/tiles-v16/tape.webp",
+    "bytes": 8840,
+    "sha256": "16fa7a8c188f0d1c915c9d483995ee9b46b0e451f6774608771f9feb1431d924"
+  },
+  {
+    "id": "paint",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      836,
+      562,
+      1120,
+      828
+    ],
+    "file": "assets/tiles-v16/paint.webp",
+    "bytes": 12270,
+    "sha256": "75dfdfa5208033dd0f94a6ecb45afdcce4d1142d78ca042921ea8d7efbb66cb0"
+  },
+  {
+    "id": "chalk",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      2,
+      832,
+      284,
+      1099
+    ],
+    "file": "assets/tiles-v16/chalk.webp",
+    "bytes": 9316,
+    "sha256": "981fb20ee472a8a718703aedec42c920f164b8886eff66b9d7d605604d93eaf4"
+  },
+  {
+    "id": "blackboard",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      288,
+      832,
+      554,
+      1099
+    ],
+    "file": "assets/tiles-v16/blackboard.webp",
+    "bytes": 12198,
+    "sha256": "1c93c0860b34450b3266daf1573a8d7fde8dc0ec09a2e7fb4a61fd8d11bdbc36"
+  },
+  {
+    "id": "whiteboard",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      558,
+      832,
+      832,
+      1099
+    ],
+    "file": "assets/tiles-v16/whiteboard.webp",
+    "bytes": 7624,
+    "sha256": "593e4349ba8eb9d9832f2b452ab4089dcc397b9d9947a70522826912ac7af8fb"
+  },
+  {
+    "id": "bookshelf",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      836,
+      832,
+      1120,
+      1099
+    ],
+    "file": "assets/tiles-v16/bookshelf.webp",
+    "bytes": 13260,
+    "sha256": "a2079de737d647de3dce7f8aa893a1f2a5328c5f8d9c0edeeda273e1541886dd"
+  },
+  {
+    "id": "dictionary",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      2,
+      1103,
+      284,
+      1400
+    ],
+    "file": "assets/tiles-v16/dictionary.webp",
+    "bytes": 13038,
+    "sha256": "51b65ddc19a1ee1d75866a05a41b73424077ad617296d66aa05e1b4df642a76f"
+  },
+  {
+    "id": "map",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      288,
+      1103,
+      554,
+      1400
+    ],
+    "file": "assets/tiles-v16/map.webp",
+    "bytes": 12862,
+    "sha256": "67cad3c8e120efa03b7b1d6dee8b202805a8e761b06a2d646b297277501a8a5d"
+  },
+  {
+    "id": "lesson",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      558,
+      1103,
+      832,
+      1400
+    ],
+    "file": "assets/tiles-v16/lesson.webp",
+    "bytes": 17398,
+    "sha256": "5a61d9efae8e5e6dae1396d1f0dbfa285c94eca5bd2590f6341c731888ade611"
+  },
+  {
+    "id": "homework",
+    "kind": "main",
+    "source": "assets/polly-expand-classroom-v15.png",
+    "box": [
+      836,
+      1103,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/homework.webp",
+    "bytes": 15570,
+    "sha256": "a9f55d5d932f8ad523da59db5bece46a618d7817b0e3303357f9d88a72973555"
+  },
+  {
+    "id": "bedroom",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      2,
+      2,
+      293,
+      279
+    ],
+    "file": "assets/tiles-v16/bedroom.webp",
+    "bytes": 16692,
+    "sha256": "a9dc4abfc05fd1c0e54661c2aa86b07f0baa26c28091f4154b2884d02aa01b70"
+  },
+  {
+    "id": "bathroom",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      297,
+      2,
+      550,
+      279
+    ],
+    "file": "assets/tiles-v16/bathroom.webp",
+    "bytes": 13514,
+    "sha256": "42e068277e82067338c2c77fa79f156643ac46ef89d26a1169904b4f128067b6"
+  },
+  {
+    "id": "kitchen",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      554,
+      2,
+      840,
+      279
+    ],
+    "file": "assets/tiles-v16/kitchen.webp",
+    "bytes": 15822,
+    "sha256": "2ed00f2fcaaee9198a33545d4951b94b0dffb397c077a7229a0c401c364239ce"
+  },
+  {
+    "id": "living room",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      844,
+      2,
+      1120,
+      279
+    ],
+    "file": "assets/tiles-v16/living_room.webp",
+    "bytes": 15778,
+    "sha256": "2e258307a6c5ca82ef1e44bee7212ad958d275e7bfa5704d6461456dfc3bda45"
+  },
+  {
+    "id": "garden",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      2,
+      283,
+      293,
+      561
+    ],
+    "file": "assets/tiles-v16/garden.webp",
+    "bytes": 21548,
+    "sha256": "2deeedcbbf921527296830ae46de4265715550371cad2d452b96c69ef783db43"
+  },
+  {
+    "id": "floor",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      297,
+      283,
+      550,
+      561
+    ],
+    "file": "assets/tiles-v16/floor.webp",
+    "bytes": 12642,
+    "sha256": "725b75253e7bc062589575c4cc6e8f38a1e9c193d5cffb8563eb7490f2e1c1a5"
+  },
+  {
+    "id": "wall",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      554,
+      283,
+      840,
+      561
+    ],
+    "file": "assets/tiles-v16/wall.webp",
+    "bytes": 11398,
+    "sha256": "18eeb42f3d3503938c85ad59bc915de16dc9c40caae80bbe7cf1182c56b42829"
+  },
+  {
+    "id": "roof",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      844,
+      283,
+      1120,
+      561
+    ],
+    "file": "assets/tiles-v16/roof.webp",
+    "bytes": 15002,
+    "sha256": "26a8fa3c264bf061a34423a7f744af9cae217aad2cf20b20591e23f528b139f8"
+  },
+  {
+    "id": "stairs",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      2,
+      565,
+      293,
+      840
+    ],
+    "file": "assets/tiles-v16/stairs.webp",
+    "bytes": 12314,
+    "sha256": "d553bdafa1baffe8612001cc226741683313d71e8f211ed193b31fec0e65700d"
+  },
+  {
+    "id": "balcony",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      297,
+      565,
+      550,
+      840
+    ],
+    "file": "assets/tiles-v16/balcony.webp",
+    "bytes": 15934,
+    "sha256": "c599145f80e92896ac8e38d8e7bc642fb41d1d829198918fdf84df0ab27c5450"
+  },
+  {
+    "id": "ceiling",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      554,
+      565,
+      840,
+      840
+    ],
+    "file": "assets/tiles-v16/ceiling.webp",
+    "bytes": 9222,
+    "sha256": "b026fbf169f900f74f4d8fd8fc7893026366752ff3508c013fefc1635627df7e"
+  },
+  {
+    "id": "carpet",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      844,
+      565,
+      1120,
+      840
+    ],
+    "file": "assets/tiles-v16/carpet.webp",
+    "bytes": 17238,
+    "sha256": "a479ef3565fb0c8b932f8c8632b3a93c97f1d9ddaf037cdd7f2ae396093106d7"
+  },
+  {
+    "id": "curtain",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      2,
+      844,
+      293,
+      1111
+    ],
+    "file": "assets/tiles-v16/curtain.webp",
+    "bytes": 19200,
+    "sha256": "740f8ac960fcd6c49a49b10c41881b1f6e2db3da60446cb7e2a52ccd7cbbed93"
+  },
+  {
+    "id": "drawer",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      297,
+      844,
+      550,
+      1111
+    ],
+    "file": "assets/tiles-v16/drawer.webp",
+    "bytes": 14556,
+    "sha256": "23b23244829c83cb6418e9f9f0bb162ec4349dc53c8f343bcb858ab442d0cd8a"
+  },
+  {
+    "id": "cupboard",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      554,
+      844,
+      840,
+      1111
+    ],
+    "file": "assets/tiles-v16/cupboard.webp",
+    "bytes": 10306,
+    "sha256": "9c21d51f0080d12bbbf8ea3db3d5169fb72152810dbb5066ea6073411a292904"
+  },
+  {
+    "id": "sink",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      844,
+      844,
+      1120,
+      1111
+    ],
+    "file": "assets/tiles-v16/sink.webp",
+    "bytes": 14772,
+    "sha256": "2c3c543b84aea88405d5526fdf66e71a67023200a13659dea751b83986a05845"
+  },
+  {
+    "id": "tap",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      2,
+      1115,
+      293,
+      1400
+    ],
+    "file": "assets/tiles-v16/tap.webp",
+    "bytes": 13716,
+    "sha256": "8435e499d38a78dc54971c2a1601f2c9414dab2ffd96e6df330fd711ea8b1c0a"
+  },
+  {
+    "id": "shower",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      297,
+      1115,
+      550,
+      1400
+    ],
+    "file": "assets/tiles-v16/shower.webp",
+    "bytes": 15312,
+    "sha256": "cbe8deb1310695a3df2a83a7f97dc7d0441909ef9e1f5df6ec97c3aca744ced3"
+  },
+  {
+    "id": "toilet",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      554,
+      1115,
+      840,
+      1400
+    ],
+    "file": "assets/tiles-v16/toilet.webp",
+    "bytes": 12548,
+    "sha256": "9275b85ef99a22ab4b89b697996302aceb45b73de1b5e2b24702fa133842847e"
+  },
+  {
+    "id": "washing machine",
+    "kind": "main",
+    "source": "assets/polly-expand-rooms-v15.png",
+    "box": [
+      844,
+      1115,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/washing_machine.webp",
+    "bytes": 15550,
+    "sha256": "37a9100565c42193cf2893f3e2dd339e8dcf590a154a243d9f57e48dc818b43a"
+  },
+  {
+    "id": "beef",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      2,
+      2,
+      284,
+      290
+    ],
+    "file": "assets/tiles-v16/beef.webp",
+    "bytes": 18446,
+    "sha256": "0001796b155dd7da92c66c94906d38caf9ec6855d3864adc4fc4631ad3ff686b"
+  },
+  {
+    "id": "pork",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      288,
+      2,
+      559,
+      290
+    ],
+    "file": "assets/tiles-v16/pork.webp",
+    "bytes": 15396,
+    "sha256": "39121c9486915f2d9568c010e099d95eb94989519c3821ce28da0a6f4d6aad45"
+  },
+  {
+    "id": "meat",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      563,
+      2,
+      834,
+      290
+    ],
+    "file": "assets/tiles-v16/meat.webp",
+    "bytes": 16206,
+    "sha256": "21274689ca41d71c991d6d1759152a376d64e66910a514612a92672e33ee7c97"
+  },
+  {
+    "id": "sausage",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      838,
+      2,
+      1120,
+      290
+    ],
+    "file": "assets/tiles-v16/sausage.webp",
+    "bytes": 14486,
+    "sha256": "f9fdf70714f9e08b79d0a75e032ed8f862e604a70cd3436b19506bc805187cdd"
+  },
+  {
+    "id": "ham",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      2,
+      294,
+      284,
+      562
+    ],
+    "file": "assets/tiles-v16/ham.webp",
+    "bytes": 16440,
+    "sha256": "979c3b1d415fbf0507ac73ddadac9199b297cef760445dd9138e187587ebade3"
+  },
+  {
+    "id": "turkey",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      288,
+      294,
+      559,
+      562
+    ],
+    "file": "assets/tiles-v16/turkey.webp",
+    "bytes": 18288,
+    "sha256": "8d49d28cded3d62eaba053164710b3b8bc7b8a6affd10573952de64adf549326"
+  },
+  {
+    "id": "shrimp",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      563,
+      294,
+      834,
+      562
+    ],
+    "file": "assets/tiles-v16/shrimp.webp",
+    "bytes": 17272,
+    "sha256": "eea7108789b5831fb1676cdd2a20624ac6ba57a88b43af494a07880312b9b74e"
+  },
+  {
+    "id": "salmon",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      838,
+      294,
+      1120,
+      562
+    ],
+    "file": "assets/tiles-v16/salmon.webp",
+    "bytes": 18308,
+    "sha256": "e7adffd7625b3d397c39993fe432b8ff5e7d26db80b7ec6d4b8149a82c4e1c75"
+  },
+  {
+    "id": "tuna",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      2,
+      566,
+      284,
+      838
+    ],
+    "file": "assets/tiles-v16/tuna.webp",
+    "bytes": 16780,
+    "sha256": "efe1f24e20d10222f84ff3a9e7b11d5e1417a22d416af4da4224204529b4a3cb"
+  },
+  {
+    "id": "flour",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      288,
+      566,
+      559,
+      838
+    ],
+    "file": "assets/tiles-v16/flour.webp",
+    "bytes": 18344,
+    "sha256": "4fc4be53048351fb8a5f3aa59fed4c7024b67ad7b0bdb61ecc41e58452cf3980"
+  },
+  {
+    "id": "sugar",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      563,
+      566,
+      834,
+      838
+    ],
+    "file": "assets/tiles-v16/sugar.webp",
+    "bytes": 14792,
+    "sha256": "15a44783194312f12877b21ff7276546fb5ec22a6ad9d607cb01b38b90020375"
+  },
+  {
+    "id": "salt",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      838,
+      566,
+      1120,
+      838
+    ],
+    "file": "assets/tiles-v16/salt.webp",
+    "bytes": 14398,
+    "sha256": "77e016d94c85e25fe7d9b2471c4a86f1f59387cdba4831003482843e047ac5da"
+  },
+  {
+    "id": "pepper",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      2,
+      842,
+      284,
+      1113
+    ],
+    "file": "assets/tiles-v16/pepper.webp",
+    "bytes": 15352,
+    "sha256": "eaf973668e5d2dd7797fc398e277d1924d52811873262bc19b4539ba6d60c684"
+  },
+  {
+    "id": "butter",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      288,
+      842,
+      559,
+      1113
+    ],
+    "file": "assets/tiles-v16/butter.webp",
+    "bytes": 14420,
+    "sha256": "0f3ca098ec7bdd2611656b9591afa0835cbf0f2af102cfa9a03d3429bc61824e"
+  },
+  {
+    "id": "jam",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      563,
+      842,
+      834,
+      1113
+    ],
+    "file": "assets/tiles-v16/jam.webp",
+    "bytes": 17986,
+    "sha256": "be4f30482f9f00cd65dea165fadc53caee68df17310de068aaa8359837d92798"
+  },
+  {
+    "id": "toast",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      838,
+      842,
+      1120,
+      1113
+    ],
+    "file": "assets/tiles-v16/toast.webp",
+    "bytes": 16148,
+    "sha256": "366e5229ad88e12f8be3806db8f61901c2e11b67ca80b43941ad137a755c6c96"
+  },
+  {
+    "id": "pancake",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      2,
+      1117,
+      284,
+      1400
+    ],
+    "file": "assets/tiles-v16/pancake.webp",
+    "bytes": 17906,
+    "sha256": "3a639f76b0f4dc657249a3330a39d5286d425ed50909c67b5568ecedc5db6815"
+  },
+  {
+    "id": "dumpling",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      288,
+      1117,
+      559,
+      1400
+    ],
+    "file": "assets/tiles-v16/dumpling.webp",
+    "bytes": 16426,
+    "sha256": "d2670ea66b3995dc4407df9623d420211c99791771b9688f0ca7130fd569a05a"
+  },
+  {
+    "id": "salad",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      563,
+      1117,
+      834,
+      1400
+    ],
+    "file": "assets/tiles-v16/salad.webp",
+    "bytes": 18594,
+    "sha256": "148ba2dfe9e28025b3d6fd195810445d3e2de036f019a2371edf3e72b9112d76"
+  },
+  {
+    "id": "cereal",
+    "kind": "main",
+    "source": "assets/polly-expand-meals-v15.png",
+    "box": [
+      838,
+      1117,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/cereal.webp",
+    "bytes": 17320,
+    "sha256": "eaa1dea8995da725a6bae7742b20fc0d3dafc8c599e22ef3bcffc27198b723d1"
+  },
+  {
+    "id": "ant",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      2,
+      2,
+      276,
+      278
+    ],
+    "file": "assets/tiles-v16/ant.webp",
+    "bytes": 12260,
+    "sha256": "ea85a839f2433086f19bad99b1c391f94b8692d78d62be650fdc8bb7a763b134"
+  },
+  {
+    "id": "spider",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      280,
+      2,
+      564,
+      278
+    ],
+    "file": "assets/tiles-v16/spider.webp",
+    "bytes": 13176,
+    "sha256": "89e24447c035bf70b525f6b980dc9da19fe6b61079b207534d76b9478b60d4cf"
+  },
+  {
+    "id": "ladybug",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      568,
+      2,
+      840,
+      278
+    ],
+    "file": "assets/tiles-v16/ladybug.webp",
+    "bytes": 13816,
+    "sha256": "35be7cb7e886ed82e51b00c4c6d16d7ce9f2e6e1fca6540e1ac4a86ae58ecc23"
+  },
+  {
+    "id": "dragonfly",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      844,
+      2,
+      1120,
+      278
+    ],
+    "file": "assets/tiles-v16/dragonfly.webp",
+    "bytes": 11464,
+    "sha256": "46ff00cc74694dbd605dfdd8e09772c23b77a7a720dcc08ebe0d09822aa590d6"
+  },
+  {
+    "id": "mosquito",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      2,
+      282,
+      276,
+      556
+    ],
+    "file": "assets/tiles-v16/mosquito.webp",
+    "bytes": 10906,
+    "sha256": "e00d654f5abbf8912f9a2080f489dcb6a96b1ff43662a137e28e9e43f11c7c48"
+  },
+  {
+    "id": "snail",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      280,
+      282,
+      564,
+      556
+    ],
+    "file": "assets/tiles-v16/snail.webp",
+    "bytes": 11888,
+    "sha256": "bee4f213fd7018a33229de6cfceeac386e3bf76c28d53226a71a546e93e17322"
+  },
+  {
+    "id": "worm",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      568,
+      282,
+      840,
+      556
+    ],
+    "file": "assets/tiles-v16/worm.webp",
+    "bytes": 13084,
+    "sha256": "58834a7497d976ad26f4740273ea9263c542a6597d7d7dea8d2f8456619da7f2"
+  },
+  {
+    "id": "beetle",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      844,
+      282,
+      1120,
+      556
+    ],
+    "file": "assets/tiles-v16/beetle.webp",
+    "bytes": 14480,
+    "sha256": "eab3afa112702c4ba772a9c8d9100dd049b875605d4c8de0fc3143f7c03ff8a9"
+  },
+  {
+    "id": "grasshopper",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      2,
+      560,
+      276,
+      826
+    ],
+    "file": "assets/tiles-v16/grasshopper.webp",
+    "bytes": 12240,
+    "sha256": "81eee346b99a3ba2e302a50a10f03ea55d4d51566e0b9cb2acc817f2c884b38c"
+  },
+  {
+    "id": "crocodile",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      280,
+      560,
+      564,
+      826
+    ],
+    "file": "assets/tiles-v16/crocodile.webp",
+    "bytes": 15104,
+    "sha256": "fb69928b4b57ff4b76276be8290fd7d2f2b1e0ce9f074c9aac85185510a99857"
+  },
+  {
+    "id": "hippo",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      568,
+      560,
+      840,
+      826
+    ],
+    "file": "assets/tiles-v16/hippo.webp",
+    "bytes": 12670,
+    "sha256": "2880b10c90856480e9ad7da368825d006b16b0c4fd8addd685236c7bf0e4b066"
+  },
+  {
+    "id": "rhino",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      844,
+      560,
+      1120,
+      826
+    ],
+    "file": "assets/tiles-v16/rhino.webp",
+    "bytes": 14002,
+    "sha256": "efb3116d6fe4f4ac294b182fff53d74a0112d13eeb89a36675eec6013517f66a"
+  },
+  {
+    "id": "camel",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      2,
+      830,
+      276,
+      1102
+    ],
+    "file": "assets/tiles-v16/camel.webp",
+    "bytes": 14498,
+    "sha256": "5844465a9a9a2ee20d458ab4257f412dd2b7605a5c9a78f2e020e3b8f6fab059"
+  },
+  {
+    "id": "ostrich",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      280,
+      830,
+      564,
+      1102
+    ],
+    "file": "assets/tiles-v16/ostrich.webp",
+    "bytes": 11278,
+    "sha256": "775d0feab8ffac9e944880942b5eb217e59fc7d4df05b2bae9b18f2aebba6005"
+  },
+  {
+    "id": "peacock",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      568,
+      830,
+      840,
+      1102
+    ],
+    "file": "assets/tiles-v16/peacock.webp",
+    "bytes": 18784,
+    "sha256": "683428d52657e8ae5c589068d283d16c968bb970f56cd9ebc97cfc762d4342f6"
+  },
+  {
+    "id": "flamingo",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      844,
+      830,
+      1120,
+      1102
+    ],
+    "file": "assets/tiles-v16/flamingo.webp",
+    "bytes": 12336,
+    "sha256": "99dd5afbd416d89ec1889a949194cbf8f4a2b6a54fd47b72efaf3e28b43e53e7"
+  },
+  {
+    "id": "bat",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      2,
+      1106,
+      276,
+      1400
+    ],
+    "file": "assets/tiles-v16/bat.webp",
+    "bytes": 16972,
+    "sha256": "1e0b55fe795f40c42546248c14aa8959370e9a7af905eb215be0a0013653031a"
+  },
+  {
+    "id": "hamster",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      280,
+      1106,
+      564,
+      1400
+    ],
+    "file": "assets/tiles-v16/hamster.webp",
+    "bytes": 16718,
+    "sha256": "2d60fdefdef83cbc8f9f1122483795adb794a302557461d026e9f5b3fcec028b"
+  },
+  {
+    "id": "puppy",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      568,
+      1106,
+      840,
+      1400
+    ],
+    "file": "assets/tiles-v16/puppy.webp",
+    "bytes": 13546,
+    "sha256": "a27b709347291de57d4aaee7093f95696a289e80856d9c15c4b577d313e5c677"
+  },
+  {
+    "id": "kitten",
+    "kind": "main",
+    "source": "assets/polly-expand-tinyfriends-v15.png",
+    "box": [
+      844,
+      1106,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/kitten.webp",
+    "bytes": 12462,
+    "sha256": "205b3f1e14ddf4be59a4dfc74bee5d41ea801188b3413678ce0631caa05db5cc"
+  },
+  {
+    "id": "sky",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      2,
+      2,
+      292,
+      283
+    ],
+    "file": "assets/tiles-v16/sky.webp",
+    "bytes": 11510,
+    "sha256": "a1869553c98feb8e7631e797b89bd2143c265118a2b0470b7ccda3175020b7b5"
+  },
+  {
+    "id": "sea",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      296,
+      2,
+      556,
+      283
+    ],
+    "file": "assets/tiles-v16/sea.webp",
+    "bytes": 15900,
+    "sha256": "bc9f1117d9d548f5fdf362fd3e33b38cbe569c4291328cb19667b5b5cf9fcc9e"
+  },
+  {
+    "id": "ocean",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      560,
+      2,
+      833,
+      283
+    ],
+    "file": "assets/tiles-v16/ocean.webp",
+    "bytes": 18910,
+    "sha256": "8a866890230fb15b65e696d3a6b46dbd3f233f15f40dcb3c56797ba84089504c"
+  },
+  {
+    "id": "lake",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      837,
+      2,
+      1120,
+      283
+    ],
+    "file": "assets/tiles-v16/lake.webp",
+    "bytes": 20076,
+    "sha256": "90666ff7123999f4836de52fc43138dac34569b3f11d24d1df7ceccad0257574"
+  },
+  {
+    "id": "pond",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      2,
+      287,
+      292,
+      559
+    ],
+    "file": "assets/tiles-v16/pond.webp",
+    "bytes": 20338,
+    "sha256": "1602849b020b13f5c3e17b2fab3e3d3599ab38042beb0760ed3485663ecb2b63"
+  },
+  {
+    "id": "forest",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      296,
+      287,
+      556,
+      559
+    ],
+    "file": "assets/tiles-v16/forest.webp",
+    "bytes": 24310,
+    "sha256": "eadb961650f958df2724a6b2631df2e263368b6d66aec835a7187ea80e2c4239"
+  },
+  {
+    "id": "wood",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      560,
+      287,
+      833,
+      559
+    ],
+    "file": "assets/tiles-v16/wood.webp",
+    "bytes": 13148,
+    "sha256": "d3aa93ec5123105c87d7076969ed4924382569aa132c9ec6b8b2e2c643158053"
+  },
+  {
+    "id": "desert",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      837,
+      287,
+      1120,
+      559
+    ],
+    "file": "assets/tiles-v16/desert.webp",
+    "bytes": 15352,
+    "sha256": "f4b20e954653aa999f436a939ac4981665437ec0338b2374a416ee984bcc6bb2"
+  },
+  {
+    "id": "valley",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      2,
+      563,
+      292,
+      834
+    ],
+    "file": "assets/tiles-v16/valley.webp",
+    "bytes": 24296,
+    "sha256": "90e21e5e3c5d1b34766483c3881021d08a7f327563ad944aff3f4a59ec94ac99"
+  },
+  {
+    "id": "waterfall",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      296,
+      563,
+      556,
+      834
+    ],
+    "file": "assets/tiles-v16/waterfall.webp",
+    "bytes": 23746,
+    "sha256": "b2ba2195cd7e2388e5bc1c0db8de89bba58df6a31a648aed2966b074d5295b0a"
+  },
+  {
+    "id": "stream",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      560,
+      563,
+      833,
+      834
+    ],
+    "file": "assets/tiles-v16/stream.webp",
+    "bytes": 22978,
+    "sha256": "5f40427bf20ed586edfa7b6fc19f76939371a254d13ff27965a8da53fbfc72b1"
+  },
+  {
+    "id": "sand",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      837,
+      563,
+      1120,
+      834
+    ],
+    "file": "assets/tiles-v16/sand.webp",
+    "bytes": 17870,
+    "sha256": "e597f282bb771705bfca2ea2ab060a11e1e8ac1d4be1de4ef28112ec5a7a7893"
+  },
+  {
+    "id": "soil",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      2,
+      838,
+      292,
+      1102
+    ],
+    "file": "assets/tiles-v16/soil.webp",
+    "bytes": 22134,
+    "sha256": "e2ce18be29de15c53c6ddbb6513a2e94ebaf3f96d263d950d9ea362068c5a0cc"
+  },
+  {
+    "id": "stone",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      296,
+      838,
+      556,
+      1102
+    ],
+    "file": "assets/tiles-v16/stone.webp",
+    "bytes": 17498,
+    "sha256": "57d95974949520bea6d3878e1fe38821d4036d4b5281b4e5a346ac3b4e259901"
+  },
+  {
+    "id": "seed",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      560,
+      838,
+      833,
+      1102
+    ],
+    "file": "assets/tiles-v16/seed.webp",
+    "bytes": 17490,
+    "sha256": "9929577e17bf17fac857a08b042f2adbf14cbd700467cca8b8b200789751aedd"
+  },
+  {
+    "id": "root",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      837,
+      838,
+      1120,
+      1102
+    ],
+    "file": "assets/tiles-v16/root.webp",
+    "bytes": 24742,
+    "sha256": "0ad72c0f035ae21c6e27fb4b7f7ccd6c776f73e8f4501a879a0128f202318d74"
+  },
+  {
+    "id": "branch",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      2,
+      1106,
+      292,
+      1400
+    ],
+    "file": "assets/tiles-v16/branch.webp",
+    "bytes": 18654,
+    "sha256": "75aae058ca647f60e648ce7fdc39e134737090ceda3d3be1bdfc58dc81959cbe"
+  },
+  {
+    "id": "bamboo",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      296,
+      1106,
+      556,
+      1400
+    ],
+    "file": "assets/tiles-v16/bamboo.webp",
+    "bytes": 19696,
+    "sha256": "714383e2fbbaa6be396d00576025dddd711f042167b6611fa78a340e9a15a166"
+  },
+  {
+    "id": "rainbow",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      560,
+      1106,
+      833,
+      1400
+    ],
+    "file": "assets/tiles-v16/rainbow.webp",
+    "bytes": 15810,
+    "sha256": "62269511887dbb10954c8bbfae04f087c7bcb1760ac20a2bea3ee59e0ff0faad"
+  },
+  {
+    "id": "lightning",
+    "kind": "main",
+    "source": "assets/polly-expand-landscape-v15.png",
+    "box": [
+      837,
+      1106,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/lightning.webp",
+    "bytes": 16680,
+    "sha256": "801bb678e4c7783b52404eff3d12d623ca7ef08e8015136e836930417d885b2f"
+  },
+  {
+    "id": "ship",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      2,
+      2,
+      293,
+      291
+    ],
+    "file": "assets/tiles-v16/ship.webp",
+    "bytes": 14858,
+    "sha256": "fd762be94b0006dd36dd96cc79de579d4a06818cf495dff003975447f6d8ba15"
+  },
+  {
+    "id": "ferry",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      297,
+      2,
+      560,
+      291
+    ],
+    "file": "assets/tiles-v16/ferry.webp",
+    "bytes": 15292,
+    "sha256": "7a274c8da56258955ab07a41a1bda894ec69af7048ec929e61d9996016e83ea5"
+  },
+  {
+    "id": "canoe",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      564,
+      2,
+      832,
+      291
+    ],
+    "file": "assets/tiles-v16/canoe.webp",
+    "bytes": 15972,
+    "sha256": "3afd733f94e7e76a34524d646b2f812f9cf35d0a7fed7f3abf93faad2a0e427e"
+  },
+  {
+    "id": "submarine",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      836,
+      2,
+      1120,
+      291
+    ],
+    "file": "assets/tiles-v16/submarine.webp",
+    "bytes": 18024,
+    "sha256": "7ddb750a61c0d0462257a9d00f37aaf3fcc31e6fd9ab255f9d4bad7d6c4765e3"
+  },
+  {
+    "id": "van",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      2,
+      295,
+      293,
+      570
+    ],
+    "file": "assets/tiles-v16/van.webp",
+    "bytes": 13784,
+    "sha256": "3ddb0f29e85b1914ce798e33e734322c4be1beba3ce335161c4922a33bba7aa2"
+  },
+  {
+    "id": "ambulance",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      297,
+      295,
+      560,
+      570
+    ],
+    "file": "assets/tiles-v16/ambulance.webp",
+    "bytes": 14162,
+    "sha256": "3567e76e2dc7144fe7321803b45e086f857da4f7625d7928e1ed4e1fc5b88e3c"
+  },
+  {
+    "id": "fire engine",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      564,
+      295,
+      832,
+      570
+    ],
+    "file": "assets/tiles-v16/fire_engine.webp",
+    "bytes": 17698,
+    "sha256": "6a35575fe8db808ccff66ac8ac692e51638c4c36124b4733ff3640d83bc4c414"
+  },
+  {
+    "id": "police car",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      836,
+      295,
+      1120,
+      570
+    ],
+    "file": "assets/tiles-v16/police_car.webp",
+    "bytes": 15292,
+    "sha256": "a6a93f6ee8876687839504c7bd0c1ee09692c50483c5c7d8b576cc9be566438a"
+  },
+  {
+    "id": "tractor",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      2,
+      574,
+      293,
+      842
+    ],
+    "file": "assets/tiles-v16/tractor.webp",
+    "bytes": 20232,
+    "sha256": "dc10a82bda59899af60a995e35510aaf463d5290f25b18ef1378ef2df10fae72"
+  },
+  {
+    "id": "lorry",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      297,
+      574,
+      560,
+      842
+    ],
+    "file": "assets/tiles-v16/lorry.webp",
+    "bytes": 14652,
+    "sha256": "666295889ce8b9c110756e8fa75c89f17b0f2b5b32bde46e531464fdb9e5c484"
+  },
+  {
+    "id": "tram",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      564,
+      574,
+      832,
+      842
+    ],
+    "file": "assets/tiles-v16/tram.webp",
+    "bytes": 17886,
+    "sha256": "e0830cf5cadb9b621e4a3658a771f46dc804b554759d079eb66a3fff17bb615c"
+  },
+  {
+    "id": "subway",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      836,
+      574,
+      1120,
+      842
+    ],
+    "file": "assets/tiles-v16/subway.webp",
+    "bytes": 14186,
+    "sha256": "6e8610ac2ed1c0378c0753a5d5c4f43cb5b98510a7eef9b8401ee36dbafca8fa"
+  },
+  {
+    "id": "railway station",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      2,
+      846,
+      293,
+      1110
+    ],
+    "file": "assets/tiles-v16/railway_station.webp",
+    "bytes": 18796,
+    "sha256": "bb45391b48a3d405cc1dd6c0a82030cd2f00e8a2b3c4c140648568eb47cb6420"
+  },
+  {
+    "id": "airport",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      297,
+      846,
+      560,
+      1110
+    ],
+    "file": "assets/tiles-v16/airport.webp",
+    "bytes": 15346,
+    "sha256": "d48577e03f3d0339b84af7db0fa7a174e91cbd367f58338f4e4733ca5a40c3c8"
+  },
+  {
+    "id": "traffic light",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      564,
+      846,
+      832,
+      1110
+    ],
+    "file": "assets/tiles-v16/traffic_light.webp",
+    "bytes": 14476,
+    "sha256": "b9db3c778444e323ff155af133affb947d7cff33f0ae21a8249039c06710f0fd"
+  },
+  {
+    "id": "helmet",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      836,
+      846,
+      1120,
+      1110
+    ],
+    "file": "assets/tiles-v16/helmet.webp",
+    "bytes": 11404,
+    "sha256": "b927d8a8e3de463879e27978b751e91890ab87ef1be46478d407fe36cadd9f7c"
+  },
+  {
+    "id": "seat",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      2,
+      1114,
+      293,
+      1400
+    ],
+    "file": "assets/tiles-v16/seat.webp",
+    "bytes": 13896,
+    "sha256": "8da67e47138709b3da4dfd29f6b4065bb0d4d4b1bbd18466d7a7f632ec82b1ec"
+  },
+  {
+    "id": "ticket",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      297,
+      1114,
+      560,
+      1400
+    ],
+    "file": "assets/tiles-v16/ticket.webp",
+    "bytes": 11236,
+    "sha256": "69a01457fb11d4572ad33eb65792857dded798165fa8274751e1036669c78ea5"
+  },
+  {
+    "id": "suitcase",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      564,
+      1114,
+      832,
+      1400
+    ],
+    "file": "assets/tiles-v16/suitcase.webp",
+    "bytes": 10400,
+    "sha256": "32e839be6ae80fadf4737eb482193567c9a359358fbe4cab90c48e980ce26c8a"
+  },
+  {
+    "id": "passport",
+    "kind": "main",
+    "source": "assets/polly-expand-transport-v15.png",
+    "box": [
+      836,
+      1114,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/passport.webp",
+    "bytes": 11738,
+    "sha256": "3b5b43449aaa643b9b5fbb466681eb643cdb8fdf5e8cc40bae2ae2d5b5f96fa7"
+  },
+  {
+    "id": "doctor",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      2,
+      2,
+      276,
+      282
+    ],
+    "file": "assets/tiles-v16/doctor.webp",
+    "bytes": 12724,
+    "sha256": "dd9e19f8909db7f34b5890e94002c02768fb0e5a67ad46a2d050303863dfb2d7"
+  },
+  {
+    "id": "nurse",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      280,
+      2,
+      554,
+      282
+    ],
+    "file": "assets/tiles-v16/nurse.webp",
+    "bytes": 12330,
+    "sha256": "b888123b581404dac82f59c17beac0f8a3ba0e2719baee581ad538696d966c7a"
+  },
+  {
+    "id": "dentist",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      558,
+      2,
+      829,
+      282
+    ],
+    "file": "assets/tiles-v16/dentist.webp",
+    "bytes": 14142,
+    "sha256": "f1f7a5e70cd452cd8162c62a716264f6b025aaa7ded5c174224423237fdd6530"
+  },
+  {
+    "id": "farmer",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      833,
+      2,
+      1120,
+      282
+    ],
+    "file": "assets/tiles-v16/farmer.webp",
+    "bytes": 16800,
+    "sha256": "adeaf4016a5f46c78d0f32a8f7b918289a2a8d0cc8468ff88c7fa099dca5fba0"
+  },
+  {
+    "id": "cook",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      2,
+      286,
+      276,
+      557
+    ],
+    "file": "assets/tiles-v16/cook.webp",
+    "bytes": 13952,
+    "sha256": "361ad41400f2b8a5a3aa87d3077002171492ba759ae94d6949199aba41dfde71"
+  },
+  {
+    "id": "baker",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      280,
+      286,
+      554,
+      557
+    ],
+    "file": "assets/tiles-v16/baker.webp",
+    "bytes": 14268,
+    "sha256": "750351203d1c66bd23a3e249633f17e90bbca4352f38797b135112951e9d7596"
+  },
+  {
+    "id": "driver",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      558,
+      286,
+      829,
+      557
+    ],
+    "file": "assets/tiles-v16/driver.webp",
+    "bytes": 15848,
+    "sha256": "d9b147671df6547b8a8399875a400db711e133774a3a77fb0a81354b33e5d9d1"
+  },
+  {
+    "id": "pilot",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      833,
+      286,
+      1120,
+      557
+    ],
+    "file": "assets/tiles-v16/pilot.webp",
+    "bytes": 14974,
+    "sha256": "8dfa116c4c6febfcd2ded8b6fac965008276ff68342fe028401041e964cf95e0"
+  },
+  {
+    "id": "firefighter",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      2,
+      561,
+      276,
+      840
+    ],
+    "file": "assets/tiles-v16/firefighter.webp",
+    "bytes": 18004,
+    "sha256": "a548806e7247d91f6b967a787f702d6568a4e2e23f6c4f2677c88c2c48cd1795"
+  },
+  {
+    "id": "police officer",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      280,
+      561,
+      554,
+      840
+    ],
+    "file": "assets/tiles-v16/police_officer.webp",
+    "bytes": 14164,
+    "sha256": "501f3437bb9b2f9034503c4adaf048bcf2d5910912b8a92c1eed23a0f7a0fbfa"
+  },
+  {
+    "id": "artist",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      558,
+      561,
+      829,
+      840
+    ],
+    "file": "assets/tiles-v16/artist.webp",
+    "bytes": 16262,
+    "sha256": "38c31de2dc50fb307c3417157d3e00418d5990bf39bd4c0ceee439cb98a48f90"
+  },
+  {
+    "id": "singer",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      833,
+      561,
+      1120,
+      840
+    ],
+    "file": "assets/tiles-v16/singer.webp",
+    "bytes": 15356,
+    "sha256": "b05ae05ac3dd1df50e8c4c6794171039f08cf3403f4953654a07df50e5902bb0"
+  },
+  {
+    "id": "dancer",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      2,
+      844,
+      276,
+      1119
+    ],
+    "file": "assets/tiles-v16/dancer.webp",
+    "bytes": 10994,
+    "sha256": "2dd814c234319656a5b52d8c24beb06d13c0f6ed1074fef01904a63278963bad"
+  },
+  {
+    "id": "actor",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      280,
+      844,
+      554,
+      1119
+    ],
+    "file": "assets/tiles-v16/actor.webp",
+    "bytes": 16612,
+    "sha256": "3a3890857141a2fc8cf2ab7b8ecfb4a58dedef164fca3ccba111ea0c764caf0b"
+  },
+  {
+    "id": "scientist",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      558,
+      844,
+      829,
+      1119
+    ],
+    "file": "assets/tiles-v16/scientist.webp",
+    "bytes": 13528,
+    "sha256": "a57e42b1a2f00aab2aefed4c5fdd1f0687525e934714b89694757c1432b32840"
+  },
+  {
+    "id": "engineer",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      833,
+      844,
+      1120,
+      1119
+    ],
+    "file": "assets/tiles-v16/engineer.webp",
+    "bytes": 15596,
+    "sha256": "985c6ac9a41f577ff0c6c875c824a1ab8c45f21dc20aaf81d4a23a699f6d546a"
+  },
+  {
+    "id": "worker",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      2,
+      1123,
+      276,
+      1400
+    ],
+    "file": "assets/tiles-v16/worker.webp",
+    "bytes": 16466,
+    "sha256": "0135b96614acf5cca79bcc82b225e0e87b5e747101ae062707c6e6cb636c85ac"
+  },
+  {
+    "id": "waiter",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      280,
+      1123,
+      554,
+      1400
+    ],
+    "file": "assets/tiles-v16/waiter.webp",
+    "bytes": 13194,
+    "sha256": "8709956b8d08722e60211e903a4ad4dce5928cec2b39fe531721d2bf5ef71c19"
+  },
+  {
+    "id": "librarian",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      558,
+      1123,
+      829,
+      1400
+    ],
+    "file": "assets/tiles-v16/librarian.webp",
+    "bytes": 17124,
+    "sha256": "2597a7ab728ce6e3afde863010e286d408fec60295f17b5a180d5d3b498d3fdc"
+  },
+  {
+    "id": "vet",
+    "kind": "main",
+    "source": "assets/polly-expand-jobs-v15.png",
+    "box": [
+      833,
+      1123,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/vet.webp",
+    "bytes": 14562,
+    "sha256": "bc7704afbc4fe92472510ed4a294cd07cd5df6298e1a2aac3d69d38d54473a71"
+  },
+  {
+    "id": "red",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      2,
+      2,
+      277,
+      302
+    ],
+    "file": "assets/tiles-v16/red.webp",
+    "bytes": 9314,
+    "sha256": "f4a72da6b6d7357ca6b2643e806471cf249ed6217cc03da23a131e3f3b85a84d"
+  },
+  {
+    "id": "blue",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      281,
+      2,
+      549,
+      302
+    ],
+    "file": "assets/tiles-v16/blue.webp",
+    "bytes": 12936,
+    "sha256": "0ccc13a00506070b14e43dcca35bae1a3efb0bc21fc389d72c6e6e3f7dfc8c1a"
+  },
+  {
+    "id": "yellow",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      553,
+      2,
+      822,
+      302
+    ],
+    "file": "assets/tiles-v16/yellow.webp",
+    "bytes": 9242,
+    "sha256": "d0463ab8a84204c5c18b31b77ea9b4696e0af13e98d21b0e6492eae2a6d5f66a"
+  },
+  {
+    "id": "green",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      826,
+      2,
+      1120,
+      302
+    ],
+    "file": "assets/tiles-v16/green.webp",
+    "bytes": 12332,
+    "sha256": "9cfb356742096a66438d1a1344e5cd25e0d017e5b267150c33e390eedb3ee77a"
+  },
+  {
+    "id": "purple",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      2,
+      306,
+      277,
+      548
+    ],
+    "file": "assets/tiles-v16/purple.webp",
+    "bytes": 10332,
+    "sha256": "8e07a8bf2208b87ec6fb23be50a478c95ddef050ee0d43461fabf7e6b7b2f4b6"
+  },
+  {
+    "id": "pink",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      281,
+      306,
+      549,
+      548
+    ],
+    "file": "assets/tiles-v16/pink.webp",
+    "bytes": 9616,
+    "sha256": "e7b2af081d45b56f150de61fde813ad00fdb613e83abcf02b7e5c8953159a1d1"
+  },
+  {
+    "id": "black",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      553,
+      306,
+      822,
+      548
+    ],
+    "file": "assets/tiles-v16/black.webp",
+    "bytes": 9636,
+    "sha256": "4cf91cbea917c77f788677dcdb30a01d0927feb65fcf24220411706c3f497d49"
+  },
+  {
+    "id": "white",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      826,
+      306,
+      1120,
+      548
+    ],
+    "file": "assets/tiles-v16/white.webp",
+    "bytes": 9106,
+    "sha256": "b98829587b16efc89db2862a1397745e798a089d88393e7155429dd8dc03ba0e"
+  },
+  {
+    "id": "brown",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      2,
+      552,
+      277,
+      836
+    ],
+    "file": "assets/tiles-v16/brown.webp",
+    "bytes": 13284,
+    "sha256": "fd5c33f9a367b5b0d5557230c3f6ff315892929c08f101321f42d880f213c503"
+  },
+  {
+    "id": "grey",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      281,
+      552,
+      549,
+      836
+    ],
+    "file": "assets/tiles-v16/grey.webp",
+    "bytes": 11436,
+    "sha256": "869d66bf587de0f22ddc859a7447f0823c10b25ade4317a44d8d997536475a7c"
+  },
+  {
+    "id": "gold",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      553,
+      552,
+      822,
+      836
+    ],
+    "file": "assets/tiles-v16/gold.webp",
+    "bytes": 9330,
+    "sha256": "a55c61cdb9d430abf95648a1d648f1c494f4add42585a2ca7d27ac2553b2c871"
+  },
+  {
+    "id": "silver",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      826,
+      552,
+      1120,
+      836
+    ],
+    "file": "assets/tiles-v16/silver.webp",
+    "bytes": 8830,
+    "sha256": "6257bfd2ac3a68b60e45a6257fac1a926f2f108883cf1fa1c1abd09860ad1f7d"
+  },
+  {
+    "id": "circle",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      2,
+      840,
+      277,
+      1119
+    ],
+    "file": "assets/tiles-v16/circle.webp",
+    "bytes": 10626,
+    "sha256": "e392360db83056c786ea8a3a183f1fa261ba7aef64356666dddd7dff12277f31"
+  },
+  {
+    "id": "square",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      281,
+      840,
+      549,
+      1119
+    ],
+    "file": "assets/tiles-v16/square.webp",
+    "bytes": 9780,
+    "sha256": "d741707e8727f2225255ee2c3ed168ade2c4e29007c0c3339d919dca74909348"
+  },
+  {
+    "id": "triangle",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      553,
+      840,
+      822,
+      1119
+    ],
+    "file": "assets/tiles-v16/triangle.webp",
+    "bytes": 7306,
+    "sha256": "46174061273bd5c21637855449b495345e0d6c1d713615bd4d07e03c09e6b07a"
+  },
+  {
+    "id": "rectangle",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      826,
+      840,
+      1120,
+      1119
+    ],
+    "file": "assets/tiles-v16/rectangle.webp",
+    "bytes": 11520,
+    "sha256": "a55641ff7bee82f9a3641c4fc11aeac1e5d1a2f3c6aefea303331079d1714cfe"
+  },
+  {
+    "id": "oval",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      2,
+      1123,
+      277,
+      1400
+    ],
+    "file": "assets/tiles-v16/oval.webp",
+    "bytes": 8690,
+    "sha256": "48b07b504a81028bf6059f406d45c4eb69054517ace2aafc26e79c778253db18"
+  },
+  {
+    "id": "heart",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      281,
+      1123,
+      549,
+      1400
+    ],
+    "file": "assets/tiles-v16/heart.webp",
+    "bytes": 9558,
+    "sha256": "1f041f7413f2c792a7a46c1884ee7d5e22da304e130f8f6fdcee4c2c6cc1f675"
+  },
+  {
+    "id": "diamond",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      553,
+      1123,
+      822,
+      1400
+    ],
+    "file": "assets/tiles-v16/diamond.webp",
+    "bytes": 9846,
+    "sha256": "8be6fa3b0e0ee1c56289b1a5dc0f13f1275741742ec552825b7da567c0c0a563"
+  },
+  {
+    "id": "cube",
+    "kind": "main",
+    "source": "assets/polly-expand-colours-v15.png",
+    "box": [
+      826,
+      1123,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/cube.webp",
+    "bytes": 9628,
+    "sha256": "242d31e06cf1910bb6ae1f75a9c8f6e0cd9594c77801113e48f3481fb1eb6917"
+  },
+  {
+    "id": "one",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      2,
+      2,
+      273,
+      268
+    ],
+    "file": "assets/tiles-v16/one.webp",
+    "bytes": 9098,
+    "sha256": "1765c9e890a7348b7054b0684226871cb169742027cbc62e28f50373f2b1e89c"
+  },
+  {
+    "id": "two",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      277,
+      2,
+      562,
+      268
+    ],
+    "file": "assets/tiles-v16/two.webp",
+    "bytes": 9658,
+    "sha256": "a6f4b5669fa2dea2c55997bfc85902e84c607585fd26d382df2696f11082d1dd"
+  },
+  {
+    "id": "three",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      566,
+      2,
+      836,
+      268
+    ],
+    "file": "assets/tiles-v16/three.webp",
+    "bytes": 10632,
+    "sha256": "066d22ab94a61eb400763c26b98caf163aba9ecac9dc37c28f285ad783978d5a"
+  },
+  {
+    "id": "four",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      840,
+      2,
+      1120,
+      268
+    ],
+    "file": "assets/tiles-v16/four.webp",
+    "bytes": 10426,
+    "sha256": "9c3da4dc5bb659633edcf3697b39a6941282eaf4fff2468e11742afed68a0c64"
+  },
+  {
+    "id": "five",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      2,
+      272,
+      273,
+      572
+    ],
+    "file": "assets/tiles-v16/five.webp",
+    "bytes": 9214,
+    "sha256": "f02b4531005a901b3600e7563d484d3f4d8cdf90e94e25a398cb36070520d9c8"
+  },
+  {
+    "id": "six",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      277,
+      272,
+      562,
+      572
+    ],
+    "file": "assets/tiles-v16/six.webp",
+    "bytes": 8726,
+    "sha256": "9c6d0247fb44baf70d29c1b1290f5f7ffd58169ba9773037b9c6711ba41da59d"
+  },
+  {
+    "id": "seven",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      566,
+      272,
+      836,
+      572
+    ],
+    "file": "assets/tiles-v16/seven.webp",
+    "bytes": 13442,
+    "sha256": "7fa6104ff0bfea99df7d30763b888e88282622e6f06b3546b26d4f0e2cf9b824"
+  },
+  {
+    "id": "eight",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      840,
+      272,
+      1120,
+      572
+    ],
+    "file": "assets/tiles-v16/eight.webp",
+    "bytes": 11288,
+    "sha256": "2abb6877ea27318d92c96dace09eae658049f5020ea9a1c9ef9465039cb8f939"
+  },
+  {
+    "id": "nine",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      2,
+      576,
+      273,
+      847
+    ],
+    "file": "assets/tiles-v16/nine.webp",
+    "bytes": 12358,
+    "sha256": "19c2620d933b0dd80bb46dbb1f1682330ed78d0f78c0ed78c8db4f814896e477"
+  },
+  {
+    "id": "ten",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      277,
+      576,
+      562,
+      847
+    ],
+    "file": "assets/tiles-v16/ten.webp",
+    "bytes": 8824,
+    "sha256": "f5cc52160a3a320d0c06b113d240c78ff5b8ceb925f57e5c1e0c866e24f71a44"
+  },
+  {
+    "id": "twelve",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      840,
+      576,
+      1120,
+      847
+    ],
+    "file": "assets/tiles-v16/twelve.webp",
+    "bytes": 14390,
+    "sha256": "5f34f41199d72f5fb98fcce4d4e841058af133f9befe309e955ac18de07d5464"
+  },
+  {
+    "id": "thirty",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      277,
+      851,
+      562,
+      1112
+    ],
+    "file": "assets/tiles-v16/thirty.webp",
+    "bytes": 15214,
+    "sha256": "06731e518917b6947cdf13f657eb0663427f834b522c06758c6ed3c8d66faf67"
+  },
+  {
+    "id": "morning",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      840,
+      851,
+      1120,
+      1112
+    ],
+    "file": "assets/tiles-v16/morning.webp",
+    "bytes": 13680,
+    "sha256": "b057eccca218c9fb4f36a712dcb11a59589584b43ef4503c3e967ac055a9373c"
+  },
+  {
+    "id": "afternoon",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      2,
+      1116,
+      273,
+      1400
+    ],
+    "file": "assets/tiles-v16/afternoon.webp",
+    "bytes": 15048,
+    "sha256": "c2f66e6caa8c528fdcece2c04038315955457bf5ae6e9572c07c346857cc21c2"
+  },
+  {
+    "id": "evening",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      277,
+      1116,
+      562,
+      1400
+    ],
+    "file": "assets/tiles-v16/evening.webp",
+    "bytes": 15044,
+    "sha256": "56096236af0773d3486d061869b7e8bcfb492d734609eb9b931c597f5298ce90"
+  },
+  {
+    "id": "night",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      566,
+      1116,
+      836,
+      1400
+    ],
+    "file": "assets/tiles-v16/night.webp",
+    "bytes": 14868,
+    "sha256": "0658a547b37f874493288baf5c3fcd80494f1ff8adaf97641624c391cbe0a081"
+  },
+  {
+    "id": "today",
+    "kind": "main",
+    "source": "assets/polly-expand-time-v15.png",
+    "box": [
+      840,
+      1116,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/today.webp",
+    "bytes": 11360,
+    "sha256": "18a5e86d3134c7c42bb721129321f2e0d8730361508d55eb87734e04ebe7a2ab"
+  },
+  {
+    "id": "big",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      2,
+      2,
+      278,
+      279
+    ],
+    "file": "assets/tiles-v16/big.webp",
+    "bytes": 10666,
+    "sha256": "fb919f6b2c400235fb3d039b4c67ca4f0e2b07a31ed6335f5f87fc371295253f"
+  },
+  {
+    "id": "small",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      282,
+      2,
+      558,
+      279
+    ],
+    "file": "assets/tiles-v16/small.webp",
+    "bytes": 7764,
+    "sha256": "206426bac19ffc66750909e2bf6a3a4f1511de9795ef59f3e82111118d8719db"
+  },
+  {
+    "id": "tall",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      562,
+      2,
+      838,
+      279
+    ],
+    "file": "assets/tiles-v16/tall.webp",
+    "bytes": 8548,
+    "sha256": "e96f6db063aa8582d7cde8a9c02c2b06ba2bf7faaa01b45843147e769838e8b8"
+  },
+  {
+    "id": "short",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      842,
+      2,
+      1120,
+      279
+    ],
+    "file": "assets/tiles-v16/short.webp",
+    "bytes": 6518,
+    "sha256": "d9a57e38a9aff99ca0d37528f7f62792714bada9929f434226a9641a1d388258"
+  },
+  {
+    "id": "long",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      2,
+      283,
+      278,
+      558
+    ],
+    "file": "assets/tiles-v16/long.webp",
+    "bytes": 9646,
+    "sha256": "21cc398a73a00ed75b903a8a1201eb95d6a7b7951e646ac3d1fe19c82bf76402"
+  },
+  {
+    "id": "round",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      282,
+      283,
+      558,
+      558
+    ],
+    "file": "assets/tiles-v16/round.webp",
+    "bytes": 7776,
+    "sha256": "33539690386640b4d259f6bf125941c7ef5871472d4a73b93308bef5de819b64"
+  },
+  {
+    "id": "new",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      562,
+      283,
+      838,
+      558
+    ],
+    "file": "assets/tiles-v16/new.webp",
+    "bytes": 10522,
+    "sha256": "074fc2f7df2ba698eba3ddcabdcd73e61b09e2fff22bac22109ebd4296bcd135"
+  },
+  {
+    "id": "old",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      842,
+      283,
+      1120,
+      558
+    ],
+    "file": "assets/tiles-v16/old.webp",
+    "bytes": 10618,
+    "sha256": "46d47093ce14b5630147666d7781fa5be2a9c3409ee5b4e9143ffbc426ac0fb3"
+  },
+  {
+    "id": "young",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      2,
+      562,
+      278,
+      837
+    ],
+    "file": "assets/tiles-v16/young.webp",
+    "bytes": 10508,
+    "sha256": "521b84fa40f08e2d60f9f28521f2a850a53a224c52650075e1501b926ca45619"
+  },
+  {
+    "id": "clean",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      282,
+      562,
+      558,
+      837
+    ],
+    "file": "assets/tiles-v16/clean.webp",
+    "bytes": 5934,
+    "sha256": "6275a8c43e9ec75fa07c87530c65baad4bc170aa28d731b6e2d3eb033c40f369"
+  },
+  {
+    "id": "dirty",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      562,
+      562,
+      838,
+      837
+    ],
+    "file": "assets/tiles-v16/dirty.webp",
+    "bytes": 10716,
+    "sha256": "32d8712a304ac0f2ef59c95b29f18ccaa38884177de77b520e44bc3473b0bc6c"
+  },
+  {
+    "id": "hot",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      842,
+      562,
+      1120,
+      837
+    ],
+    "file": "assets/tiles-v16/hot.webp",
+    "bytes": 8364,
+    "sha256": "31b7ea42488e943d6e7b7defc3e2687d50191605b65aa8c44c1603d5e2df634b"
+  },
+  {
+    "id": "cold",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      2,
+      841,
+      278,
+      1116
+    ],
+    "file": "assets/tiles-v16/cold.webp",
+    "bytes": 11944,
+    "sha256": "7be57908b74e133065a0698c59de22f1e450d006d8e355da6057c4f1695fd7a3"
+  },
+  {
+    "id": "wet",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      282,
+      841,
+      558,
+      1116
+    ],
+    "file": "assets/tiles-v16/wet.webp",
+    "bytes": 11846,
+    "sha256": "94640ab51bced8efd6c09755336550facdb988082445f4cf6dc4ee0ec9823bea"
+  },
+  {
+    "id": "dry",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      562,
+      841,
+      838,
+      1116
+    ],
+    "file": "assets/tiles-v16/dry.webp",
+    "bytes": 11422,
+    "sha256": "a09526953343bbd18478a2b8161ef820b5e7e2004f71a5496871d2553e3e049d"
+  },
+  {
+    "id": "fast",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      842,
+      841,
+      1120,
+      1116
+    ],
+    "file": "assets/tiles-v16/fast.webp",
+    "bytes": 11176,
+    "sha256": "d5e472e3f837a83bf7b651d4802fe8397d394dc07e8fae4672e722854da8204a"
+  },
+  {
+    "id": "slow",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      2,
+      1120,
+      278,
+      1400
+    ],
+    "file": "assets/tiles-v16/slow.webp",
+    "bytes": 8230,
+    "sha256": "94aee415a15cdeb44ed2e7754f35efda982fd72d668043519eec455b2a7b6ae2"
+  },
+  {
+    "id": "heavy",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      282,
+      1120,
+      558,
+      1400
+    ],
+    "file": "assets/tiles-v16/heavy.webp",
+    "bytes": 9968,
+    "sha256": "7b0303344a57e1569f8dc5799940a507bfc806e3a3c091a42644fe3ad616adb9"
+  },
+  {
+    "id": "light",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      562,
+      1120,
+      838,
+      1400
+    ],
+    "file": "assets/tiles-v16/light.webp",
+    "bytes": 7302,
+    "sha256": "efe6dd851f8cfe6834cfcf3143ebb2bde64a7c72e63fa49a2029c31a37c0b24d"
+  },
+  {
+    "id": "soft",
+    "kind": "main",
+    "source": "assets/polly-expand-opposites-v15.png",
+    "box": [
+      842,
+      1120,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/soft.webp",
+    "bytes": 8336,
+    "sha256": "c8b8fb7eec8fed5d389a197d8f868107d1d7e592e100832fb7564c9213d047b6"
+  },
+  {
+    "id": "happy",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      2,
+      2,
+      271,
+      282
+    ],
+    "file": "assets/tiles-v16/happy.webp",
+    "bytes": 13008,
+    "sha256": "35d611a53132edea7608f5bdee46e6b4f3d333d41fbdf2e726e77cd54d22741d"
+  },
+  {
+    "id": "sad",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      275,
+      2,
+      552,
+      282
+    ],
+    "file": "assets/tiles-v16/sad.webp",
+    "bytes": 12022,
+    "sha256": "0ddc6df89d4e930fea4c675dfafad7c96b915cc6d94ef8d1c86c7759f94c416c"
+  },
+  {
+    "id": "angry",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      556,
+      2,
+      824,
+      282
+    ],
+    "file": "assets/tiles-v16/angry.webp",
+    "bytes": 10518,
+    "sha256": "e9508bf2882301d72216e37a10918d1889b93093ec2bad7e344076a5a34c4618"
+  },
+  {
+    "id": "scared",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      828,
+      2,
+      1120,
+      282
+    ],
+    "file": "assets/tiles-v16/scared.webp",
+    "bytes": 15692,
+    "sha256": "b60b13b01b3074b61e672b539cdeae07acb324f0f84cbeda4e7849143f663dd5"
+  },
+  {
+    "id": "tired",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      2,
+      286,
+      271,
+      558
+    ],
+    "file": "assets/tiles-v16/tired.webp",
+    "bytes": 12128,
+    "sha256": "ac6c01f2cdd49d36e5d605715de104bde4d7303d165f534abfbc974dad70dc1b"
+  },
+  {
+    "id": "hungry",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      275,
+      286,
+      552,
+      558
+    ],
+    "file": "assets/tiles-v16/hungry.webp",
+    "bytes": 14678,
+    "sha256": "7893e0ca4153ca999f678f832559bd692fd549e920b94b69238e3687dd38f8ed"
+  },
+  {
+    "id": "thirsty",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      556,
+      286,
+      824,
+      558
+    ],
+    "file": "assets/tiles-v16/thirsty.webp",
+    "bytes": 10810,
+    "sha256": "424c2d50f25df7c8fffc901d6e4a062176876c7bf9ca4d36f349167af79db782"
+  },
+  {
+    "id": "sleepy",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      828,
+      286,
+      1120,
+      558
+    ],
+    "file": "assets/tiles-v16/sleepy.webp",
+    "bytes": 13428,
+    "sha256": "1bee899bf0b98f7d7aa4f5ed08cace0f66b92aced96dc084383c97809a66fc5a"
+  },
+  {
+    "id": "excited",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      2,
+      562,
+      271,
+      838
+    ],
+    "file": "assets/tiles-v16/excited.webp",
+    "bytes": 13670,
+    "sha256": "2410528f8b95084966ee7c26bacbf89def4105082b9218174ce8eae9fbcc9c06"
+  },
+  {
+    "id": "surprised",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      275,
+      562,
+      552,
+      838
+    ],
+    "file": "assets/tiles-v16/surprised.webp",
+    "bytes": 13818,
+    "sha256": "6355e8b21d1dc61c582ad776e478085791750f33bf136e22b1f4433906e41f74"
+  },
+  {
+    "id": "worried",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      556,
+      562,
+      824,
+      838
+    ],
+    "file": "assets/tiles-v16/worried.webp",
+    "bytes": 13898,
+    "sha256": "7a896cf281c34fde5298d886922b4e7455af48bc816e892300b889167a558348"
+  },
+  {
+    "id": "proud",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      828,
+      562,
+      1120,
+      838
+    ],
+    "file": "assets/tiles-v16/proud.webp",
+    "bytes": 13018,
+    "sha256": "67010ad73987ba8b8691248161eca683be172767595d403d174e2b2719d5358e"
+  },
+  {
+    "id": "shy",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      2,
+      842,
+      271,
+      1102
+    ],
+    "file": "assets/tiles-v16/shy.webp",
+    "bytes": 14784,
+    "sha256": "59f4eeef7fdaab86bc1bc03f8f10018f2c935d2dee62acca36920d57627a896f"
+  },
+  {
+    "id": "brave",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      275,
+      842,
+      552,
+      1102
+    ],
+    "file": "assets/tiles-v16/brave.webp",
+    "bytes": 14416,
+    "sha256": "9c6a269b9326f3afa5bc438c832883141e5d53c2bce3fec5e786d4e4f59911e2"
+  },
+  {
+    "id": "kind",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      556,
+      842,
+      824,
+      1102
+    ],
+    "file": "assets/tiles-v16/kind.webp",
+    "bytes": 13748,
+    "sha256": "ed2f4b8fc480884ac554b47a115ef244b5c911897e76def2b731bdc3c263e42d"
+  },
+  {
+    "id": "calm",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      828,
+      842,
+      1120,
+      1102
+    ],
+    "file": "assets/tiles-v16/calm.webp",
+    "bytes": 18538,
+    "sha256": "041878713ef1b3c322657c24ca054ba48a9384c11eb814f033dc7d469fd3bda4"
+  },
+  {
+    "id": "bored",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      2,
+      1106,
+      271,
+      1400
+    ],
+    "file": "assets/tiles-v16/bored.webp",
+    "bytes": 10766,
+    "sha256": "9d623d8422e37a7f4b8c368689cccc8fbcaa9a0254d47b8675be993fb556f33e"
+  },
+  {
+    "id": "silly",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      275,
+      1106,
+      552,
+      1400
+    ],
+    "file": "assets/tiles-v16/silly.webp",
+    "bytes": 14928,
+    "sha256": "02460f09e14a199fb101fc5d970b9f0ef5d127907f347177e8afdf5efe0ce3e6"
+  },
+  {
+    "id": "lonely",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      556,
+      1106,
+      824,
+      1400
+    ],
+    "file": "assets/tiles-v16/lonely.webp",
+    "bytes": 15016,
+    "sha256": "c582707c382c889843004f44a0202971f963766122f63bb6fd853638baff1de1"
+  },
+  {
+    "id": "friendly",
+    "kind": "main",
+    "source": "assets/polly-expand-feelings-v15.png",
+    "box": [
+      828,
+      1106,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/friendly.webp",
+    "bytes": 16364,
+    "sha256": "f7a5eeb4f79d10b05f9df1e17106eadfea4ea11f8405102e7d6a103d221c1d59"
+  },
+  {
+    "id": "hospital",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      2,
+      2,
+      284,
+      284
+    ],
+    "file": "assets/tiles-v16/hospital.webp",
+    "bytes": 15574,
+    "sha256": "e254b9d475ea9ef78a374941e73069158c54e80f6cd6ced5ca63dabed03d50ab"
+  },
+  {
+    "id": "library",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      288,
+      2,
+      558,
+      284
+    ],
+    "file": "assets/tiles-v16/library.webp",
+    "bytes": 16966,
+    "sha256": "6f4e6f6c50f1e3a812154560f67e9973235b043948d18f1388823eb4b30a4137"
+  },
+  {
+    "id": "museum",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      562,
+      2,
+      844,
+      284
+    ],
+    "file": "assets/tiles-v16/museum.webp",
+    "bytes": 17374,
+    "sha256": "762c69f3aa30489d492f520d6980080daed56ce6524fa5830256a51aaaa7ce9e"
+  },
+  {
+    "id": "zoo",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      848,
+      2,
+      1120,
+      284
+    ],
+    "file": "assets/tiles-v16/zoo.webp",
+    "bytes": 21778,
+    "sha256": "b1e33a69c145ff903559bed567f7de6430b6509dedcd201d900c74b08613f7d5"
+  },
+  {
+    "id": "farm",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      2,
+      288,
+      284,
+      560
+    ],
+    "file": "assets/tiles-v16/farm.webp",
+    "bytes": 19292,
+    "sha256": "d68dadfcfab586a179d142e0ca345bb85210b313d80f0986e83822ce8c74eb7f"
+  },
+  {
+    "id": "supermarket",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      288,
+      288,
+      558,
+      560
+    ],
+    "file": "assets/tiles-v16/supermarket.webp",
+    "bytes": 17978,
+    "sha256": "3fa0943d3c4448877d7c0d6c18b3e8935f9ad263e82dfaec1ba5fe61bb64ee63"
+  },
+  {
+    "id": "restaurant",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      562,
+      288,
+      844,
+      560
+    ],
+    "file": "assets/tiles-v16/restaurant.webp",
+    "bytes": 18052,
+    "sha256": "c35469fab12f6dd5230ceac786ea084958654271e4d2973ce6bea0fd0b2ab917"
+  },
+  {
+    "id": "cafe",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      848,
+      288,
+      1120,
+      560
+    ],
+    "file": "assets/tiles-v16/cafe.webp",
+    "bytes": 19804,
+    "sha256": "997fa63fc59195f4154c286862160692e51e584bd4514dd6751409de5b8802a3"
+  },
+  {
+    "id": "bakery",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      2,
+      564,
+      284,
+      835
+    ],
+    "file": "assets/tiles-v16/bakery.webp",
+    "bytes": 19212,
+    "sha256": "be261ed935cabe4140ee14c3e9f90664c7b4679498ec3b0b4b6685561b5e733f"
+  },
+  {
+    "id": "playground",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      288,
+      564,
+      558,
+      835
+    ],
+    "file": "assets/tiles-v16/playground.webp",
+    "bytes": 19612,
+    "sha256": "dfc40a294eaeb295b0f87ed05d46d61b2c6cac353f7f21e4f8b78fec164f32c1"
+  },
+  {
+    "id": "cinema",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      562,
+      564,
+      844,
+      835
+    ],
+    "file": "assets/tiles-v16/cinema.webp",
+    "bytes": 16232,
+    "sha256": "5ed95c7d6392ac0484a056fef0c62b7b738f66b289f253455efade07be90298e"
+  },
+  {
+    "id": "pool",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      848,
+      564,
+      1120,
+      835
+    ],
+    "file": "assets/tiles-v16/pool.webp",
+    "bytes": 20810,
+    "sha256": "cedc3fc05806410c9965a43464d7426f568087cf0429e18e81589031d132295f"
+  },
+  {
+    "id": "gym",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      2,
+      839,
+      284,
+      1112
+    ],
+    "file": "assets/tiles-v16/gym.webp",
+    "bytes": 15884,
+    "sha256": "8c8d85b8add200f649b9499ed125128688496da4df9206b7d2ad603f56be3d9a"
+  },
+  {
+    "id": "hotel",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      288,
+      839,
+      558,
+      1112
+    ],
+    "file": "assets/tiles-v16/hotel.webp",
+    "bytes": 18230,
+    "sha256": "9d7a17c67c9d076b06da5216aea8dec881952b367f6c1e242fe476487688a9f3"
+  },
+  {
+    "id": "post office",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      562,
+      839,
+      844,
+      1112
+    ],
+    "file": "assets/tiles-v16/post_office.webp",
+    "bytes": 15848,
+    "sha256": "6ac317631f997839c83adf555ed82f3de9c7a64f85dbe70e97b9338b84ac9242"
+  },
+  {
+    "id": "bank",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      848,
+      839,
+      1120,
+      1112
+    ],
+    "file": "assets/tiles-v16/bank.webp",
+    "bytes": 15370,
+    "sha256": "a4ace06c6b827bfec41f0f75f5f0c9ab4727c8649cd8b960e3f06e451c501017"
+  },
+  {
+    "id": "factory",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      2,
+      1116,
+      284,
+      1400
+    ],
+    "file": "assets/tiles-v16/factory.webp",
+    "bytes": 19152,
+    "sha256": "1ea459e87e472d6f49f4301fca31cbe0f4d689dd5c3a1cd7abca8d97c65b445d"
+  },
+  {
+    "id": "stadium",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      288,
+      1116,
+      558,
+      1400
+    ],
+    "file": "assets/tiles-v16/stadium.webp",
+    "bytes": 20806,
+    "sha256": "0b760d062c3ec15e556fab74b616f125c491c33f9b0e205a9802ee36703e669f"
+  },
+  {
+    "id": "aquarium",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      562,
+      1116,
+      844,
+      1400
+    ],
+    "file": "assets/tiles-v16/aquarium.webp",
+    "bytes": 21848,
+    "sha256": "4f96f43d3dd19a9e8c256df9e50bef026d68b3817e203e06d165e26fa30220c4"
+  },
+  {
+    "id": "station",
+    "kind": "main",
+    "source": "assets/polly-expand-places-v15.png",
+    "box": [
+      848,
+      1116,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/station.webp",
+    "bytes": 18026,
+    "sha256": "cd7560f0b1bf60ea0e4683983eb09aae69d8ebed1f37deb1dcb8dfea79626b1a"
+  },
+  {
+    "id": "football",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      2,
+      2,
+      273,
+      276
+    ],
+    "file": "assets/tiles-v16/football.webp",
+    "bytes": 13066,
+    "sha256": "dc1e46ff3334a7c49bc57c3998e065cf2b7456a672dbf7bd03c65f32d6ee2bfb"
+  },
+  {
+    "id": "basketball",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      277,
+      2,
+      556,
+      276
+    ],
+    "file": "assets/tiles-v16/basketball.webp",
+    "bytes": 14338,
+    "sha256": "c230afc98c643d462433d339dd2bc24eb2897a0eb5f5630bad8638e972b34b87"
+  },
+  {
+    "id": "tennis",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      560,
+      2,
+      828,
+      276
+    ],
+    "file": "assets/tiles-v16/tennis.webp",
+    "bytes": 12800,
+    "sha256": "5831da02b4fd1e2afa5e4043bf19c93f45e83fdfc58017ffa7137e5e54d59019"
+  },
+  {
+    "id": "badminton",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      832,
+      2,
+      1120,
+      276
+    ],
+    "file": "assets/tiles-v16/badminton.webp",
+    "bytes": 13646,
+    "sha256": "2361f4f9b7b3c5bc633c2030b67338ef9c3b3f07e960d95df512bea889bd04c8"
+  },
+  {
+    "id": "baseball",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      2,
+      280,
+      273,
+      554
+    ],
+    "file": "assets/tiles-v16/baseball.webp",
+    "bytes": 11106,
+    "sha256": "afc34d63129d445c956508d715ffd768bb022b6ea8fac38b2b36b907bbe5796d"
+  },
+  {
+    "id": "volleyball",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      277,
+      280,
+      556,
+      554
+    ],
+    "file": "assets/tiles-v16/volleyball.webp",
+    "bytes": 13342,
+    "sha256": "1fa28c005f63e6cb8cc1de29ae5e7415a6cee83db232b3921aaf73a11509f54e"
+  },
+  {
+    "id": "golf",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      560,
+      280,
+      828,
+      554
+    ],
+    "file": "assets/tiles-v16/golf.webp",
+    "bytes": 12512,
+    "sha256": "b17c8dd43f58bbe49c01130b6d53a00ea680c027ae73d947ed385262030aa46c"
+  },
+  {
+    "id": "hockey",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      832,
+      280,
+      1120,
+      554
+    ],
+    "file": "assets/tiles-v16/hockey.webp",
+    "bytes": 13308,
+    "sha256": "bfc2e7242edc0575449eb3d05f9e88020ab6fd04c0b27068965de1b99b615436"
+  },
+  {
+    "id": "rugby",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      2,
+      558,
+      273,
+      832
+    ],
+    "file": "assets/tiles-v16/rugby.webp",
+    "bytes": 11722,
+    "sha256": "cb1c87ab711baf263aa0298f4d34bc20721f15bc3cef9965a8fcb075e55ab6db"
+  },
+  {
+    "id": "chess",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      277,
+      558,
+      556,
+      832
+    ],
+    "file": "assets/tiles-v16/chess.webp",
+    "bytes": 18020,
+    "sha256": "eb7f95d747cb8128a13fc9b8320092860c1fe4597f87c1c0c7be3a5ab9f190cf"
+  },
+  {
+    "id": "puzzle",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      560,
+      558,
+      828,
+      832
+    ],
+    "file": "assets/tiles-v16/puzzle.webp",
+    "bytes": 14606,
+    "sha256": "cc50cd16edf9f9f1008926240f0bf0868757fa5c54b262fcdd005ee9fe7f0915"
+  },
+  {
+    "id": "game",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      832,
+      558,
+      1120,
+      832
+    ],
+    "file": "assets/tiles-v16/game.webp",
+    "bytes": 16788,
+    "sha256": "bb35a64550473fa445b37af68915dcd1a3e836999c34571b648ad221b3a78fa9"
+  },
+  {
+    "id": "team",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      2,
+      836,
+      273,
+      1106
+    ],
+    "file": "assets/tiles-v16/team.webp",
+    "bytes": 17156,
+    "sha256": "336b63f0d19ee4f0cf27ecd46dd300d49e53f4ba6caf6b0714ac62122418cb58"
+  },
+  {
+    "id": "race",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      277,
+      836,
+      556,
+      1106
+    ],
+    "file": "assets/tiles-v16/race.webp",
+    "bytes": 17694,
+    "sha256": "e78b7dc28d48a381025341aec3bda05061183acc481de29315d8fa36dd39b895"
+  },
+  {
+    "id": "goal",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      560,
+      836,
+      828,
+      1106
+    ],
+    "file": "assets/tiles-v16/goal.webp",
+    "bytes": 16924,
+    "sha256": "35bda37e26162c301794b8682fabc3c94c3a2ac1297eacb460148732639fe4dc"
+  },
+  {
+    "id": "net",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      832,
+      836,
+      1120,
+      1106
+    ],
+    "file": "assets/tiles-v16/net.webp",
+    "bytes": 15846,
+    "sha256": "8fae66b1637e214a1ff3480d9b8c8f8f1df1a9acad4c2496929c43a94844a68a"
+  },
+  {
+    "id": "racket",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      2,
+      1110,
+      273,
+      1400
+    ],
+    "file": "assets/tiles-v16/racket.webp",
+    "bytes": 10916,
+    "sha256": "86dd05da2f41749fec3043ceb672059ec4eff9d504174779b83b680a31d1f196"
+  },
+  {
+    "id": "baseball bat",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      277,
+      1110,
+      556,
+      1400
+    ],
+    "file": "assets/tiles-v16/baseball_bat.webp",
+    "bytes": 9308,
+    "sha256": "d83222633e7eb348b28649e84dcd76506c07018423396fb32268ae383126c2a9"
+  },
+  {
+    "id": "medal",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      560,
+      1110,
+      828,
+      1400
+    ],
+    "file": "assets/tiles-v16/medal.webp",
+    "bytes": 12830,
+    "sha256": "17cdd19e73e8b64fe2c045e23bf72a33b023fa70302a338185b106993c34f8fc"
+  },
+  {
+    "id": "winner",
+    "kind": "main",
+    "source": "assets/polly-expand-sports-v15.png",
+    "box": [
+      832,
+      1110,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/winner.webp",
+    "bytes": 16020,
+    "sha256": "8f19805263bab07d82f0e15adc410f118c1f9ae932e08e9786a01626c346a97a"
+  },
+  {
+    "id": "breakfast",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      2,
+      2,
+      280,
+      289
+    ],
+    "file": "assets/tiles-v16/breakfast.webp",
+    "bytes": 14864,
+    "sha256": "ce14b214339e6804fc4cca4574e4e433c8d9f971c6297cc7350ef65e8c96afb7"
+  },
+  {
+    "id": "lunch",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      284,
+      2,
+      557,
+      289
+    ],
+    "file": "assets/tiles-v16/lunch.webp",
+    "bytes": 14572,
+    "sha256": "824928072df59c397294f02222de1b7f91fcadd530e7dbdf64b84be8ad7f4659"
+  },
+  {
+    "id": "dinner",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      561,
+      2,
+      832,
+      289
+    ],
+    "file": "assets/tiles-v16/dinner.webp",
+    "bytes": 18840,
+    "sha256": "5d595c45f97a00735c9ca63e1aa63a64486054cd43e88675f05a1afb00351d38"
+  },
+  {
+    "id": "snack",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      836,
+      2,
+      1120,
+      289
+    ],
+    "file": "assets/tiles-v16/snack.webp",
+    "bytes": 13258,
+    "sha256": "8736e4bf08b3903380c87fd7352421014c40db372287b20da271b4f9185b909d"
+  },
+  {
+    "id": "fruit",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      2,
+      293,
+      280,
+      560
+    ],
+    "file": "assets/tiles-v16/fruit.webp",
+    "bytes": 16416,
+    "sha256": "415653bd81108fc866305c9a3cfb6a719758e891f89852f9df3366a55fe56cca"
+  },
+  {
+    "id": "vegetable",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      284,
+      293,
+      557,
+      560
+    ],
+    "file": "assets/tiles-v16/vegetable.webp",
+    "bytes": 14362,
+    "sha256": "90807c403e13bf1ff08396c1ce159e4d93275f9d099f0c7e0f53b76bd3cac6a2"
+  },
+  {
+    "id": "meal",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      561,
+      293,
+      832,
+      560
+    ],
+    "file": "assets/tiles-v16/meal.webp",
+    "bytes": 13460,
+    "sha256": "9d5add7559c8cf17a440092f1fabd6abc80706c6e60ca509069bcd32555f6808"
+  },
+  {
+    "id": "vitamin",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      836,
+      293,
+      1120,
+      560
+    ],
+    "file": "assets/tiles-v16/vitamin.webp",
+    "bytes": 16148,
+    "sha256": "49abdd65218b657919744f2fb4deb7fcddbf33014b1ad64586e857ccbb3943f9"
+  },
+  {
+    "id": "medicine",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      2,
+      564,
+      280,
+      830
+    ],
+    "file": "assets/tiles-v16/medicine.webp",
+    "bytes": 14328,
+    "sha256": "ad7f321a535d68115d7c3b9c9860c98a4078a8a5757d47def4f8501eb5bd9e3d"
+  },
+  {
+    "id": "bandage",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      284,
+      564,
+      557,
+      830
+    ],
+    "file": "assets/tiles-v16/bandage.webp",
+    "bytes": 12218,
+    "sha256": "797ea2452baff744ab067b58a6458f8d67f2b96f7637475e863b404465bdf419"
+  },
+  {
+    "id": "thermometer",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      561,
+      564,
+      832,
+      830
+    ],
+    "file": "assets/tiles-v16/thermometer.webp",
+    "bytes": 14540,
+    "sha256": "fc73b11c254fa370e7bf923cd86f658cea1f3b13fc724dd67d6ae8187f957451"
+  },
+  {
+    "id": "mask",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      836,
+      564,
+      1120,
+      830
+    ],
+    "file": "assets/tiles-v16/mask.webp",
+    "bytes": 15460,
+    "sha256": "09fee665da5c578b19db3522751b17b5a6ab81c8015fcb01e89f7903dbcdbebb"
+  },
+  {
+    "id": "cough",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      2,
+      834,
+      280,
+      1094
+    ],
+    "file": "assets/tiles-v16/cough.webp",
+    "bytes": 12848,
+    "sha256": "668870ebf532f6effe8983c25266eb3996b43104b3330fa337601b0b392a4a2e"
+  },
+  {
+    "id": "sneeze",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      284,
+      834,
+      557,
+      1094
+    ],
+    "file": "assets/tiles-v16/sneeze.webp",
+    "bytes": 12720,
+    "sha256": "ee3f99430a338a605d48bfc2bda826f63d077a1461588d9a7f7ba5e24d7be70b"
+  },
+  {
+    "id": "fever",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      561,
+      834,
+      832,
+      1094
+    ],
+    "file": "assets/tiles-v16/fever.webp",
+    "bytes": 13678,
+    "sha256": "fe08325075c8dde67b6d0eb515c56aa120596732c0760f0c170c107b992df327"
+  },
+  {
+    "id": "headache",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      836,
+      834,
+      1120,
+      1094
+    ],
+    "file": "assets/tiles-v16/headache.webp",
+    "bytes": 13730,
+    "sha256": "4778a9a261c5734531ccba3c56301cebf3925de1a486b904cc591152f24b448e"
+  },
+  {
+    "id": "stomachache",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      2,
+      1098,
+      280,
+      1400
+    ],
+    "file": "assets/tiles-v16/stomachache.webp",
+    "bytes": 12918,
+    "sha256": "478192ab84b0f28b60c6a6192f9fcd425aef6cf8db63845fa4ad65a0b9fda338"
+  },
+  {
+    "id": "exercise",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      284,
+      1098,
+      557,
+      1400
+    ],
+    "file": "assets/tiles-v16/exercise.webp",
+    "bytes": 16028,
+    "sha256": "f8a131461c17400e372fc91b07879854e6d853e9da63e4dcd3ec9942852e36c9"
+  },
+  {
+    "id": "rest",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      561,
+      1098,
+      832,
+      1400
+    ],
+    "file": "assets/tiles-v16/rest.webp",
+    "bytes": 15714,
+    "sha256": "d45d3d4454fe4f919def5827a85e2418a45b3572f7b94e2c250e07b4aae845ad"
+  },
+  {
+    "id": "healthy",
+    "kind": "main",
+    "source": "assets/polly-expand-health-v15.png",
+    "box": [
+      836,
+      1098,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/healthy.webp",
+    "bytes": 13070,
+    "sha256": "19e339912900d63c9b8a0a608fb3f1041b6f418a7b212f61dfc38a8bca79e791"
+  },
+  {
+    "id": "in",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      2,
+      2,
+      276,
+      290
+    ],
+    "file": "assets/tiles-v16/in.webp",
+    "bytes": 12216,
+    "sha256": "204de3da5795570e48eec9a72300b1d2cbf2fa0c5f67d0e4aa3ab08319e5575d"
+  },
+  {
+    "id": "on",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      280,
+      2,
+      562,
+      290
+    ],
+    "file": "assets/tiles-v16/on.webp",
+    "bytes": 9038,
+    "sha256": "a868d36822591a416969cb8d570644722e35c5f9c091e7dca31bc1ef5a468347"
+  },
+  {
+    "id": "under",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      566,
+      2,
+      840,
+      290
+    ],
+    "file": "assets/tiles-v16/under.webp",
+    "bytes": 9948,
+    "sha256": "981992ffda9d36d8e53c03e745531ca7965c260e4bf2c513a647cbe40232b38c"
+  },
+  {
+    "id": "behind",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      844,
+      2,
+      1120,
+      290
+    ],
+    "file": "assets/tiles-v16/behind.webp",
+    "bytes": 15582,
+    "sha256": "f82f05f53369bb3e0ca0554b0f274aa9309ead7730b4d81c2db6d0ee09429a2f"
+  },
+  {
+    "id": "beside",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      2,
+      294,
+      276,
+      564
+    ],
+    "file": "assets/tiles-v16/beside.webp",
+    "bytes": 8838,
+    "sha256": "816a68b10a368d6f0eff1a4b305fb587660b30ff0ab5a845a4b781202a265d17"
+  },
+  {
+    "id": "between",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      280,
+      294,
+      562,
+      564
+    ],
+    "file": "assets/tiles-v16/between.webp",
+    "bytes": 13114,
+    "sha256": "c15c4db5a022e690d88b5dd7f38944c4074080e1ae608d886376b723948222f1"
+  },
+  {
+    "id": "above",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      566,
+      294,
+      840,
+      564
+    ],
+    "file": "assets/tiles-v16/above.webp",
+    "bytes": 7246,
+    "sha256": "2e75c5a8b21d30c2fc75b83d4668f1699684571b8263adca2dea9879d7093e14"
+  },
+  {
+    "id": "below",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      844,
+      294,
+      1120,
+      564
+    ],
+    "file": "assets/tiles-v16/below.webp",
+    "bytes": 9842,
+    "sha256": "21e1fb64f960622dbead3b503745e36174ee70dee27c3a0e3b5baa7fde1c062f"
+  },
+  {
+    "id": "near",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      2,
+      568,
+      276,
+      840
+    ],
+    "file": "assets/tiles-v16/near.webp",
+    "bytes": 16410,
+    "sha256": "ce28909482e2c180698f8dadea261932b8bb945232b5da4c9e12a57f6fdb9f95"
+  },
+  {
+    "id": "far",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      280,
+      568,
+      562,
+      840
+    ],
+    "file": "assets/tiles-v16/far.webp",
+    "bytes": 13908,
+    "sha256": "efcb6448b438c74188803634fb41faca8c68b72277fe248161b7a966737e4bd7"
+  },
+  {
+    "id": "inside",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      566,
+      568,
+      840,
+      840
+    ],
+    "file": "assets/tiles-v16/inside.webp",
+    "bytes": 14694,
+    "sha256": "c4323dfab415b5bafdccf232405285e7f7936e8857437739970e0671ef7d91ba"
+  },
+  {
+    "id": "outside",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      844,
+      568,
+      1120,
+      840
+    ],
+    "file": "assets/tiles-v16/outside.webp",
+    "bytes": 17162,
+    "sha256": "e577af17220f274833a0c46cf21325e598005fd4e79b402a4d889a4cfe5face1"
+  },
+  {
+    "id": "left",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      2,
+      844,
+      276,
+      1111
+    ],
+    "file": "assets/tiles-v16/left.webp",
+    "bytes": 7098,
+    "sha256": "1873afd9323b8c89a71505ece578fcff3481fd9e477c720864967b4fc5691c62"
+  },
+  {
+    "id": "right",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      280,
+      844,
+      562,
+      1111
+    ],
+    "file": "assets/tiles-v16/right.webp",
+    "bytes": 7364,
+    "sha256": "37d48b4d542a9d5115cfb4a3404a6c60a6b95b32e6d55b20f1a3b1307426d59d"
+  },
+  {
+    "id": "up",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      566,
+      844,
+      840,
+      1111
+    ],
+    "file": "assets/tiles-v16/up.webp",
+    "bytes": 6600,
+    "sha256": "8a78a77fd7899fb3f0575550cb88456ed4696f3ca629d6cef39f26a6537caa2f"
+  },
+  {
+    "id": "down",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      844,
+      844,
+      1120,
+      1111
+    ],
+    "file": "assets/tiles-v16/down.webp",
+    "bytes": 6698,
+    "sha256": "b74bd694b33caf635d49f052f8a32b6083b113dd68832c906aaab2f5165c4f61"
+  },
+  {
+    "id": "front",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      2,
+      1115,
+      276,
+      1400
+    ],
+    "file": "assets/tiles-v16/front.webp",
+    "bytes": 15428,
+    "sha256": "196f3f12f2e3d28b7f90907cbc0e77aac1bc8669ebf270fe3322f85e552501b7"
+  },
+  {
+    "id": "middle",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      280,
+      1115,
+      562,
+      1400
+    ],
+    "file": "assets/tiles-v16/middle.webp",
+    "bytes": 13296,
+    "sha256": "6baa1fa13472ef3b91b5f0e3b2667dfcaa8cd91260d0f9fe736b04c0e4941746"
+  },
+  {
+    "id": "top",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      566,
+      1115,
+      840,
+      1400
+    ],
+    "file": "assets/tiles-v16/top.webp",
+    "bytes": 10798,
+    "sha256": "133b6817392ec5449b7a835a2ab94435afe91dbb76f7f19b2e2fe9fa2b61490b"
+  },
+  {
+    "id": "bottom",
+    "kind": "main",
+    "source": "assets/polly-expand-positions-v15.png",
+    "box": [
+      844,
+      1115,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/bottom.webp",
+    "bytes": 10836,
+    "sha256": "bd651595f5601f87b71c256ee059d4e32b3729cab4fd9ac577f6d0ef3638cbef"
+  },
+  {
+    "id": "look",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      2,
+      2,
+      280,
+      286
+    ],
+    "file": "assets/tiles-v16/look.webp",
+    "bytes": 17592,
+    "sha256": "34f3f0fd595c9cde6349277c7f00107e0686590d2097cceef45024c407e2847f"
+  },
+  {
+    "id": "listen",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      284,
+      2,
+      558,
+      286
+    ],
+    "file": "assets/tiles-v16/listen.webp",
+    "bytes": 12722,
+    "sha256": "0c33e0301868556853edfde8750d7a383c01af0c5b50e3b058cbab35972c88cc"
+  },
+  {
+    "id": "speak",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      562,
+      2,
+      833,
+      286
+    ],
+    "file": "assets/tiles-v16/speak.webp",
+    "bytes": 11754,
+    "sha256": "d817d7a6052299c8bc8878bc8c7770b0f92583ab32a2e55a5a17e9403f6a9e42"
+  },
+  {
+    "id": "talk",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      837,
+      2,
+      1120,
+      286
+    ],
+    "file": "assets/tiles-v16/talk.webp",
+    "bytes": 16302,
+    "sha256": "4e041d3a5152df48c91da35c59cce1078fa84c054b20f16b51cee59ee2997e25"
+  },
+  {
+    "id": "say",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      2,
+      290,
+      280,
+      561
+    ],
+    "file": "assets/tiles-v16/say.webp",
+    "bytes": 14152,
+    "sha256": "dcf42eeee655f95f34590d36ef57d258c81fdecd0943fb7b4c7bb76e162e071b"
+  },
+  {
+    "id": "tell",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      284,
+      290,
+      558,
+      561
+    ],
+    "file": "assets/tiles-v16/tell.webp",
+    "bytes": 17320,
+    "sha256": "8dd6c5a720257d363e7fe3a3e1bdd4517d48658c9edb1842d43a5b527b2dac29"
+  },
+  {
+    "id": "ask",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      562,
+      290,
+      833,
+      561
+    ],
+    "file": "assets/tiles-v16/ask.webp",
+    "bytes": 13592,
+    "sha256": "de60c98b9991799166da86aae5ffa9d5709aee9bfad3870e96b61a5331e6ece1"
+  },
+  {
+    "id": "answer",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      837,
+      290,
+      1120,
+      561
+    ],
+    "file": "assets/tiles-v16/answer.webp",
+    "bytes": 14008,
+    "sha256": "7027ca4f73742b57b3d7279c23dbdd05a948e55669894c6f6905be42c0e98883"
+  },
+  {
+    "id": "learn",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      2,
+      565,
+      280,
+      828
+    ],
+    "file": "assets/tiles-v16/learn.webp",
+    "bytes": 14750,
+    "sha256": "35e38ddfe6cb09288206ad4480a153abc315248e285bb6657242737f56454d7d"
+  },
+  {
+    "id": "study",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      284,
+      565,
+      558,
+      828
+    ],
+    "file": "assets/tiles-v16/study.webp",
+    "bytes": 18354,
+    "sha256": "a67c576ff2d49cc6eda58084c9718660fb3fdcfa279b2502a671ab56d4c33b1f"
+  },
+  {
+    "id": "count",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      562,
+      565,
+      833,
+      828
+    ],
+    "file": "assets/tiles-v16/count.webp",
+    "bytes": 14736,
+    "sha256": "80e3ecff09e3c2983cdf2f8ef569bc5ed8e121aac6b67c0afa3365a1370a9f73"
+  },
+  {
+    "id": "spell",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      837,
+      565,
+      1120,
+      828
+    ],
+    "file": "assets/tiles-v16/spell.webp",
+    "bytes": 14556,
+    "sha256": "5c4af68044b70dcf4ba8c81b06da17c48bb85b68abfae75ee702e2e10fb0aa97"
+  },
+  {
+    "id": "help",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      2,
+      832,
+      280,
+      1093
+    ],
+    "file": "assets/tiles-v16/help.webp",
+    "bytes": 14372,
+    "sha256": "df16bb9f28b657fc20079521b15117366752e4b3374cffff2ae32f09a9ad669a"
+  },
+  {
+    "id": "share",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      284,
+      832,
+      558,
+      1093
+    ],
+    "file": "assets/tiles-v16/share.webp",
+    "bytes": 13928,
+    "sha256": "3f2b24aa8056ae954239170818b5f1c66507d3ac5dfe88ffc0afcd4c940b9c9f"
+  },
+  {
+    "id": "give",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      562,
+      832,
+      833,
+      1093
+    ],
+    "file": "assets/tiles-v16/give.webp",
+    "bytes": 15324,
+    "sha256": "5ce6d1fea75c1c6d97925ea213c2f8cc205294a7acfca6130be7e11df3ac5c2e"
+  },
+  {
+    "id": "take",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      837,
+      832,
+      1120,
+      1093
+    ],
+    "file": "assets/tiles-v16/take.webp",
+    "bytes": 15248,
+    "sha256": "d9b62699468e957716f34db3cf779ead911b4653a2b9916d6f622323d18861a5"
+  },
+  {
+    "id": "bring",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      2,
+      1097,
+      280,
+      1400
+    ],
+    "file": "assets/tiles-v16/bring.webp",
+    "bytes": 13412,
+    "sha256": "ec1aebf238f539f8d8161c2b96efe44ad42c2377d19697ca7ad851c1f77a8efd"
+  },
+  {
+    "id": "carry",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      284,
+      1097,
+      558,
+      1400
+    ],
+    "file": "assets/tiles-v16/carry.webp",
+    "bytes": 11898,
+    "sha256": "1679a213bc1f48febd1bd0664429e36360da54b1bc9795337feb3a4bfa82785a"
+  },
+  {
+    "id": "push",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      562,
+      1097,
+      833,
+      1400
+    ],
+    "file": "assets/tiles-v16/push.webp",
+    "bytes": 11830,
+    "sha256": "4e9f7fe51485526ac03631a4b945ade838836516e7023d1172c9f2b90acd594b"
+  },
+  {
+    "id": "pull",
+    "kind": "main",
+    "source": "assets/polly-expand-actions2-v15.png",
+    "box": [
+      837,
+      1097,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/pull.webp",
+    "bytes": 12474,
+    "sha256": "7785df3c2a07fb6d32ec806b47b07887e1bc48fdc2c3221ac586368d2c83bc6e"
+  },
+  {
+    "id": "catch",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      2,
+      2,
+      282,
+      275
+    ],
+    "file": "assets/tiles-v16/catch.webp",
+    "bytes": 9586,
+    "sha256": "f6aac58ab32f1d056e2d91ed35962438cc1285896040ec85acb34c4fa8f5e7f2"
+  },
+  {
+    "id": "throw",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      286,
+      2,
+      556,
+      275
+    ],
+    "file": "assets/tiles-v16/throw.webp",
+    "bytes": 7966,
+    "sha256": "a252198bd29d923ad0ef2d8f86dc2ad897846c3fc03841bf5ebee2df5affdf7c"
+  },
+  {
+    "id": "kick",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      560,
+      2,
+      841,
+      275
+    ],
+    "file": "assets/tiles-v16/kick.webp",
+    "bytes": 8844,
+    "sha256": "793385e03acffb84d3409426a8881e7997ba8c95dc649bf21f97f9f1cd08c768"
+  },
+  {
+    "id": "hit",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      845,
+      2,
+      1120,
+      275
+    ],
+    "file": "assets/tiles-v16/hit.webp",
+    "bytes": 10134,
+    "sha256": "c42a6cd89315103c6f43cea08c83c170b2908cec366a654076e911a95de0f8f1"
+  },
+  {
+    "id": "hold",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      2,
+      279,
+      282,
+      548
+    ],
+    "file": "assets/tiles-v16/hold.webp",
+    "bytes": 10030,
+    "sha256": "585af8b2460c826216c80c6f5720cbe4f96f875cb57052c3edee380deef99b36"
+  },
+  {
+    "id": "pick",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      286,
+      279,
+      556,
+      548
+    ],
+    "file": "assets/tiles-v16/pick.webp",
+    "bytes": 11268,
+    "sha256": "fcf102e59c7e8d57c8fa561cba34e18fa4490ccb5ce62cf286027deea5a072e7"
+  },
+  {
+    "id": "plant",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      560,
+      279,
+      841,
+      548
+    ],
+    "file": "assets/tiles-v16/plant.webp",
+    "bytes": 10296,
+    "sha256": "f1b4b0711931f27606c688fd6bc65d95f2edc4d8c94b25896276a4d2a92d7769"
+  },
+  {
+    "id": "grow",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      845,
+      279,
+      1120,
+      548
+    ],
+    "file": "assets/tiles-v16/grow.webp",
+    "bytes": 10406,
+    "sha256": "a96ad366bc9641781d443e05926206d25a165d88122432867a8d56797148074e"
+  },
+  {
+    "id": "build",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      2,
+      552,
+      282,
+      830
+    ],
+    "file": "assets/tiles-v16/build.webp",
+    "bytes": 10580,
+    "sha256": "fa48bcbdab525834a3c9463fa2ea8d5b010fa8076146422955b5fba5759a1995"
+  },
+  {
+    "id": "make",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      286,
+      552,
+      556,
+      830
+    ],
+    "file": "assets/tiles-v16/make.webp",
+    "bytes": 11316,
+    "sha256": "b12aeec578f09a29d89a93654fe69f63b454a01041b5d2311cc1a3a69b8e8d9d"
+  },
+  {
+    "id": "cut",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      560,
+      552,
+      841,
+      830
+    ],
+    "file": "assets/tiles-v16/cut.webp",
+    "bytes": 10610,
+    "sha256": "84a287e711d62fd3da0a82714116584660a6982349f1cc7c4cb8eb2bd3a79ede"
+  },
+  {
+    "id": "fold",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      845,
+      552,
+      1120,
+      830
+    ],
+    "file": "assets/tiles-v16/fold.webp",
+    "bytes": 9908,
+    "sha256": "11835d97018062aea61d8bc31db1184f53492a6ee29fd78a1a881f5f128564c4"
+  },
+  {
+    "id": "tie",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      2,
+      834,
+      282,
+      1110
+    ],
+    "file": "assets/tiles-v16/tie.webp",
+    "bytes": 10618,
+    "sha256": "1611a6fd4a344d0fd7b11695ecbcee5749475e05b7744d2f05e55a5855a18519"
+  },
+  {
+    "id": "wear",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      286,
+      834,
+      556,
+      1110
+    ],
+    "file": "assets/tiles-v16/wear.webp",
+    "bytes": 10436,
+    "sha256": "ade19b5aacbf8eb5b425a718348eb12b4dcb7f71f4588c005edb6cd3f9fdb964"
+  },
+  {
+    "id": "bake",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      560,
+      834,
+      841,
+      1110
+    ],
+    "file": "assets/tiles-v16/bake.webp",
+    "bytes": 12152,
+    "sha256": "5496305fcef8a4b1b6a373ed6227fbc9f2ba493f8c951eedccd081456cbd2aac"
+  },
+  {
+    "id": "tidy",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      845,
+      834,
+      1120,
+      1110
+    ],
+    "file": "assets/tiles-v16/tidy.webp",
+    "bytes": 13190,
+    "sha256": "e67975600d1f92b950a4de071b58451e2ba0cededf77c0b4fbc9cb22b11948dd"
+  },
+  {
+    "id": "laugh",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      2,
+      1114,
+      282,
+      1400
+    ],
+    "file": "assets/tiles-v16/laugh.webp",
+    "bytes": 11456,
+    "sha256": "7a027d56bc28aa7e11d0a9fd5c5c92bfffc277cbf37523850df66b3bc2b354ea"
+  },
+  {
+    "id": "smile",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      286,
+      1114,
+      556,
+      1400
+    ],
+    "file": "assets/tiles-v16/smile.webp",
+    "bytes": 12228,
+    "sha256": "1fa8e27c61b847df1c6b5511a6570629ff72cbcaeeb382feddd636a8204b066e"
+  },
+  {
+    "id": "cry",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      560,
+      1114,
+      841,
+      1400
+    ],
+    "file": "assets/tiles-v16/cry.webp",
+    "bytes": 9534,
+    "sha256": "66edb3011e9ed9cec101fa6da19f1882c2765db3dcac246faa8e94eb48ad4455"
+  },
+  {
+    "id": "hug",
+    "kind": "main",
+    "source": "assets/polly-expand-actions3-v15.png",
+    "box": [
+      845,
+      1114,
+      1120,
+      1400
+    ],
+    "file": "assets/tiles-v16/hug.webp",
+    "bytes": 10842,
+    "sha256": "c8a7cd85809629c6ee061b9e930cced9613afc12aa0fb66ca0ad06c473086da4"
+  }
+]

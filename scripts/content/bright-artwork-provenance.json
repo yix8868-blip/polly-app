@@ -1,0 +1,1096 @@
+{
+  "source": "polly-bright-first-four-v166.png",
+  "sourceSha256": "c7c65000076cbfb29a248081510059556d41a39ca54f0e6f8bb56c7ef3acad4b",
+  "generator": "built-in ImageGen",
+  "prompt": "Use case: illustration-story. Create ONE square high-resolution 2 by 2 production artwork atlas for the Polly English app, only four equal square tiles, exact midpoint crop boundaries, no text, no separators. Use the top-row first four scenes of the supplied existing artwork as composition and original Polly character identity reference. Top left orange kitten and red Polly nose to nose; top right golden puppy jumping toward a little lime green tennis ball, with red Polly watching; bottom left cute white rabbit front facing with red Polly peeking out between its ears; bottom right a big yellow duck waddling with the smaller red Polly walking alongside. Each subject clearly centered, species instantly recognizable without words, silhouettes separated and all important features fully inside their own cell, leave 8 percent ivory padding from edges. Match the original round bright RED fuzzy Polly with white face patches, yellow beak and feet, big expressive eyes, three red feather tips. Warm identical clean ivory studio backdrop in each cell, lively bright airy sunlight, crisp detailed fur and smooth edges, crafted tactile 3D toy illustration, simple shadows, no visual clutter. Render largest square supported with sharp native detail, aiming for at least 512 pixels per cell. Preserve sunny palette and legible word meanings.",
+  "files": [
+    {
+      "id": "cat",
+      "file": "assets/bright-v166/cat.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 47282,
+      "sha256": "1ce49b6dfeca31d460fea7bfefdadbfcbd1155c3bb1017e4dcd49b0f77804d71"
+    },
+    {
+      "id": "dog",
+      "file": "assets/bright-v166/dog.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 40242,
+      "sha256": "94241dbd87039343427df8ce16027f8e3d41212e2fe8048abdc371fe95938a8c"
+    },
+    {
+      "id": "rabbit",
+      "file": "assets/bright-v166/rabbit.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 38042,
+      "sha256": "21f322d0bdc03fd5456137cbccd0c4b0695116d72deb14f171757939e2ee3210"
+    },
+    {
+      "id": "duck",
+      "file": "assets/bright-v166/duck.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 36694,
+      "sha256": "a7badd9010cb8490e0177432f6a979d1c9767d9f91cfd9f5342af721569d8bef"
+    },
+    {
+      "id": "bird",
+      "source": "polly-sharp-05-08.png",
+      "file": "assets/sharp-v168/bird.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 53086,
+      "sha256": "19f73e173306437a27dba6f4099e72ecd63ddb2acdd6b36183feb48e365a2a4c"
+    },
+    {
+      "id": "apple",
+      "source": "polly-sharp-05-08.png",
+      "file": "assets/sharp-v168/apple.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 58136,
+      "sha256": "5b2f6a3b10c5ae63d5b7e6efaca26d4dac9bd39ce34adb8b70d461c6aba8d229"
+    },
+    {
+      "id": "banana",
+      "source": "polly-sharp-05-08.png",
+      "file": "assets/sharp-v168/banana.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 42782,
+      "sha256": "1347a1ca96f60a051277512d790a17592401718d80b06ddc092d9fcd7fa6611b"
+    },
+    {
+      "id": "orange",
+      "source": "polly-sharp-05-08.png",
+      "file": "assets/sharp-v168/orange.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 51326,
+      "sha256": "2276c58d4d9380fbb8953d4ab096a34a29f6979aa3d1e3a42b2fcd99931b8d61"
+    },
+    {
+      "id": "strawberry",
+      "source": "polly-sharp-09-12.png",
+      "file": "assets/sharp-v168/strawberry.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 55696,
+      "sha256": "6ba97385bb087c6f441614a31ae92b86f6a8d01c811e0b3110ceef9e0fc1212e"
+    },
+    {
+      "id": "watermelon",
+      "source": "polly-sharp-09-12.png",
+      "file": "assets/sharp-v168/watermelon.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 54140,
+      "sha256": "d35aaea021d79b425c65453d0ea86da766f4367ba47fd4e78a007e1823b641b4"
+    },
+    {
+      "id": "ball",
+      "source": "polly-sharp-09-12.png",
+      "file": "assets/sharp-v168/ball.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 55240,
+      "sha256": "68e631324337a09388a372752b6e0ab02d0521a25c0a35e3309c8c8401850dbc"
+    },
+    {
+      "id": "book",
+      "source": "polly-sharp-09-12.png",
+      "file": "assets/sharp-v168/book.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 59972,
+      "sha256": "ada5e6993d78c0b727c5cc2b132dee2ffac1c76efc6f2a37878edd52ee91177a"
+    },
+    {
+      "id": "pencil",
+      "source": "polly-sharp-13-16.png",
+      "file": "assets/sharp-v168/pencil.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 43502,
+      "sha256": "8792b94bf310941ae8e4dfacec59692395be0a14087da3992e3f9368f2645344"
+    },
+    {
+      "id": "teddy bear",
+      "source": "polly-sharp-13-16.png",
+      "file": "assets/sharp-v168/teddy_bear.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 59440,
+      "sha256": "daa4218ddbb0d2fc0bb77c3d2ef42b1c200c58c5681a576baeeef46cf9f88ea2"
+    },
+    {
+      "id": "kite",
+      "source": "polly-sharp-13-16.png",
+      "file": "assets/sharp-v168/kite.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 52920,
+      "sha256": "b71e4effcee07731550eef4830a6cdc285825766cca99f0edd79f0613a7c4967"
+    },
+    {
+      "id": "car",
+      "source": "polly-sharp-13-16.png",
+      "file": "assets/sharp-v168/car.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 54008,
+      "sha256": "231f14edb1264901bb1bc460ffda5d8d7f26960dbc3adb647d67451a6cc3f807"
+    },
+    {
+      "id": "bus",
+      "source": "polly-sharp-17-20.png",
+      "file": "assets/sharp-v168/bus.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 53046,
+      "sha256": "af9ee4d9d6857c8ad29069a904fda5e5c8e452e59f608e79b81436dca0a1ad8a"
+    },
+    {
+      "id": "train",
+      "source": "polly-sharp-17-20.png",
+      "file": "assets/sharp-v168/train.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 58712,
+      "sha256": "db3a3fd07c925147a65a178f700ef6653c1975eb25ce5a862de70fcaf8bb71f6"
+    },
+    {
+      "id": "airplane",
+      "source": "polly-sharp-17-20.png",
+      "file": "assets/sharp-v168/airplane.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 46894,
+      "sha256": "f07955b63dbb970d5867dbd0c1deeb9f61a16d80d05a3ef881e45afc24b51d39"
+    },
+    {
+      "id": "bike",
+      "source": "polly-sharp-17-20.png",
+      "file": "assets/sharp-v168/bike.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 59120,
+      "sha256": "15edc38c64a8c958b4f4423074a3adb319139cb8fb73ce405ab44fb1cd4079b9"
+    },
+    {
+      "id": "fish",
+      "source": "polly-sharp-21-24.png",
+      "file": "assets/sharp-v168/fish.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 50670,
+      "sha256": "9d752dba96404d3fd0698f78560fb2f3fa0a75fa8f19f3d902ecf199c0f1d071"
+    },
+    {
+      "id": "turtle",
+      "source": "polly-sharp-21-24.png",
+      "file": "assets/sharp-v168/turtle.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 55462,
+      "sha256": "b091b545d05a7a0b6b314b8b83c7c93fc82e4e61638dcf1a1bdd780915c7f266"
+    },
+    {
+      "id": "frog",
+      "source": "polly-sharp-21-24.png",
+      "file": "assets/sharp-v168/frog.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 54044,
+      "sha256": "11355f89170ba3b587d3f36cfbd5bfbba82a37ce6994c76c80fff15ad3d3484f"
+    },
+    {
+      "id": "butterfly",
+      "source": "polly-sharp-21-24.png",
+      "file": "assets/sharp-v168/butterfly.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 55676,
+      "sha256": "c81383055cfe8d6dc9fbf847c23640dd862d701caf37bce6392dcb05482d16d0"
+    },
+    {
+      "id": "bee",
+      "source": "polly-sharp-25-28.png",
+      "file": "assets/sharp-v168/bee.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 50016,
+      "sha256": "8b634efbef858002bac8f6c04d8ae152956bc8fa4d4b41c6920829013fd8940c"
+    },
+    {
+      "id": "elephant",
+      "source": "polly-sharp-25-28.png",
+      "file": "assets/sharp-v168/elephant.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 53564,
+      "sha256": "0575b823d78fc82cb11f9d7068c04a45c033bc105cfc120bef0f9eef72bd8c72"
+    },
+    {
+      "id": "monkey",
+      "source": "polly-sharp-25-28.png",
+      "file": "assets/sharp-v168/monkey.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 55252,
+      "sha256": "3747c10a13318ab8db06a05129c6c0b3d5c93adeedd84b6885cd12d197f229fd"
+    },
+    {
+      "id": "lion",
+      "source": "polly-sharp-25-28.png",
+      "file": "assets/sharp-v168/lion.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 54736,
+      "sha256": "9e40c7ca51bed098e3a92d70612885224548729bc6360363de3dab1f60999dfa"
+    },
+    {
+      "id": "tiger",
+      "source": "polly-sharp-29-32.png",
+      "file": "assets/sharp-v168/tiger.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 56748,
+      "sha256": "46936eb82f9757cc1f8acf88870a7b5949c2967119b56749c79160a36fad4060"
+    },
+    {
+      "id": "bear",
+      "source": "polly-sharp-29-32.png",
+      "file": "assets/sharp-v168/bear.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 53798,
+      "sha256": "27ec6a7a16ac4d9fba03a6141e97c66a308ad5de0f389369c4dffbe42bf1b5d6"
+    },
+    {
+      "id": "panda",
+      "source": "polly-sharp-29-32.png",
+      "file": "assets/sharp-v168/panda.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 55954,
+      "sha256": "c81a590209645cbd83f5e8066b13404428fe1fb150de40eb8393d07221d11f4d"
+    },
+    {
+      "id": "giraffe",
+      "source": "polly-sharp-29-32.png",
+      "file": "assets/sharp-v168/giraffe.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 59878,
+      "sha256": "92fe2a7b1683d4985b368602a5df770709c79a9ea55950ea952a3b2ccfd2bc71"
+    },
+    {
+      "id": "zebra",
+      "source": "polly-sharp-33-36.png",
+      "file": "assets/sharp-v168/zebra.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 57078,
+      "sha256": "362b6c5af812bdcdc6009a527f2efce1aa3a292bda95d9ffebef34038c966dec"
+    },
+    {
+      "id": "horse",
+      "source": "polly-sharp-33-36.png",
+      "file": "assets/sharp-v168/horse.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 59606,
+      "sha256": "ee84b6a26396503e7025190fba290632f7fb31ada6ec472fbe7a67e75b2db09b"
+    },
+    {
+      "id": "cow",
+      "source": "polly-sharp-33-36.png",
+      "file": "assets/sharp-v168/cow.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 55738,
+      "sha256": "362c14d7ae9112bd59cfca9a1c8bf82ded9200b0bf85c1f95576e4a37f12ebcb"
+    },
+    {
+      "id": "pig",
+      "source": "polly-sharp-33-36.png",
+      "file": "assets/sharp-v168/pig.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 56842,
+      "sha256": "595abfa27224260ef1eb1aa1537bd85a1b7dbb6120f67e30c319c7ff1ad57f27"
+    },
+    {
+      "id": "sheep",
+      "source": "polly-sharp-37-40.png",
+      "file": "assets/sharp-v168/sheep.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 52660,
+      "sha256": "64e730a7d2e7c0e3d4b0eda5889d42e034546d91120167054827e7e5886a9bbe"
+    },
+    {
+      "id": "chicken",
+      "source": "polly-sharp-37-40.png",
+      "file": "assets/sharp-v168/chicken.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 46904,
+      "sha256": "fd6e77b39d972571f540b0852ac54025848ef83eb716d12adf30e9cc403e8f11"
+    },
+    {
+      "id": "mouse",
+      "source": "polly-sharp-37-40.png",
+      "file": "assets/sharp-v168/mouse.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 49346,
+      "sha256": "f18a24ce9d53d67a29702ec55185c7284d3f68d72256cd3f1ccb5d3ec8159d14"
+    },
+    {
+      "id": "snake",
+      "source": "polly-sharp-37-40.png",
+      "file": "assets/sharp-v168/snake.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 54956,
+      "sha256": "ff3e7a45bbf9445e449e6214bc956b42bdb09da98144cc1736114e8c8affd248"
+    },
+    {
+      "id": "pear",
+      "source": "polly-sharp-41-44.png",
+      "file": "assets/sharp-v168/pear.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 59234,
+      "sha256": "805090dab2fd49760475040508c482fbb2a12106a283c08be4b259b5c454f81e"
+    },
+    {
+      "id": "peach",
+      "source": "polly-sharp-41-44.png",
+      "file": "assets/sharp-v168/peach.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 53214,
+      "sha256": "216e64ee903d669fd4788e81fd9770b85c4e4e41562335017168d69713cc5485"
+    },
+    {
+      "id": "grape",
+      "source": "polly-sharp-41-44.png",
+      "file": "assets/sharp-v168/grape.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 54544,
+      "sha256": "a694065de5d19383b789b7ec128ee547554fbe882ee53a3017d942311072bcc2"
+    },
+    {
+      "id": "lemon",
+      "source": "polly-sharp-41-44.png",
+      "file": "assets/sharp-v168/lemon.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 53954,
+      "sha256": "e7f9f3e8e63b52b8b35a357ae0c9e86158c3f7ac691fc69cf64bf0aead3fcb42"
+    },
+    {
+      "id": "mango",
+      "source": "polly-sharp-45-48.png",
+      "file": "assets/sharp-v168/mango.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 53272,
+      "sha256": "398ff9df6f4538946b1913c94509887ff6dac895b6f5dcf3770662dfd6293104"
+    },
+    {
+      "id": "cherry",
+      "source": "polly-sharp-45-48.png",
+      "file": "assets/sharp-v168/cherry.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 52450,
+      "sha256": "0dc55e6bb15cd2058091091d9f2faffc1ce7531d06808ba0f4c520c2b148a429"
+    },
+    {
+      "id": "pineapple",
+      "source": "polly-sharp-45-48.png",
+      "file": "assets/sharp-v168/pineapple.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 55490,
+      "sha256": "aee8d5aa702d4e03e71be85824f9fa8e6f0a8cb143b7f17d972613fd08f3ed6e"
+    },
+    {
+      "id": "carrot",
+      "source": "polly-sharp-45-48.png",
+      "file": "assets/sharp-v168/carrot.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 58238,
+      "sha256": "a041e81605957ed19ba298128e831cbbaa02d718e0288a530bc5dfa328d574a2"
+    },
+    {
+      "id": "tomato",
+      "source": "polly-sharp-49-52.png",
+      "file": "assets/sharp-v168/tomato.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 55576,
+      "sha256": "018ee0c716c06ffa8d305c303e54009969ea9b14e0a1dc0fb6d545503698eabe"
+    },
+    {
+      "id": "potato",
+      "source": "polly-sharp-49-52.png",
+      "file": "assets/sharp-v168/potato.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 59110,
+      "sha256": "3265f0382c3adec96631dc065566e958ecb77db2d60a60d19fca21d8402ba307"
+    },
+    {
+      "id": "corn",
+      "source": "polly-sharp-49-52.png",
+      "file": "assets/sharp-v168/corn.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 58866,
+      "sha256": "4a55e9a80d1ae5c8e0952a4e6c85539c3b27a79b42dfc23b277c5dc3e5ff057c"
+    },
+    {
+      "id": "broccoli",
+      "source": "polly-sharp-49-52.png",
+      "file": "assets/sharp-v168/broccoli.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 58182,
+      "sha256": "c691693b82a2c86e515a81701c7d4962846c29e827ec480288f3685fc9581391"
+    },
+    {
+      "id": "bread",
+      "source": "polly-sharp-53-56.png",
+      "file": "assets/sharp-v168/bread.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 57288,
+      "sha256": "2fb74002d6bb8d381272ca34906099f696f580375bdcade2db885528813e05ee"
+    },
+    {
+      "id": "egg",
+      "source": "polly-sharp-53-56.png",
+      "file": "assets/sharp-v168/egg.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 47562,
+      "sha256": "6e0bba8db374aaf75112594a7e6200c699b6f911b0c48c3c47d1ad60f2dc91e7"
+    },
+    {
+      "id": "milk",
+      "source": "polly-sharp-53-56.png",
+      "file": "assets/sharp-v168/milk.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 36212,
+      "sha256": "98129a7a8dc90e74da6888a1e330db28b0d5255bb9d5d3d6cb3e93f120458276"
+    },
+    {
+      "id": "rice",
+      "source": "polly-sharp-53-56.png",
+      "file": "assets/sharp-v168/rice.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 43944,
+      "sha256": "e7e6847b2d76a6dedd9acf66abbb41e0c7fa9a4c50e1de1d5e9139613fee94f0"
+    },
+    {
+      "id": "cheese",
+      "source": "polly-sharp-57-60.png",
+      "file": "assets/sharp-v168/cheese.webp",
+      "crop": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 41000,
+      "sha256": "f3d3da8cc9c514b2d9af01127e532c9c61afb5fe0bcd7eb66ccadfff224514e0"
+    },
+    {
+      "id": "cake",
+      "source": "polly-sharp-57-60.png",
+      "file": "assets/sharp-v168/cake.webp",
+      "crop": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 57078,
+      "sha256": "252727d05b0dd69b3ffba918f3db3ada52a2bb6dcd06d44bc23c9970aa809de1"
+    },
+    {
+      "id": "cookie",
+      "source": "polly-sharp-57-60.png",
+      "file": "assets/sharp-v168/cookie.webp",
+      "crop": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 54086,
+      "sha256": "67682d8a76afa01aa95d868dcfea3b89517bb06ff1ba828ff5bf42784d48afcf"
+    },
+    {
+      "id": "ice cream",
+      "source": "polly-sharp-57-60.png",
+      "file": "assets/sharp-v168/ice_cream.webp",
+      "crop": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "pixels": [
+        623,
+        623
+      ],
+      "bytes": 52964,
+      "sha256": "852ac8ce8527c7cae4446d23f7f35e05601150c14c6ed2cffd45037995ae24b0"
+    }
+  ],
+  "sharpSources": [
+    {
+      "source": "polly-sharp-05-08.png",
+      "sha256": "fd604b98c52a367e85a8d09fde670c0e94bb21e95aa5041b1eb5481afcff66ac",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: a little blue songbird on a short leafy twig; Polly below looking up.\nTop right: one unmistakable large shiny red apple with small leaf, Polly proudly holding it with both wings.\nBottom left: one large curved ripe yellow banana, Polly trying to balance it against its shoulder.\nBottom right: one large orange citrus fruit with a clearly textured orange peel and a tiny leaf, Polly giving it a gentle push."
+    },
+    {
+      "source": "polly-sharp-09-12.png",
+      "sha256": "243e642e6aadb50e5055b0d22078d0091d0986c2924099f9c005316a6e099e23",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: one large strawberry, vivid red with seeds and green crown, Polly taking a delighted sniff.\nTop right: a large recognizable juicy cut watermelon wedge with red flesh, black seeds and green rind; Polly behind the left side.\nBottom left: one large red yellow and blue striped toy play ball, Polly crouching ready to roll it.\nBottom right: a single wide-open turquoise hardcover picture book with thick blank ivory pages angled toward us, Polly reading it, no writing on the pages."
+    },
+    {
+      "source": "polly-sharp-13-16.png",
+      "sha256": "fcd8aebbb4ecb3f4a49efdf4f9289c67ce5f793d91a5707126e0fa68338b18c5",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: one big yellow sharpened wood pencil with a graphite tip and pink eraser, diagonally across the tile, Polly carrying the pencil.\nTop right: a single large soft honey-brown seated teddy bear toy with stitched button nose and rounded ears, Polly hugging its leg.\nBottom left: a large diamond shaped rainbow flying kite with visible tied bows on its tail, Polly holding its string, kite is focal and entirely visible.\nBottom right: one large rounded sky blue compact toy car at a three-quarter angle, unmistakable car silhouette and wheels, Polly peeking out of driver's window."
+    },
+    {
+      "source": "polly-sharp-17-20.png",
+      "sha256": "252523a757a6877b3ffb32232221350cba112ba58905b4e86a8a6a5280d63214",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: side view of a big sunny yellow public city bus with multiple blue windows and a passenger door, Polly waving by the rear, no signs or text.\nTop right: three-quarter large green red toy steam train with yellow wheels and chimney, a tiny track underneath, Polly looking around the front.\nBottom left: large rounded white and teal toy passenger airplane, wings and engines clearly visible, Polly peeking out from behind the tail, no logo.\nBottom right: large classic light blue two-wheel pedal bicycle, side view, no motor, Polly holding the handlebars while standing to one side."
+    },
+    {
+      "source": "polly-sharp-21-24.png",
+      "sha256": "81ebd6236b2bab390effc89db051824feb3bcdbfb5e74fec071a7c2362c7559d",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: a single large orange goldfish swimming above a small soft blue ripple, Polly standing outside the water peering through at it, no bowl border.\nTop right: large green turtle on a small flat rock with textured shell, Polly offering lettuce to it.\nBottom left: large bright green tree frog with round eyes and visible webbed feet perched on a small leaf, Polly imitating its squat.\nBottom right: a large monarch butterfly with recognizable orange black patterned spread wings near a tiny sprig, Polly admiring it from the side."
+    },
+    {
+      "source": "polly-sharp-25-28.png",
+      "sha256": "6a7e698bee53dee4c5b664ddbff6261e39e14e846e84fad28dc1539badc4a694",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: large fuzzy yellow and black striped honeybee with two antennae and little transparent wings, hovering above one little yellow flower, Polly smiling nearby.\nTop right: large pastel blue-gray elephant with visible big ears, long raised trunk and four legs, Polly giving the trunk a friendly wave.\nBottom left: large playful brown monkey with round ears and curled long tail hanging from one short branch, Polly looking up.\nBottom right: large friendly little lion with golden circular shaggy mane, seated, Polly stands nearby copying its open-mouthed roar."
+    },
+    {
+      "source": "polly-sharp-29-32.png",
+      "sha256": "07eef623bbb32fde722cfb4e541ebf687bc2c55241fc7cc9be2a660ddc27d4c2",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: large orange black striped tiger with a cream muzzle, seated with eyes smiling, Polly playfully peeking out from behind its flank.\nTop right: big brown bear cub with visible paws and round ears, no clothes, Polly offers it a little closed honey pot.\nBottom left: black and white panda with clear black eye patches eating a stalk of bamboo, Polly sitting by its side.\nBottom right: friendly golden giraffe with very long full neck, short horns and irregular brown spots, reaching toward one small green twig held by Polly."
+    },
+    {
+      "source": "polly-sharp-33-36.png",
+      "sha256": "b4f373d2e648ad484888d4c52129fc7ef74120e246b0b8b23a99f0a8b5f2f740",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: friendly large black and white striped zebra, clear four legs, mane and muzzle, Polly looks at the stripes from the side.\nTop right: friendly chestnut horse with flowing dark mane and a recognizable white blaze, in a light gallop, Polly cheering.\nBottom left: black and white dairy cow with small horns and a pink muzzle, large and clearly the dominant subject, Polly looking up.\nBottom right: playful pink piglet with curly tail and round snout, Polly peeks over its back."
+    },
+    {
+      "source": "polly-sharp-37-40.png",
+      "sha256": "32f0fc659b629250a55e29f3772a62ce0d6f98f5653d5c6bbe908fe4dfdcb822",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: large fluffy ivory sheep with very distinct curly wool and a gray face, Polly resting one wing on its fluffy side.\nTop right: large white mother hen with red comb and yellow feet, visibly bigger than red Polly who helps her look for food.\nBottom left: a single gray mouse with big round pink ears, whiskers and a long thin tail, Polly crouching near it.\nBottom right: large friendly bright green snake with legless coiled scaly body and raised head, Polly watches in friendly wonder from a safe visual gap."
+    },
+    {
+      "source": "polly-sharp-41-44.png",
+      "sha256": "e03bb6b4e71f98f2f8dc9e96f8b30dc9daf3110dd871e14f7b6b9f80b74e058a",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: a large green pear, Polly proudly rolls it toward us.\nTop right: a large ripe fuzzy peach with distinct peach crease and a green leaf, Polly taking a happy sniff.\nBottom left: a large bunch of rich purple grapes with visible berries, Polly reaching for it.\nBottom right: a large bright yellow lemon with pointed oval shape, and Polly making a cheerful sour face beside it."
+    },
+    {
+      "source": "polly-sharp-45-48.png",
+      "sha256": "5188eca328ce2a67c2f46da4202c91eabb81dd688699d311d29b6842f2224dc8",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: a large oblong ripe yellow-orange mango with a red blush and a cubed half next to it, Polly looking delighted.\nTop right: two shiny red cherries with joined green stems, Polly holding them up.\nBottom left: a large golden pineapple with green spiked crown, Polly leaning out from behind it.\nBottom right: a large orange carrot with leafy top and fine surface detail, Polly trying to lift it."
+    },
+    {
+      "source": "polly-sharp-49-52.png",
+      "sha256": "c99609e56e6a22ac4c33fe2107cf47bc094609583df98a2183856336c65108f4",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: a large red tomato with a star-shaped green top, Polly reaches up and nudges it.\nTop right: a large whole brown potato with little potato eyes and a cut potato half showing pale insides, Polly curiously leans in.\nBottom left: a golden yellow corn cob, husk pulled back showing kernels, Polly sniffs the corn.\nBottom right: a large head of green broccoli, recognizable florets, Polly peers from its side."
+    },
+    {
+      "source": "polly-sharp-53-56.png",
+      "sha256": "a23c986eece370d5ea8b0f2fb5293e8e37ea68672a70ec35aba7d1c50fd97b3b",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: a large golden brown scored loaf of bread with one slice, Polly reaching toward its crust.\nTop right: a large smooth pale brown egg on a small straw nest, Polly carefully holding the whole egg.\nBottom left: clear glass filled with white milk alongside a little milk jug, Polly carrying the glass, no text.\nBottom right: a low bowl of cooked white rice with individual grains visible, Polly happily holding a little simple spoon."
+    },
+    {
+      "source": "polly-sharp-57-60.png",
+      "sha256": "21be73fca637bf49ad66b2dc8a075e1a45c4d6d748fb061446296611fb9e0564",
+      "prompt": "Use case: illustration-story. Production source sheet for high-resolution vocabulary cards in Polly English, a children's learning app. Generate a perfectly square borderless 2 x 2 sheet of exactly four separate square illustrations, with completely even quadrants meeting at the exact image center. Use Image 1 only as reference for POLLY CHARACTER IDENTITY, quality, soft ivory background, and 2 x 2 layout. Match the same round vibrant red fuzzy Polly bird with visible red fluffy body, two white oval face patches, big expressive eyes, little yellow beak and feet, three red feather tips. Draw in tactile crafted 3D plush style with high-definition sharp fur fibers, clean detailed shapes, bright warm natural sunny light, delicate ground shadows, lively rich color. One independent scene per quadrant. The learning subject is large, occupies most of each quadrant, clearly recognizable and drawn in very fine native detail. Polly is smaller, with varied expressions and side, adds a playful interaction. Crop-safe white-space 7% around all important details within each quadrant, clean ivory color #faf6ee with no border, no grid line, no bleed across quadrants, no letters, text, numbers, logos, or frames. Use the highest native resolution supported, matching or exceeding the source sheet resolution.\nTop left: a large triangular yellow cheese wedge with holes, Polly peeking around it.\nTop right: a large slice of sponge cake with cream layers and one strawberry on top, Polly excitedly ready to taste it.\nBottom left: a large baked chocolate chip cookie with recognizable chocolate chips, Polly hugs its edge.\nBottom right: a large waffle cone with rounded scoops of strawberry and vanilla ice cream, Polly holds it up with glee."
+    }
+  ]
+}

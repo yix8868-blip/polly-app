@@ -1,0 +1,420 @@
+# family|家人与朋友
+mother|妈妈|my mother|我的妈妈
+father|爸爸|my father|我的爸爸
+sister|姐妹|my sister|我的姐妹
+brother|兄弟|my brother|我的兄弟
+baby|婴儿|a little baby|一个小婴儿
+grandmother|奶奶；外婆|my grandmother|我的奶奶或外婆
+grandfather|爷爷；外公|my grandfather|我的爷爷或外公
+aunt|姑妈；阿姨|my aunt|我的姑妈或阿姨
+uncle|叔叔；舅舅|my uncle|我的叔叔或舅舅
+cousin|堂兄弟姐妹；表兄弟姐妹|my cousin|我的堂亲或表亲
+family|家人|my family|我的家人
+friend|朋友|a good friend|一位好朋友
+child|孩子|a happy child|一个快乐的孩子
+boy|男孩|a little boy|一个小男孩
+girl|女孩|a little girl|一个小女孩
+woman|成年女子|a kind woman|一位友善的女子
+man|成年男子|a tall man|一位高个子男子
+parents|父母|my parents|我的父母
+twins|双胞胎|the twins|这对双胞胎
+neighbor|邻居|a friendly neighbor|一位友好的邻居
+# body|认识身体
+head|头|my head|我的头
+face|脸|a happy face|一张开心的脸
+hair|头发|long hair|长头发
+eye|眼睛|an eye|一只眼睛
+ear|耳朵|an ear|一只耳朵
+nose|鼻子|a little nose|一个小鼻子
+mouth|嘴|a small mouth|一张小嘴
+tooth|牙齿|a white tooth|一颗白牙
+tongue|舌头|a pink tongue|一条粉色的舌头
+neck|脖子|a long neck|长脖子
+shoulder|肩膀|my shoulder|我的肩膀
+arm|手臂|my arm|我的手臂
+hand|手|a little hand|一只小手
+finger|手指|one finger|一根手指
+thumb|拇指|my thumb|我的拇指
+leg|腿|a long leg|一条长腿
+knee|膝盖|my knee|我的膝盖
+foot|脚|one foot|一只脚
+toe|脚趾|a little toe|一根小脚趾
+back|背部|my back|我的背部
+# clothes2|穿衣小能手
+trousers|长裤|blue trousers|蓝色长裤
+shorts|短裤|green shorts|绿色短裤
+skirt|裙子|a pink skirt|一条粉色裙子
+sweater|毛衣|a warm sweater|一件暖和的毛衣
+jacket|夹克|a blue jacket|一件蓝色夹克
+T-shirt|T恤衫|a yellow T-shirt|一件黄色T恤衫
+jeans|牛仔裤|blue jeans|蓝色牛仔裤
+boots|靴子|rain boots|雨靴
+gloves|手套|warm gloves|暖和的手套
+scarf|围巾|a long scarf|一条长围巾
+cap|鸭舌帽|a red cap|一顶红色鸭舌帽
+belt|腰带|a brown belt|一条棕色腰带
+pocket|口袋|a big pocket|一个大口袋
+button|纽扣|a round button|一颗圆纽扣
+zipper|拉链|a long zipper|一条长拉链
+uniform|制服|a school uniform|一套校服
+pajamas|睡衣|soft pajamas|柔软的睡衣
+slippers|拖鞋|soft slippers|柔软的拖鞋
+raincoat|雨衣|a yellow raincoat|一件黄色雨衣
+sunglasses|太阳镜|cool sunglasses|酷酷的太阳镜
+# classroom|快乐课堂
+classroom|教室|our classroom|我们的教室
+teacher|老师|a kind teacher|一位亲切的老师
+student|学生|a happy student|一位开心的学生
+desk|书桌|a small desk|一张小书桌
+notebook|笔记本|a new notebook|一本新笔记本
+paper|纸|white paper|白纸
+pen|钢笔；笔|a blue pen|一支蓝色的笔
+marker|马克笔|a red marker|一支红色马克笔
+sharpener|卷笔刀|a pencil sharpener|一个卷笔刀
+glue|胶水|a bottle of glue|一瓶胶水
+tape|胶带|a roll of tape|一卷胶带
+paint|颜料|colourful paint|五颜六色的颜料
+chalk|粉笔|white chalk|白色粉笔
+blackboard|黑板|a big blackboard|一块大黑板
+whiteboard|白板|a clean whiteboard|一块干净的白板
+bookshelf|书架|a tall bookshelf|一个高书架
+dictionary|词典|a picture dictionary|一本图画词典
+map|地图|a world map|一张世界地图
+lesson|课|an English lesson|一节英语课
+homework|家庭作业|my homework|我的家庭作业
+# rooms|家里的发现
+bedroom|卧室|my bedroom|我的卧室
+bathroom|浴室|a clean bathroom|一间干净的浴室
+kitchen|厨房|a bright kitchen|一间明亮的厨房
+living room|客厅|our living room|我们的客厅
+garden|花园|a flower garden|一个花园
+floor|地板|a wooden floor|木地板
+wall|墙|a white wall|一面白墙
+roof|屋顶|a red roof|一个红屋顶
+stairs|楼梯|the stairs|这些楼梯
+balcony|阳台|a sunny balcony|一个阳光充足的阳台
+ceiling|天花板|a high ceiling|高高的天花板
+carpet|地毯|a soft carpet|一张柔软的地毯
+curtain|窗帘|a blue curtain|一幅蓝色窗帘
+drawer|抽屉|an open drawer|一个打开的抽屉
+cupboard|橱柜|a kitchen cupboard|一个厨房橱柜
+sink|水槽|a clean sink|一个干净的水槽
+tap|水龙头|a water tap|一个水龙头
+shower|淋浴|a warm shower|一次温水淋浴
+toilet|马桶|a clean toilet|一个干净的马桶
+washing machine|洗衣机|a washing machine|一台洗衣机
+# meals|厨房与美食
+beef|牛肉|some beef|一些牛肉
+pork|猪肉|some pork|一些猪肉
+meat|肉|some meat|一些肉
+sausage|香肠|a sausage|一根香肠
+ham|火腿|some ham|一些火腿
+turkey|火鸡|a turkey|一只火鸡
+shrimp|虾|a shrimp|一只虾
+salmon|三文鱼|some salmon|一些三文鱼
+tuna|金枪鱼|some tuna|一些金枪鱼
+flour|面粉|a bag of flour|一袋面粉
+sugar|糖|a spoonful of sugar|一勺糖
+salt|盐|a little salt|一点盐
+pepper|胡椒粉|a little pepper|一点胡椒粉
+butter|黄油|some butter|一些黄油
+jam|果酱|strawberry jam|草莓果酱
+toast|烤面包片|some toast|一些烤面包片
+pancake|薄煎饼|a pancake|一个薄煎饼
+dumpling|饺子|a dumpling|一个饺子
+salad|沙拉|a fruit salad|一份水果沙拉
+cereal|麦片|a bowl of cereal|一碗麦片
+# tinyfriends|更多动物朋友
+ant|蚂蚁|a tiny ant|一只小蚂蚁
+spider|蜘蛛|a little spider|一只小蜘蛛
+ladybug|瓢虫|a red ladybug|一只红色瓢虫
+dragonfly|蜻蜓|a blue dragonfly|一只蓝色蜻蜓
+mosquito|蚊子|a mosquito|一只蚊子
+snail|蜗牛|a slow snail|一只慢慢爬的蜗牛
+worm|蠕虫|a little worm|一条小蠕虫
+beetle|甲虫|a shiny beetle|一只亮亮的甲虫
+grasshopper|蚱蜢|a green grasshopper|一只绿色蚱蜢
+crocodile|鳄鱼|a crocodile|一条鳄鱼
+hippo|河马|a big hippo|一只大河马
+rhino|犀牛|a strong rhino|一只强壮的犀牛
+camel|骆驼|a camel|一只骆驼
+ostrich|鸵鸟|a tall ostrich|一只高高的鸵鸟
+peacock|孔雀|a colourful peacock|一只五彩的孔雀
+flamingo|火烈鸟|a pink flamingo|一只粉色火烈鸟
+bat|蝙蝠|a little bat|一只小蝙蝠
+hamster|仓鼠|a fluffy hamster|一只毛茸茸的仓鼠
+puppy|小狗；幼犬|a playful puppy|一只爱玩的小狗
+kitten|小猫；幼猫|a sleepy kitten|一只困困的小猫
+# landscape|自然探险
+sky|天空|the blue sky|蓝蓝的天空
+sea|海|the blue sea|蓝色的海
+ocean|海洋|the deep ocean|深深的海洋
+lake|湖|a quiet lake|一片宁静的湖
+pond|池塘|a small pond|一个小池塘
+forest|森林|a green forest|一片绿色森林
+wood|木头|a piece of wood|一块木头
+desert|沙漠|a sandy desert|一片沙漠
+valley|山谷|a green valley|一条绿色山谷
+waterfall|瀑布|a waterfall|一道瀑布
+stream|小溪|a little stream|一条小溪
+sand|沙子|soft sand|柔软的沙子
+soil|土壤|dark soil|深色的土壤
+stone|石头|a smooth stone|一块光滑的石头
+seed|种子|a tiny seed|一粒小种子
+root|根|a tree root|一条树根
+branch|树枝|a long branch|一根长树枝
+bamboo|竹子|green bamboo|绿色的竹子
+rainbow|彩虹|a bright rainbow|一道明亮的彩虹
+lightning|闪电|a flash of lightning|一道闪电
+# transport|出行与安全
+ship|大船；轮船|a big ship|一艘大轮船
+ferry|渡船|a ferry|一艘渡船
+canoe|独木舟|a red canoe|一艘红色独木舟
+submarine|潜水艇|a yellow submarine|一艘黄色潜水艇
+van|厢式货车|a white van|一辆白色厢式货车
+ambulance|救护车|an ambulance|一辆救护车
+fire engine|消防车|a fire engine|一辆消防车
+police car|警车|a police car|一辆警车
+tractor|拖拉机|a green tractor|一辆绿色拖拉机
+lorry|卡车|a big lorry|一辆大卡车
+tram|有轨电车|a city tram|一辆城市有轨电车
+subway|地铁|the subway|地铁
+railway station|火车站|a railway station|一个火车站
+airport|机场|a busy airport|一个繁忙的机场
+traffic light|交通信号灯|a traffic light|一组交通信号灯
+helmet|头盔|a safety helmet|一顶安全头盔
+seat|座位|an empty seat|一个空座位
+ticket|票|a train ticket|一张火车票
+suitcase|行李箱|a small suitcase|一个小行李箱
+passport|护照|my passport|我的护照
+# jobs|长大做什么
+doctor|医生|a kind doctor|一位亲切的医生
+nurse|护士|a helpful nurse|一位乐于助人的护士
+dentist|牙医|a friendly dentist|一位友善的牙医
+farmer|农民|a busy farmer|一位忙碌的农民
+cook|厨师|a good cook|一位好厨师
+baker|面包师|a happy baker|一位快乐的面包师
+driver|司机|a bus driver|一位公交车司机
+pilot|飞行员|a pilot|一位飞行员
+firefighter|消防员|a brave firefighter|一位勇敢的消防员
+police officer|警察|a police officer|一位警察
+artist|画家；艺术家|a young artist|一位年轻的画家
+singer|歌手|a singer|一位歌手
+dancer|舞者|a dancer|一位舞者
+actor|演员|an actor|一位演员
+scientist|科学家|a scientist|一位科学家
+engineer|工程师|an engineer|一位工程师
+worker|工人|a careful worker|一位细心的工人
+waiter|服务员|a helpful waiter|一位热心的服务员
+librarian|图书管理员|a librarian|一位图书管理员
+vet|兽医|a gentle vet|一位温柔的兽医
+# colours|颜色与形状
+red|红色的|a red kite|一只红色风筝
+blue|蓝色的|a blue boat|一艘蓝色小船
+yellow|黄色的|a yellow duck|一只黄色小鸭
+green|绿色的|a green leaf|一片绿叶
+purple|紫色的|a purple hat|一顶紫色帽子
+pink|粉色的|a pink flower|一朵粉色花
+black|黑色的|a black cat|一只黑猫
+white|白色的|a white rabbit|一只白兔
+brown|棕色的|a brown bear|一只棕熊
+grey|灰色的|a grey cloud|一朵灰色的云
+gold|金色；金子|a gold star|一颗金色的星星
+silver|银色；银子|a silver spoon|一把银色勺子
+circle|圆形|a red circle|一个红色圆形
+square|正方形|a blue square|一个蓝色正方形
+triangle|三角形|a yellow triangle|一个黄色三角形
+rectangle|长方形|a green rectangle|一个绿色长方形
+oval|椭圆形|a pink oval|一个粉色椭圆形
+heart|心形；心脏|a red heart|一个红色心形
+diamond|菱形；钻石|a purple diamond|一个紫色菱形
+cube|立方体|a wooden cube|一个木立方体
+# time|数字与时间
+one|一|one apple|一个苹果
+two|二|two birds|两只鸟
+three|三|three balls|三个球
+four|四|four ducks|四只鸭子
+five|五|five stars|五颗星星
+six|六|six eggs|六个鸡蛋
+seven|七|seven flowers|七朵花
+eight|八|eight crayons|八支蜡笔
+nine|九|nine cookies|九块饼干
+ten|十|ten fingers|十根手指
+eleven|十一|eleven blocks|十一块积木
+twelve|十二|twelve months|十二个月
+twenty|二十|twenty pencils|二十支铅笔
+thirty|三十|thirty days|三十天
+hundred|一百|one hundred beads|一百颗珠子
+morning|早晨|in the morning|在早晨
+afternoon|下午|in the afternoon|在下午
+evening|傍晚；晚上|in the evening|在傍晚
+night|夜晚|at night|在夜晚
+today|今天|today is sunny|今天阳光灿烂
+# opposites|发现不同
+big|大的|a big elephant|一头大象
+small|小的|a small ant|一只小蚂蚁
+tall|高的|a tall giraffe|一只高高的长颈鹿
+short|矮的；短的|a short pencil|一支短铅笔
+long|长的|a long snake|一条长蛇
+round|圆的|a round ball|一个圆球
+new|新的|a new bag|一个新书包
+old|旧的；年老的|an old shoe|一只旧鞋
+young|年轻的|a young tree|一棵小树
+clean|干净的|a clean plate|一个干净的盘子
+dirty|脏的|a dirty shoe|一只脏鞋
+hot|热的|hot soup|热汤
+cold|冷的|cold water|冷水
+wet|湿的|a wet towel|一条湿毛巾
+dry|干的|a dry towel|一条干毛巾
+fast|快的|a fast train|一列快速的火车
+slow|慢的|a slow turtle|一只慢慢爬的乌龟
+heavy|重的|a heavy box|一个重箱子
+light|轻的|a light feather|一根轻盈的羽毛
+soft|柔软的|a soft pillow|一个柔软的枕头
+# feelings|心情与性格
+happy|开心的|a happy smile|一个开心的微笑
+sad|难过的|a sad face|一张难过的脸
+angry|生气的|an angry face|一张生气的脸
+scared|害怕的|a scared kitten|一只害怕的小猫
+tired|累的|a tired runner|一位疲惫的跑步者
+hungry|饿的|a hungry bear|一只饿了的熊
+thirsty|渴的|a thirsty dog|一只渴了的狗
+sleepy|困倦的|a sleepy baby|一个困倦的婴儿
+excited|兴奋的|an excited child|一个兴奋的孩子
+surprised|惊讶的|a surprised face|一张惊讶的脸
+worried|担心的|a worried friend|一个担心的朋友
+proud|自豪的|a proud winner|一位自豪的获胜者
+shy|害羞的|a shy child|一个害羞的孩子
+brave|勇敢的|a brave firefighter|一位勇敢的消防员
+kind|友善的|a kind friend|一位友善的朋友
+calm|平静的|a calm lake|一片平静的湖
+bored|无聊的|a bored cat|一只无聊的猫
+silly|傻乎乎的；滑稽的|a silly dance|一段滑稽的舞蹈
+lonely|孤独的|a lonely bird|一只孤独的小鸟
+friendly|友好的|a friendly smile|一个友好的微笑
+# places|城市小旅行
+hospital|医院|a hospital|一家医院
+library|图书馆|a quiet library|一间安静的图书馆
+museum|博物馆|a science museum|一家科学博物馆
+zoo|动物园|a big zoo|一个大动物园
+farm|农场|a green farm|一个绿色农场
+supermarket|超市|a supermarket|一家超市
+restaurant|餐馆|a family restaurant|一家家庭餐馆
+cafe|咖啡馆|a little cafe|一家小咖啡馆
+bakery|面包店|a bakery|一家面包店
+playground|游乐场；操场|a school playground|一个学校操场
+cinema|电影院|a cinema|一家电影院
+pool|游泳池|a swimming pool|一个游泳池
+gym|体育馆；健身房|a school gym|一个学校体育馆
+hotel|旅馆|a small hotel|一家小旅馆
+post office|邮局|a post office|一家邮局
+bank|银行|a bank|一家银行
+factory|工厂|a toy factory|一家玩具工厂
+stadium|体育场|a football stadium|一个足球场
+aquarium|水族馆|an aquarium|一家水族馆
+station|车站|a bus station|一个公交车站
+# sports|运动与游戏
+football|足球|a football|一个足球
+basketball|篮球|a basketball|一个篮球
+tennis|网球|play tennis|打网球
+badminton|羽毛球|play badminton|打羽毛球
+baseball|棒球|a baseball|一个棒球
+volleyball|排球|a volleyball|一个排球
+golf|高尔夫球|play golf|打高尔夫球
+hockey|曲棍球|play hockey|打曲棍球
+rugby|橄榄球|a rugby ball|一个橄榄球
+chess|国际象棋|play chess|下国际象棋
+puzzle|拼图；谜题|a picture puzzle|一幅拼图
+game|游戏|a fun game|一个有趣的游戏
+team|队；组|our team|我们的队
+race|比赛；赛跑|a running race|一场赛跑
+goal|球门；进球|a football goal|一个足球球门
+net|网|a tennis net|一张网球网
+racket|球拍|a tennis racket|一把网球拍
+baseball bat|棒球棒|a baseball bat|一根棒球棒
+medal|奖牌|a gold medal|一枚金牌
+winner|获胜者|a happy winner|一位开心的获胜者
+# health|健康好习惯
+breakfast|早餐|a healthy breakfast|一顿健康的早餐
+lunch|午餐|a tasty lunch|一顿美味的午餐
+dinner|晚餐|a family dinner|一顿家庭晚餐
+snack|点心；零食|a small snack|一份小点心
+fruit|水果|fresh fruit|新鲜水果
+vegetable|蔬菜|a green vegetable|一种绿色蔬菜
+meal|一餐；一顿饭|a warm meal|一顿热饭
+vitamin|维生素|a vitamin|一种维生素
+medicine|药|some medicine|一些药
+bandage|绷带|a clean bandage|一条干净的绷带
+thermometer|温度计|a thermometer|一支温度计
+mask|口罩；面罩|a face mask|一个口罩
+cough|咳嗽|a little cough|一声轻咳
+sneeze|打喷嚏|a loud sneeze|一个响亮的喷嚏
+fever|发烧|a high fever|高烧
+headache|头痛|a headache|头痛
+stomachache|肚子痛|a stomachache|肚子痛
+exercise|锻炼|daily exercise|每天的锻炼
+rest|休息|a good rest|好好休息
+healthy|健康的|a healthy child|一个健康的孩子
+# positions|位置在哪里
+in|在……里面|in a box|在盒子里
+on|在……上面|on the table|在桌子上
+under|在……下面|under the bed|在床底下
+behind|在……后面|behind a tree|在树后面
+beside|在……旁边|beside the chair|在椅子旁边
+between|在……中间|between two trees|在两棵树之间
+above|在……上方|above the clouds|在云层上方
+below|在……下方|below the window|在窗户下方
+near|在……附近|near the school|在学校附近
+far|远的；远地|far away|远远的
+inside|在里面|inside the house|在房子里面
+outside|在外面|outside the house|在房子外面
+left|左边|on the left|在左边
+right|右边|on the right|在右边
+up|向上|look up|向上看
+down|向下|look down|向下看
+front|前面|in front of the door|在门前
+middle|中间|in the middle|在中间
+top|顶部|at the top|在顶部
+bottom|底部|at the bottom|在底部
+# actions2|一起学本领
+look|看|look at the moon|看月亮
+listen|听|listen to music|听音乐
+speak|说；讲|speak English|讲英语
+talk|交谈|talk to a friend|和朋友交谈
+say|说|say hello|说你好
+tell|告诉；讲述|tell a story|讲故事
+ask|问|ask a question|问一个问题
+answer|回答|answer a question|回答问题
+learn|学习|learn English|学习英语
+study|学习；研读|study together|一起学习
+count|数数|count the stars|数星星
+spell|拼写|spell a word|拼写一个单词
+help|帮助|help a friend|帮助朋友
+share|分享|share a toy|分享玩具
+give|给|give a gift|送出礼物
+take|拿；取|take a book|拿一本书
+bring|带来|bring a ball|带来一个球
+carry|搬；携带|carry a bag|提一个包
+push|推|push a cart|推小车
+pull|拉|pull a wagon|拉小拖车
+# actions3|动手与表达
+catch|接住；抓住|catch a ball|接住一个球
+throw|扔；投|throw a ball|扔一个球
+kick|踢|kick a ball|踢球
+hit|击打|hit the ball|击球
+hold|握住；拿着|hold my hand|握住我的手
+pick|摘；挑选|pick a flower|摘一朵花
+plant|种植|plant a seed|种下一粒种子
+grow|生长|grow tall|长高
+build|建造|build a tower|搭一座塔
+make|制作|make a kite|做一只风筝
+cut|剪；切|cut the paper|剪纸
+fold|折叠|fold the paper|折纸
+tie|系；绑|tie a bow|系一个蝴蝶结
+wear|穿；戴|wear a hat|戴帽子
+bake|烘焙|bake a cake|烤蛋糕
+tidy|整理|tidy the room|整理房间
+laugh|大笑|laugh together|一起大笑
+smile|微笑|smile at a friend|向朋友微笑
+cry|哭|cry softly|轻轻哭泣
+hug|拥抱|hug a friend|拥抱朋友
